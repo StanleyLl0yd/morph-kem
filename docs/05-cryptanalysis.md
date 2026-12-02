@@ -249,3 +249,7 @@ Do not build a generalized triangulation engine, theorem-reduction generator, tr
 Every attack record must distinguish measured evidence from asymptotic claims and include exact parameter sets, seed horizon, work metrics, verifier outcome and interpretation.
 
 No security claim.
+
+## 2026-12-02 - Parallel F0 local-description and proof-source screens (non-A-ID)
+
+[Exact source boundaries](foundation/F0-2026-12-02-meta-complexity-proof-search-intake.md): for fixed public X,R and s-bit total decoder, null accepted-label probability <=min(1,2^(s-M)); full affine decoder fibre is publicly invertible by Gaussian elimination, and tagged common-decoder views pool into one ordinary consistency problem. For an explicit m-leaf read-once-per-path query-tree generated CNF, every common clause variable permits valid recursive restriction; public reconstruction yields an original-verifier accepted m-1-step resolution refutation in polynomial time. This does not resolve arbitrary hitting formulas, DAG proof search or PCG hardness. Fresh literature motivates metacomplexity and proof complexity; no Field15, empirical results, candidate, or cryptographic security claim.

@@ -396,3 +396,7 @@ Key findings:
 Do not build a generalized face-pairing engine, theorem-reduction generator, BPT-R2 implementation, trapdoor, PKE or KEM from the current state. Re-open BPT only when a concrete generated relation is materially distinct from both T0/T1 and the Hamiltonian-path reduction family and clears the full MORPH-R0 specification on paper first.
 
 No security claim.
+
+## 2026-12-02 - Parallel external-literature and proof-search intake
+
+[Source-linked F0 note](../docs/foundation/F0-2026-12-02-meta-complexity-proof-search-intake.md): CIRG 30 Nov fixed-rank structured-lattice asymptotic quantum result is not practical ML-KEM/ML-DSA break; November ePrint 2026/2776 local-description OWF characterization and 2026/2813 proof-complexity generators are priority literature leads, not admitted PQ assumptions. Explicit fixed-length common-decoder label inversion is ordinary consistency learning; null support <=2^(s-M) despite exact affine public section. Multi-view tags alone do not add independent hardness. Tree-generated hitting CNF leaf clauses admit an exact polynomial public m-1-step resolution refutation by recursive arbitrary-common-variable restriction; no general hitting/DAG proof-search result. Full PDF/proof audits outstanding, zero new empirical cases or A-ID, N1-60 unallocated. GLOBAL NO NOMINATION. This parallel addendum avoids modifying the pending MESS PR #275's leading ledger entries.
