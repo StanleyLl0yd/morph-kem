@@ -51,3 +51,50 @@ Crucially, the induced eta need not resemble *standard small-error* LWE. Neither
 ## 4. Disposition
 
 **P-subclass:** conditional, source-faithful classical POLYNOMIAL NO-GO for Boolean x, with explicit checkable public hypothesis and m=n+lambda samples. **All other parameter domains:** HOLD for independent full source/proof/quantifier review. The externally published MESS framework is *not* an independent new MORPH Field-15 mathematical foundation merely by adopting it. No launch of a cryptographic construction, no N1-60, no A-ID or empirical attack campaign.
+
+## 5. 2026-12-02 follow-up: exact false-witness moments and planted/null likelihood
+
+This is a distributional result for the **same Boolean-secret full membership verifier** in Section 1. It is not a new experiment, a polynomial inverter for general MESS, or a claim about the full published hardness theorem. The support L is nonempty, consists of distinct explicitly listed nonzero residues, and is fixed before sampling. Write s=q-1, p=|L|/s, and rho=p^m. The full public input contains q,L and m rows; the m(n+1) group entries use O(m(n+1) log q) bits. No character restriction on L is needed.
+
+### 5.1 Exact original-verifier acceptance of every wrong Boolean witness
+
+Fix the planted Boolean x and **all** honest coefficient values xi_j in L; condition on neither the public rows a_j nor their outputs. The independent public a_j remain uniform in G^n. For any x' different from x, the coefficient implied by x' on row j is
+
+    C_j(x') = b_j / product_i a_(j,i)^(x'_i)
+            = xi_j * product_i a_(j,i)^(x_i-x'_i).
+
+At least one exponent is +1 or -1. Condition on all other a entries: multiplication and inversion permute G, so C_j(x') is uniform in G. The m rows are independent, hence the probability that x' passes **all original** coefficient membership checks is exactly rho. No replacement of the original verifier by a character relaxation is involved.
+
+Moreover, for two distinct wrong Boolean witnesses x',x'', their nonzero difference supports S,T relative to x are distinct. A coordinate in S has the fixed sign 2x_i-1, independent of which wrong witness flips that coordinate; likewise for T. Select one coordinate in the symmetric difference and one in the other nonempty support (swap S,T if needed). The corresponding two-by-two exponent matrix has determinant +1 or -1, even if S and T overlap. Condition on all other a entries. This unimodular integer matrix induces a bijection on G^2, so the two implied coefficients on a row are jointly independent uniform group elements, even conditioned on xi_j. Across rows, the two full original-verifier indicators are therefore pairwise independent. No mutual independence of three or more wrong witnesses is asserted.
+
+Let F be the number of accepted Boolean witnesses other than x, and N=2^n-1. For every fixed x and coefficient sequence, and hence also over the original honest distribution with independent a rows,
+
+    E[F] = N*rho = u,
+    Var(F) = N*rho*(1-rho) = v.
+
+For u>0, the union bound gives Pr[F>0] <= min(1,u), and Cauchy-Schwarz applied to F*1_(F>0) gives Pr[F>0] >= u^2/(u^2+v). Equivalently, Pr[F=0] <= v/(u^2+v). For u=0, F=0 surely. These are exact moments and valid two-sided bounds, not a binomial law. In particular the source becomes uniquely bound with high probability when u is small, and nonunique with high probability when u grows without bound. Uniqueness alone says nothing about efficient search.
+
+### 5.2 Null moments and statistical (not computational) distinction
+
+Under the original null, each row has independent uniform a in G^n and b in G. Let W(P) be the number of all accepted Boolean x'. For each fixed x', C_j(x') is uniform because b is uniform. For distinct x',x'', the ratio C_j(x'')/C_j(x') is a monomial in a having a +1 or -1 exponent, hence uniform in G; C_j(x') is uniform even conditional on the entire a. Thus each pair of implied coefficients is independent uniform, and the same holds across independent rows. For mu=2^n*rho,
+
+    E_null[W] = mu,
+    Var_null(W) = mu*(1-rho).
+
+Consequently null membership (existence of at least one full-verifier witness) has probability at most min(1,mu), while honest membership has probability one. Membership may require exponential work.
+
+For the **additional explicit uniform-source condition** x uniform on {0,1}^n, xi_j independently uniform on L, the public likelihood ratio is exact:
+
+    Pr_honest[P] / Pr_null[P] = W(P)/mu.
+
+Indeed, conditional on a, each accepted x' has exactly one implied coefficient vector in L^m and contributes 2^(-n)*|L|^(-m) to the honest probability; null b has probability s^(-m). This identity is for fixed q,L, and does not apply unchanged to nonuniform x or coefficient laws. With those laws the accepted witnesses must instead be weighted by their actual source probabilities. Under the uniform-source condition the posterior x given an honest P is uniform over its full accepted fibre and the honest distribution of W is the size-biased null distribution. In particular
+
+    TV(honest,null) = E_null[|W/mu-1|]/2
+                    <= min(1, (1/2)*sqrt((1-rho)/mu)),
+    TV(honest,null) >= max(0,1-mu).
+
+The upper bound follows from Cauchy-Schwarz and the exact null variance; the lower bound follows from the membership event. For example, when mu grows, the uniform planted and null public distributions approach each other statistically. When mu is small, they are statistically far apart. Neither conclusion supplies an efficient membership tester or any-witness inverter; low TV does not imply search hardness. If L=G, rho=1 and W=2^n for every P, the uniform source and null are identical, and x'=0 is a trivial full-verifier witness. This is a useful exact countercontrol, not a proposed parameter choice.
+
+### 5.3 Scope and continuation
+
+The polynomial noiseless-character attack of Section 2 remains conditional. The new moment identities concern arbitrary explicit nonzero L in the same prime-modulus Boolean-secret model, not larger integer or polynomial-ring secret domains. The determinant argument depends on Boolean difference supports and must not be extended to arbitrary secret domains. Efficient discrete logs do not by themselves resolve the mixed-character case. The results are elementary source-specific counting and finite-group algebra, not positive Field 15 evidence or proof of classical/PQ security. The full source-proof audit and qualified-parameter generation remain unresolved. No numerical cases, candidate, experiment, A-ID, or N1 allocation.
