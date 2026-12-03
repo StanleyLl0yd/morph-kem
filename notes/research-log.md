@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-03 - Exact sum and difference supports
+
+[Zhao source screen](../docs/foundation/F0-random-sum-difference-fibres.md) verifies both support masks under the original uniform subset law. Filling the middle preserves both projections when their central bands are full. The full verifier and enumeration of logarithmic fringes give deterministic polynomial search with high-probability success on that law. The exact fibre still has size 2^(n−O(log n)) with high probability. Field 15 remains unmet. GLOBAL NO NOMINATION.
+
 ## 2026-12-03 - Fixed-column random intersection graphs
 
 [Wang source and exact projection verifier](../docs/foundation/F0-random-intersection-clique-cover.md) identify ordered incidence witnesses with bounded edge clique covers and padding. The public unique-maximal-clique rule covers every edge when incidence four- and six-cycles are pairwise vertex-disjoint. A direct union bound gives high-probability minimum-cover recovery across all three critical regimes. A constant budget admits exact polynomial recovery at any density. Labeled planted recovery can remain exponentially unlikely in the balanced regime because singleton columns are invisible. Field 15 remains unmet. GLOBAL NO NOMINATION.
