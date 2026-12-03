@@ -253,3 +253,11 @@ Do not build a generalized triangulation engine, theorem-reduction generator, tr
 Every attack record must distinguish measured evidence from asymptotic claims and include exact parameter sets, seed horizon, work metrics, verifier outcome and interpretation.
 
 No security claim.
+
+## 2026-12-02 - Parallel F0 local-description and proof-source screens (non-A-ID)
+
+[Exact source boundaries](foundation/F0-2026-12-02-meta-complexity-proof-search-intake.md): for fixed public X,R and s-bit total decoder, null accepted-label probability <=min(1,2^(s-M)); full affine decoder fibre is publicly invertible by Gaussian elimination, and tagged common-decoder views pool into one ordinary consistency problem. For an explicit m-leaf read-once-per-path query-tree generated CNF, every common clause variable permits valid recursive restriction; public reconstruction yields an original-verifier accepted m-1-step resolution refutation in polynomial time. This does not resolve arbitrary hitting formulas, DAG proof search or PCG hardness. Fresh literature motivates metacomplexity and proof complexity; no Field15, empirical results, candidate, or cryptographic security claim.
+
+## 2026-12-02 - F0 source-exact local-description and reconfiguration follow-up (non-A-ID)
+
+[Full-text source boundaries and proofs](foundation/F0-2026-12-02-meta-complexity-proof-search-intake.md#5-2026-12-02-source-access-follow-up-exact-definitions-and-conditional-comparator): exact local certificate price and full fixed-tape verifier; conditional PQ PRF comparator bounds any accepted certificate success by PRF advantage plus short-description null support and duplicate-point probability, NOT independent hardness. For Myrisiotis arXiv:2611.09020 Theorem 4.9, public full-row-rank H provides a Gaussian section to the exact-length native program u||1^d||0||w' at the theorem's original polynomial deadline. Uniform honest w maps to uniform x, exponential fragmentation on most targets and planted recovery 2^(-(r-m)) coexist with any-witness success one. No bound on unrelated paths/shorter clock; 15 fields reviewed, Field15 fails. Plain PCG and public Resolution lower-bound extraction are distinct interfaces. No new experiments or nomination.
