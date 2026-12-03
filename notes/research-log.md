@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-03 - Exact turnpike on a finite grid
+
+[Finite-grid reconstruction](../docs/foundation/F0-turnpike-finite-grid.md) uses both endpoints and one interior anchor, then checks the exact distance multiset. Conditioning on the diameter and averaging the affine-coincidence bound gives O(n⁴/M) failure on the bounded grid sampler when M ≥ 2n. The collision fallback also passes the full verifier. The scope distinguishes the real-interval result, known finite sparse recovery and the failure of uniqueness from distinct distances alone. Field 15 remains unmet. GLOBAL NO NOMINATION.
+
 ## 2026-12-03 - Exact sum and difference supports
 
 [Zhao source screen](../docs/foundation/F0-random-sum-difference-fibres.md) verifies both support masks under the original uniform subset law. Filling the middle preserves both projections when their central bands are full. The full verifier and enumeration of logarithmic fringes give deterministic polynomial search with high-probability success on that law. The exact fibre still has size 2^(n−O(log n)) with high probability. Field 15 remains unmet. GLOBAL NO NOMINATION.
