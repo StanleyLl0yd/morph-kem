@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-03 - Fixed-column random intersection graphs
+
+[Wang source and exact projection verifier](../docs/foundation/F0-random-intersection-clique-cover.md) identify ordered incidence witnesses with bounded edge clique covers and padding. The public unique-maximal-clique rule covers every edge when incidence four- and six-cycles are pairwise vertex-disjoint. A direct union bound gives high-probability minimum-cover recovery across all three critical regimes. A constant budget admits exact polynomial recovery at any density. Labeled planted recovery can remain exponentially unlikely in the balanced regime because singleton columns are invisible. Field 15 remains unmet. GLOBAL NO NOMINATION.
+
 ## 2026-12-03 - Exact witness fibres in two reconstruction models
 
 [Hypergraph projections and shredded matrices](../docs/foundation/F0-random-projection-witness-fibres.md) reconciles the full projection verifiers with the published independent sources. The all-cliques preimage works for every feasible unweighted graph projection with fixed allowed sizes. Weighted fibres impose exact binary pair incidences. Shredded row and column multisets reduce to side-preserving bipartite graph isomorphism, with a uniform posterior over compatible matrices. Trees and unicyclic components give a polynomial witness with high probability in the subcritical regime. Suppressing degree-two paths reduces polylogarithmic-excess components to small colored kernels. The cycle count and the surplus bound from Wang's exploration give polynomial witness recovery throughout the balanced critical window. At np tending to a positive constant, isolated edges give factorial ambiguity. Lemma 16 placements from Balister et al. also allow polynomial completion in their denser logarithmic window. GLOBAL NO NOMINATION. Field 15 remains unmet.
