@@ -14,7 +14,7 @@
 
 The [Zhao source screen](foundation/F0-random-sum-difference-fibres.md) resolves the any-witness question for the unconditional uniform subset model. On this law, full central bands give high-probability polynomial witness recovery even with large fibres. The independent Field 15 search continues.
 
-The [finite-grid turnpike screen](foundation/F0-turnpike-finite-grid.md) gives a quantitative sparse-source result for the full distance multiset. The proof bounds accidental equalities of integer differences. It leaves denser exact grids and models with rounded or noisy measurements outside the proved regime.
+The [finite-grid turnpike screen](foundation/F0-turnpike-finite-grid.md) gives a quantitative sparse-source result for the full distance multiset. The proof bounds accidental equalities of integer differences. [Uniformly bounded integer noise](foundation/F0-turnpike-bounded-noise.md) has a separate sparse-source bound with all observations present. [Cyclic beltway](foundation/F0-beltway-cyclic-grid.md) also has a sparse-hole guarantee. General dense and missing-measurement sources remain outside those bounds.
 
 ## Required procedure
 
