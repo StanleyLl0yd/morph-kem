@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-03 - Exact witness fibres in two reconstruction models
+
+[Hypergraph projections and shredded matrices](../docs/foundation/F0-random-projection-witness-fibres.md) reconciles the full projection verifiers with the published independent sources. The all-cliques preimage works for every feasible unweighted graph projection with fixed allowed sizes. Weighted fibres impose exact binary pair incidences. Shredded row and column multisets reduce to side-preserving bipartite graph isomorphism, with a uniform posterior over compatible matrices. Trees and unicyclic components give a polynomial witness with high probability in the subcritical regime. Suppressing degree-two paths reduces polylogarithmic-excess components to small colored kernels. The cycle count and the surplus bound from Wang's exploration give polynomial witness recovery throughout the balanced critical window. At np tending to a positive constant, isolated edges give factorial ambiguity. Lemma 16 placements from Balister et al. also allow polynomial completion in their denser logarithmic window. GLOBAL NO NOMINATION. Field 15 remains unmet.
+
 ## 2026-12-03 - Singleton in the random oracle model
 
 [Source and verifier screen](../docs/foundation/F0-tfnp-rom-singleton-source-screen.md) checks Fleming et al.'s exact uniform labels outside the distinguished edge and the full condition on any other code hyperedge. The label law has (tau+1)^(N-l) possible outcomes. Every self-contained description of length polynomial in log N has statistical distance tending to one from that law. The published classical query bound also rules out returning a valid witness with nonnegligible probability within that query budget on a fresh unchanged oracle. Singleton remains a ROM comparator. Field 15 remains unmet. GLOBAL NO NOMINATION.
