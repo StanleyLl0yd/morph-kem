@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-03 - Singleton in the random oracle model
+
+[Source and verifier screen](../docs/foundation/F0-tfnp-rom-singleton-source-screen.md) checks Fleming et al.'s exact uniform labels outside the distinguished edge and the full condition on any other code hyperedge. The label law has (tau+1)^(N-l) possible outcomes. Every self-contained description of length polynomial in log N has statistical distance tending to one from that law. The published classical query bound also rules out returning a valid witness with nonnegligible probability within that query budget on a fresh unchanged oracle. Singleton remains a ROM comparator. Field 15 remains unmet. GLOBAL NO NOMINATION.
+
 ## 2026-12-02 - Unconditional sampler and public any-witness checkpoints
 
 [Consolidated analysis](../docs/foundation/F0-2026-12-02-sampler-and-witness-checkpoints.md) records three linked [#208](https://github.com/StanleyLl0yd/morph-kem/issues/208) checkpoints. Conditional and auxiliary-input metacomplexity results leave the efficient honest sampler unresolved. The original planted k-OV verifier admits polynomial enumeration at fixed k and a Gaussian section at the balanced high-row boundary. A signed-triangle statistic distinguishes the balanced density-matched Eidolon subclass in the stated regime. The supplied Q-IND fibre and literal sqNULA support each give an immediate any-witness section. The bounded sqNULA comparator needs the external decision assumption and a separate sampling analysis. GLOBAL NO NOMINATION. No Field 15 admission, new stage or numerical experiment.
