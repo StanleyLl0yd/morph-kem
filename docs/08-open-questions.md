@@ -14,6 +14,8 @@
 
 The [Zhao source screen](foundation/F0-random-sum-difference-fibres.md) resolves the any-witness question for the unconditional uniform subset model. On this law, full central bands give high-probability polynomial witness recovery even with large fibres. The independent Field 15 search continues.
 
+The [finite-grid turnpike screen](foundation/F0-turnpike-finite-grid.md) gives a quantitative sparse-source result for the full distance multiset. The proof bounds accidental equalities of integer differences. It leaves denser exact grids and models with rounded or noisy measurements outside the proved regime.
+
 ## Required procedure
 
 Publish all **15 fields** in [MORPH-R0](97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family) *before source samples*. Only a concrete relation that passes the novelty screen may justify a bounded attack-first experiment.

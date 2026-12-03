@@ -1,5 +1,7 @@
 # 05 — Cryptanalysis ledger
 
+**2026-12-03 F0 finite-grid turnpike (non-A-ID).** [Source and full distance-multiset verifier](foundation/F0-turnpike-finite-grid.md). Two endpoint constraints and one interior anchor recover the planted ruler up to reflection in polynomial bit time outside two affine-coincidence events. The explicit failure bound is O(n⁴/M) on the stated sparse sampler, including its collision fallback. The full verifier checks all counts. Field 15 remains unmet.
+
 **2026-12-03 F0 joint additive supports (non-A-ID).** [Zhao source and exact joint verifier](foundation/F0-random-sum-difference-fibres.md). When both central bands are full, filling the middle preserves every sum and every signed difference. A public enumeration of logarithmic fringes followed by the full verifier finds an accepted witness in deterministic polynomial time with high probability on the unconditional uniform source. The verified fibre can simultaneously have size 2^(n−O(log n)) with high probability. Field 15 remains unmet.
 
 **2026-12-03 F0 fixed-column intersection graphs (non-A-ID):** [Source and verifier analysis](foundation/F0-random-intersection-clique-cover.md) gives the exact Edge Clique Cover relation. The public unique-maximal-clique rule returns a minimum cover and an accepted incidence matrix with probability `1-O(1/min(n,m))` for bounded `p sqrt(nm)` and growing `n,m`. The proof covers all three critical windows of Wang's source. Constant column budgets admit polynomial exact recovery on every feasible graph. Field 15 remains unmet.
