@@ -12,6 +12,8 @@
 6. Does the proposed relation admit meaningful quantum search, hidden-shift, hidden-subgroup or other accelerations after the best known classical reduction?
 7. How can independent reviewers reproduce reported issue-only research? N1-46..49 and N1-51 bundles were not committed; do not represent this repository as containing their full experiments.
 
+The [Zhao source screen](foundation/F0-random-sum-difference-fibres.md) resolves the any-witness question for the unconditional uniform subset model. On this law, full central bands give high-probability polynomial witness recovery even with large fibres. The independent Field 15 search continues.
+
 ## Required procedure
 
 Publish all **15 fields** in [MORPH-R0](97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family) *before source samples*. Only a concrete relation that passes the novelty screen may justify a bounded attack-first experiment.

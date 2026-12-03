@@ -8,6 +8,8 @@ MORPH-KEM is a **research-only, attack-first search for an independently motivat
 
 **Pivot 2026-10-21:** [decision, reopening gate and next milestones](foundation/F0-independent-foundation-pivot-2026-10-21.md). Existing planted-TI work is **FROZEN as an attack comparator**, not a nominated foundation. The first independent algebraic [finite-local-ring lifting no-go](foundation/F0-deformation-tower-public-lift-screen.md) proves a polynomial any-witness section given a public smooth residue section; its singular-obstruction frontier is **HOLD** and cannot be called new hardness. H-A/H-B/H-C HOLD, no candidate or new experiment.
 
+**2026-12-03 additive reconstruction boundary.** [Exact joint sum and difference supports](foundation/F0-random-sum-difference-fibres.md) admit deterministic polynomial any-witness search with high probability on Zhao's uniform subset source. The construction uses simultaneous coverage of both central bands and checks both masks in full. Field 15 remains unmet.
+
 **2026-10-22 independent H-B boundary:** [Explicit cellular-cochain public-section theorem](foundation/F0-cochain-public-section-null-distinction.md) rejects affine face-coboundary inversion even for complexes with large H²; this is standard linear algebra, not positive Field 15. Broad nonlinear H-B remains HOLD, D0 deferred, planted-TI frozen.
 
 **2026-10-22 independent D1 boundary:** [Univariate permutation-polynomial dynamical inversion](foundation/F0-iterated-permutation-polynomial-public-section.md) is deterministically polynomial, even for many public iterations and a uniform planted/null public target law; expanding the iterate's algebraic degree is not a hardness argument. Nonpermutation dynamics remain unadmitted HOLD, not a candidate.
