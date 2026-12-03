@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-03 - Bounded-noise turnpike and cyclic beltway
+
+[Bounded-noise turnpike](../docs/foundation/F0-turnpike-bounded-noise.md) uses separated sums to label the observations and solves integer difference constraints at the original tolerance. The unconditional failure bound is O((δ+1)n⁴/M) for the stated sparse sampler. [Cyclic beltway](../docs/foundation/F0-beltway-cyclic-grid.md) gives O(n⁴/M) failure for the exact directed multiset, extends to sparse holes by complementation and gives an exact ambiguity control at half density. Field 15 remains unmet. GLOBAL NO NOMINATION.
+
 ## 2026-12-03 - Exact turnpike on a finite grid
 
 [Finite-grid reconstruction](../docs/foundation/F0-turnpike-finite-grid.md) uses both endpoints and one interior anchor, then checks the exact distance multiset. Conditioning on the diameter and averaging the affine-coincidence bound gives O(n⁴/M) failure on the bounded grid sampler when M ≥ 2n. The collision fallback also passes the full verifier. The scope distinguishes the real-interval result, known finite sparse recovery and the failure of uniqueness from distinct distances alone. Field 15 remains unmet. GLOBAL NO NOMINATION.

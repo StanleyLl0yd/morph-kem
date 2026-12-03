@@ -8,6 +8,8 @@ MORPH-KEM is a **research-only, attack-first search for an independently motivat
 
 **Pivot 2026-10-21:** [decision, reopening gate and next milestones](foundation/F0-independent-foundation-pivot-2026-10-21.md). Existing planted-TI work is **FROZEN as an attack comparator**, not a nominated foundation. The first independent algebraic [finite-local-ring lifting no-go](foundation/F0-deformation-tower-public-lift-screen.md) proves a polynomial any-witness section given a public smooth residue section; its singular-obstruction frontier is **HOLD** and cannot be called new hardness. H-A/H-B/H-C HOLD, no candidate or new experiment.
 
+**2026-12-03 turnpike extensions.** [Bounded integer noise](foundation/F0-turnpike-bounded-noise.md) admits polynomial witness recovery at the original radius in a separated sparse regime. [Cyclic reconstruction](foundation/F0-beltway-cyclic-grid.md) admits polynomial recovery for sparse sets and sparse complements, with exact ambiguity on some balanced instances.
+
 **2026-12-03 turnpike reconstruction.** [Exact distance multisets on a finite grid](foundation/F0-turnpike-finite-grid.md) admit deterministic polynomial witness recovery with failure probability O(n⁴/M) on the specified grid source for M ≥ 2n positions. The verifier checks every distance multiplicity. Field 15 remains unmet.
 
 **2026-12-03 additive reconstruction boundary.** [Exact joint sum and difference supports](foundation/F0-random-sum-difference-fibres.md) admit deterministic polynomial any-witness search with high probability on Zhao's uniform subset source. The construction uses simultaneous coverage of both central bands and checks both masks in full. Field 15 remains unmet.
