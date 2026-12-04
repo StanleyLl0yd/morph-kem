@@ -52,6 +52,8 @@ MORPH-KEM is a **research-only, attack-first search for an independently motivat
 
 **2026-10-22 literature-to-source intake:** [Quantum stabilizer / symplectic-noise and multivariate exponential equations](foundation/F0-external-symplectic-noise-exponential-intake.md) provide higher-quality **independent published comparators**, not novel MORPH hardness. SympLPN decision differs sharply from unrestricted any-error verification; a rigorous generic low-noise (2^{O(sqrt nlog n)}) error-support distinguisher/search upper bound is recorded. No Field-15 admission or candidate; source/quantifier/quantum/bitlength review remains mandatory.
 
+**2026-12-04 PRODSAT pinning boundary.** [Hall slack and full-fibre ambiguity](foundation/F0-prodsat-pinning-hall-boundary.md) characterizes universal coordinate extension by an SDR avoiding the pinned blocks, including an explicit converse counterexample. At sufficient dyadic precision both realizable coordinate-local labels have full accepted witnesses; DEFER this label mechanism, not general MHS. Field 15 unmet.
+
 ## Current program
 
 - ~80% genuinely new mathematics and public any-witness inversion attacks, recorded in [#196](https://github.com/StanleyLl0yd/morph-kem/issues/196).
