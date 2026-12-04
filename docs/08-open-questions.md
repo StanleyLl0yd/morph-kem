@@ -4,7 +4,7 @@
 
 ## Current constructive question (2026-12-04)
 
-[Certificate-pair source design](foundation/F0-certificate-pair-source-design.md) remains reusable; [tree affine pair](foundation/F0-affine-cover-density-width.md) DEFERRED. The new [paired group-presentation working source](foundation/F0-paired-simple-group-presentations.md) has exact matched quotient and raw word-profile observables, unconditional generation and complete disjoint certificates. HOLD: derive or rule out a public decoder/separator on the exact shared-word mask (free reduction, dictionary recovery, low-index degree-n action). Require positive independence evidence against established group-based search before admission. Do not iterate padding or round-count variants if the mechanism fails. No Field-15 approval or experiment authorization.
+[Certificate-pair source design](foundation/F0-certificate-pair-source-design.md) remains reusable; [tree affine pair](foundation/F0-affine-cover-density-width.md) DEFERRED. The [paired group-presentation source](foundation/F0-paired-simple-group-presentations.md) has exact matched quotient and raw word-profile observables, but public fragment closure, constant-block proof matching and folding give exact polynomial decision and full trivial-branch recovery. DEFER this raw source; the nontrivial degree-n witness search is not solved. New reusable gate: test whether a polynomial public fragment/consequence universe reconstructs enough seed identities to certify a branch without recovering the mask. Next: seek a qualitatively different constructive paired source avoiding transparent closure, not a free-reduction/padding/round-count variant. No Field-15 approval or experiment authorization.
 
 ## Before proposing a new family
 
