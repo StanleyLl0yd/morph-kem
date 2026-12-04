@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-04 - Triangle expansion under exact and noisy erasures
+
+[Consolidated follow-up](../docs/foundation/F0-turnpike-erasure-triangle-expansion.md) proves high-probability polynomial witness recovery without complete anchors under independent retention, when np⁴/log n tends to infinity and the grid is sufficiently sparse relative to n⁶ and the noise radius. Two expansion rounds discover all marks under the graph event. Exact and noisy pair or whole-value laws retain distinct full verifiers; bounded-error difference constraints restore the original tolerance and a grouped DP verifies noisy whole-value masks. The published Connelly–Gortler–Theran method provides a complementary high-precision regime with p at least C ln(n)/n for C>6, including a full original-verifier finish at radius 1. Field 15 remains unmet. GLOBAL NO NOMINATION.
+
 ## 2026-12-04 - Exact turnpike erasures
 
 [Two-complete-anchor screen](../docs/foundation/F0-turnpike-erasure.md) separates independent pair and whole-value deletion and checks all observed multiplicities under their respective verifiers. Reflected components preserve every retained pair occurrence, with interval trials enforcing the grid bound. Independent dyadic erasures give an unconditional bound from the universal-vertex count and O(n⁴/M) separation failure, with an additional distance-collision term for whole-value deletion. General constant-retention and combined-noise regimes remain outside the proof. Field 15 unmet. GLOBAL NO NOMINATION.
