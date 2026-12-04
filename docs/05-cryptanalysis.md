@@ -1,5 +1,7 @@
 # 05 — Cryptanalysis ledger
 
+**2026-12-04 F0 turnpike erasures (non-A-ID).** [Source and full verifier](foundation/F0-turnpike-erasure.md) uses two hidden complete anchors and componentwise reflections, with interval trials to respect the original grid. The unconditional failure bound separates absence of the complete pair from O(n⁴/M) accidental equalities. Whole-value deletion requires exact observed multiplicities, not just containment. Field 15 remains unmet.
+
 **2026-12-03 F0 bounded-noise and cyclic reconstruction (non-A-ID).** [Bounded-error turnpike](foundation/F0-turnpike-bounded-noise.md) labels all observations from separated endpoint sums and solves integer difference constraints at the original radius δ, with failure O((δ+1)n⁴/M). [Cyclic beltway](foundation/F0-beltway-cyclic-grid.md) tries observed directed differences as anchors and checks the full multiset. The failure bound is O(n⁴/M) on the sparse grid. Complementation also covers sparse holes and gives exact ambiguity for some half-filled grids. Field 15 remains unmet.
 
 **2026-12-03 F0 finite-grid turnpike (non-A-ID).** [Source and full distance-multiset verifier](foundation/F0-turnpike-finite-grid.md). Two endpoint constraints and one interior anchor recover the planted ruler up to reflection in polynomial bit time outside two affine-coincidence events. The explicit failure bound is O(n⁴/M) on the stated sparse sampler, including its collision fallback. The full verifier checks all counts. Field 15 remains unmet.
