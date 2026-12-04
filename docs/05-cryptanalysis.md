@@ -1,5 +1,7 @@
 # 05 — Cryptanalysis ledger
 
+**2026-12-04 F0 exact tripartite pair marginals (non-A-ID).** [Source and verifier](foundation/F0-tripartite-hypergraph-pair-margins.md) separates the full count equations by public triangle components. A published component-size bound gives polynomial any-witness recovery for the sparse source and its complement. Alternating cubes prove planted-table ambiguity above the sparse scale. Two slices reduce to integral flow on every feasible instance. Field 15 remains unmet.
+
 **2026-12-04 F0 triangle expansion (non-A-ID).** [Exact and noisy erasure analysis](foundation/F0-turnpike-erasure-triangle-expansion.md) enumerates retained triangle seeds and expands twice through three observed incidences. The bound covers fixed retention probability and sparse grids, without universal vertices. Integer difference constraints restore the original noise tolerance; grouped dynamic programming checks whole-value erasures with noise. The Connelly–Gortler–Theran LLL and matroid algorithm covers a separate sparser-retention regime with much greater precision. Field 15 remains unmet.
 
 **2026-12-04 F0 turnpike erasures (non-A-ID).** [Source and full verifier](foundation/F0-turnpike-erasure.md) uses two hidden complete anchors and componentwise reflections, with interval trials to respect the original grid. The unconditional failure bound separates absence of the complete pair from O(n⁴/M) accidental equalities. Whole-value deletion requires exact observed multiplicities, not just containment. Field 15 remains unmet.
