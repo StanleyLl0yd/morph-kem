@@ -465,6 +465,10 @@ Do not build a generalized face-pairing engine, theorem-reduction generator, BPT
 
 No security claim.
 
+## 2026-12-04 - Joint profile design via relative dual supports
+
+[Analytical design lemma](../docs/foundation/F0-relative-dual-observation-matching.md) proves exact fixed/adaptive joint matching by relative dual support exclusion, a shared even-row constraint control, full product-channel TV identities and bounds, exact original-verifier ambiguity for erasures, and a public linear section under separable local-section hypotheses. Nonseparable compression retains the matching guarantee but must separately establish full-fibre branch separation, novelty and resistance to public closure. Retain as constructive design tool; no independent source nomination, numerical cases, implementation or N1 allocation. GLOBAL NO NOMINATION.
+
 ## 2026-12-02 - Parallel external-literature and proof-search intake
 
 [Source-linked F0 note](../docs/foundation/F0-2026-12-02-meta-complexity-proof-search-intake.md): CIRG 30 Nov fixed-rank structured-lattice asymptotic quantum result is not practical ML-KEM/ML-DSA break; November ePrint 2026/2776 local-description OWF characterization and 2026/2813 proof-complexity generators are priority literature leads, not admitted PQ assumptions. Explicit fixed-length common-decoder label inversion is ordinary consistency learning; null support <=2^(s-M) despite exact affine public section. Multi-view tags alone do not add independent hardness. Tree-generated hitting CNF leaf clauses admit an exact polynomial public m-1-step resolution refutation by recursive arbitrary-common-variable restriction; no general hitting/DAG proof-search result. Full PDF/proof audits outstanding, zero new empirical cases or A-ID, N1-60 unallocated. GLOBAL NO NOMINATION. This parallel addendum avoids modifying the pending MESS PR #275's leading ledger entries.

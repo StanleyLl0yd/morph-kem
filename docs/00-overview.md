@@ -12,6 +12,8 @@ MORPH-KEM is a **research-only, attack-first search for an independently motivat
 
 **2026-12-04 discovery-driven source design.** [Certificate-pair source design](foundation/F0-certificate-pair-source-design.md) compares proof-system wrappers with opposite verifiable certificates. It gives a quantitative decision-to-full-witness implication and an unconditional shared-geometry affine cover/hole working source, with explicit attack boundaries. The next question is offset-correlation leakage, not another unrelated inverse problem. No nomination; Field 15 remains unmet.
 
+**2026-12-04 joint-profile source-design lemma.** [Relative dual supports and certificate compression](foundation/F0-relative-dual-observation-matching.md) give exact fixed and adaptive joint matching for specified dependency sets, full separate-channel TV bounds, and an exact erasure ambiguity/TV identity. Retain the nonseparable compression gate; known linear-code controls do not establish Field 15.
+
 **2026-12-04 random partial orders.** [Exact realizer recovery](foundation/F0-random-order-realizers.md) reduces the entire verifier relation to acyclic coloring of a polynomial-size public digraph. Dimension two has a deterministic public section, and sufficiently many orders yield an antichain with high probability. Fixed-three-order average-case recovery remains open in this screen; Field 15 is unmet.
 
 **2026-12-04 abelian sandpile.** [Inversion with clipped odometer observations](foundation/F0-sandpile-clipped-odometer.md) finds an accepted initial state for every draw of the specified unconditional source. The algorithm computes the least feasible firing vector and rechecks the full legal stabilization. Field 15 remains unmet.
