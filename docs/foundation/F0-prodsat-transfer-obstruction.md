@@ -64,10 +64,44 @@ Since ||c_e||_2>=|a| (complex Euclidean modulus), ||u_j||_2>=1 in this chart, an
 
 In the sampler of Section 1 take the scale 2^(-ceil(log2(2^k k))) for the nonpivot nonconstant coefficients. Their sum of degree-weighted complex l1 magnitudes is at most 1/8. The repair constant has |c_empty|_1<=1/8+1/8=1/4. Separating terms that contain the representative from terms that do not gives alpha,alpha1,beta1<=1/8 and beta<=3/8. The planted SDR is therefore present in the publicly qualifying matching graph on EVERY draw. A successful alternative qualifying SDR also suffices. The polynomial section applies with probability exactly one under this fixed-bit law; no numerical evidence is claimed. The hypergraph may be chosen with large cycles or large width, and mixed terms may be nonzero. Coupling alone is not protection.
 
-The unscaled repair law is also an unconditional finite-bit source, but this sufficient criterion is not established for all its outputs. The uniform-zero obstruction is not an efficient full-system attack on that law. Do not select or filter a harder-looking coefficient distribution after observing solver outcomes. For further constructive work require a source-specific positive mechanism that survives public chart changes, qualifying matchings, low-radius transfer, degenerate-stratum extension, generic algebraic/CSP solvers, and the full approximate verifier. In particular avoid a uniform conditioning assumption on a single transfer across all projective charts. A label encoded by a selected root or chart needs a separate all-witness separation or quantitative ambiguity theorem.
+### 4.1. The unscaled 3-local law also has a public section
+
+For k=3, take the UNscaled law and a smaller public l1 polydisc of radius r=1/3. There are exactly two possible other singleton terms and one other quadratic term in each of A-1 and B-c_empty. Each coefficient magnitude in complex l1 is at most 1/8. The repair constant satisfies
+
+    |c_empty|_1 <= 1/8 + ((1+1/8)^3-1-1/8)/8 = 665/4096 < 1/6.
+
+On this smaller polydisc the upper bounds for A-1 and B are alpha<=7/72 and beta<=19/72. Monomial telescoping now gives Lipschitz bounds alpha1,beta1<= (2+2r)/8 =1/3. As in Section 3, the same rational map has
+
+    ||T(z)||_infty <= 19/65,
+    Lip(T) <= 24/65 + 456/4225 = 2016/4225 < 1/2.
+
+Because delta<=epsilon/(64m)<=1/64, rounded iterates stay in the radius-1/3 polydisc (19/65+1/64<1/3). The fixed-point residual proof of Section 3 applies unchanged, with |A|_1<=79/72<9/8. Thus the original full normalized verifier is satisfied in deterministic polynomial bit time on EVERY honest draw of the unscaled 3-local repair law, even on cyclic high-width hypergraphs. This extends the no-go beyond the deliberately scaled control. The calculation does not establish the corresponding radius bounds for higher k.
+
+### 4.2. Source-specific transfer nondegeneracy at the planted tuple
+
+The global zero lemma is compatible with high-probability avoidance at the hidden planted tuple s. Here is a separate honest-law statement for the UNscaled law, at arbitrary fixed k. For any target i in any clause e, write
+
+    D_(e,i) = sum_(S contains i) c_(e,S) prod_(j in S minus {i}) s_j.
+
+This is the affine target derivative evaluated at s. The two coefficients of the contracted target covector are (-s_i D_(e,i),D_(e,i)), since f_e(1,s)=0. In particular zero transfer is equivalent to D_(e,i)=0.
+
+Condition on the entire planted tuple. If i is not the designated representative, its singleton coefficient is an independent complex dyadic R-bit-per-component draw with multiplier one. Fix the other independent clause coefficients. The repair constant does not enter D. Thus at most one of the 2^(2R) draws can make D zero. If i is the representative, D has constant term one and all remaining coefficients independent. Either every nonconstant multiplier is zero, in which case D=1, or conditioning on all but one nonzero-multiplier coefficient gives the same bound. A union bound over all at most mk targets proves
+
+    Pr[any transfer zero at s] <= mk 2^(-2R).
+
+There is also a quantitative bound. For a nonrepresentative target the unit multiplier gives, for 0<tau<1/2, Pr[|D|_2<=tau | s] <= C (tau+2^(-R))^2: points on a square dyadic lattice of step 2^(-R-3) in a disc of radius tau lie in a square of side 2tau, which bounds their count. For a representative target let t=2^(k-1)-1 be the number of other terms. If all multipliers have Euclidean modulus <=4/t, their total contribution has modulus <=1/2 (each coefficient has modulus <=1/8), so |D|>=1/2. Otherwise choose a multiplier of modulus >4/t, based ONLY on s; condition on the other random coefficients and rescale the disc. The same lattice count gives Pr[|D|_2<=tau | s]<=C_k(tau+2^(-R))^2, uniformly over s. Here C_k is finite and depends only on fixed locality. The argument includes lattice boundary points and uses no independence between target events.
+
+At s the normalized target contraction norm is
+
+    |D|_2 sqrt(1+|s_i|_2^2) /
+      (||c_e||_2 prod_(j in e minus {i}) sqrt(1+|s_j|_2^2)).
+
+The denominator is bounded above by a finite constant K_k because all |s_j|_1<=1/8, all nonconstant coefficients have modulus <=1 (pivot included), and the repair constant is bounded by the fixed number of terms. Therefore Pr[any normalized target contraction norm at s <= tau/K_k] <= mk C_k(tau+2^(-R))^2. For m<=n, tau=n^(-2) (n>=2), R>=ceil(2 log2 n), this is O_k(n^(-3)). This is an analytical full-honest-law lower-bound-on-conditioning statement AT THE PLANTED POINT, not a public test, an inverter, a pathwise conditioning bound or a statement about all accepted roots. It does not exclude other exact or approximate solutions on degenerate strata.
+
+For unscaled k>=4 the full inversion problem is not resolved by these arguments. Do not select or filter a harder-looking coefficient distribution after observing solver outcomes. For further constructive work require a source-specific positive mechanism that survives public chart changes, qualifying matchings, low-radius transfer, degenerate-stratum extension, generic algebraic/CSP solvers, and the full approximate verifier. In particular avoid a uniform conditioning assumption on a single transfer across all projective charts. A label encoded by a selected root or chart needs a separate all-witness separation or quantitative ambiguity theorem.
 
 ## 5. Prior art and disposition
 
 [Aldi–Gharibian–Rudolph, ITCS 2026](https://doi.org/10.4230/LIPIcs.ITCS.2026.7), [published HTML](https://drops.dagstuhl.de/storage/00lipics/lipics-vol362-itcs2026/html/LIPIcs.ITCS.2026.7/LIPIcs.ITCS.2026.7.html), Definition 16 (normalized product energy), Lemma 14 (including the zero-transfer case), Definition 37 (normalized MHS), Theorems 9–10 (structural parameter algorithms), and the introduction's open question discussing fixed points of transfers, delimit this work. The contraction argument uses standard Banach fixed-point mathematics, not a novel complexity class. [Lee–Macris–Ravelomanana–Vantalon, arXiv:2404.18447v2](https://arxiv.org/abs/2404.18447v2) (abstract checked) studies random PRODSAT existence; [Gonzalez-Castillo–Lee–Laarman, arXiv:2603.20038](https://arxiv.org/abs/2603.20038) (abstract/introduction checked) proposes a clause-learning framework for product-state search/refutation. Neither is evidence for one-wayness of this repaired dyadic law. No priority claim or independent proof review.
 
-**Disposition:** retain the unconditional finite-bit source interface, single-clause global-degeneracy gate and public rational contraction test. DEFER the diagonally dominant control; the unrestricted repaired law is only a comparator, not an admitted candidate. General normalized coupled MHS/PRODSAT and approximate SFTA inclusion remain unresolved. No Field-15 evidence, empirical cases, implementation or N1 stage. H-A/H-B/H-C and D0 HOLD; planted-TI FROZEN; HEPMR BENCHMARK ONLY through AP103. GLOBAL NO NOMINATION.
+**Disposition:** retain the unconditional finite-bit source interface, single-clause global-degeneracy gate and public rational contraction test. DEFER the diagonally dominant control AND the unscaled 3-local law. Retain the planted-point anti-concentration bound as a source-analysis tool; unscaled higher-locality repair is only a comparator, not an admitted candidate. General normalized coupled MHS/PRODSAT and approximate SFTA inclusion remain unresolved. No Field-15 evidence, empirical cases, implementation or N1 stage. H-A/H-B/H-C and D0 HOLD; planted-TI FROZEN; HEPMR BENCHMARK ONLY through AP103. GLOBAL NO NOMINATION.
