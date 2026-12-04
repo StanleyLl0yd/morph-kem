@@ -1,5 +1,7 @@
 # 05 — Cryptanalysis ledger
 
+**2026-12-04 F0 abelian sandpile (non-A-ID).** [Clipped odometer inversion](foundation/F0-sandpile-clipped-odometer.md) uses the burning criterion to characterize legal firing vectors. Public least-action updates return their componentwise least feasible vector under the initial-height caps. Legal stabilization verifies the endpoint and every marked count. Field 15 remains unmet.
+
 **2026-12-04 F0 exact tripartite pair marginals (non-A-ID).** [Source and verifier](foundation/F0-tripartite-hypergraph-pair-margins.md) separates the full count equations by public triangle components. A published component-size bound gives polynomial any-witness recovery for the sparse source and its complement. Alternating cubes prove planted-table ambiguity above the sparse scale. Two slices reduce to integral flow on every feasible instance. Field 15 remains unmet.
 
 **2026-12-04 F0 triangle expansion (non-A-ID).** [Exact and noisy erasure analysis](foundation/F0-turnpike-erasure-triangle-expansion.md) enumerates retained triangle seeds and expands twice through three observed incidences. The bound covers fixed retention probability and sparse grids, without universal vertices. Integer difference constraints restore the original noise tolerance; grouped dynamic programming checks whole-value erasures with noise. The Connelly–Gortler–Theran LLL and matroid algorithm covers a separate sparser-retention regime with much greater precision. Field 15 remains unmet.

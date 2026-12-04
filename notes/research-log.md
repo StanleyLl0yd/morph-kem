@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-04 - Abelian sandpile with clipped firing counts
+
+[Sandpile inversion](../docs/foundation/F0-sandpile-clipped-odometer.md) specifies an unconditional graph, height and observation-mask sampler. Dhar's burning criterion makes the firing-vector constraints exact. A bounded least-action relaxation returns the componentwise least feasible firing vector, and full stabilization rechecks the endpoint and every clipped count. It succeeds on every honest output. The matched star control separates this from the vanishing probability of exact planted recovery. Field 15 remains unmet. GLOBAL NO NOMINATION.
+
 ## 2026-12-04 - Exact tripartite pair marginals
 
 [Tripartite reconstruction](../docs/foundation/F0-tripartite-hypergraph-pair-margins.md) uses an unfiltered binary product sampler and checks each count in all three marginal arrays. Public triangle components factor the exact fibre. Monotone coupling to the published uncolored component bound gives polynomial witness recovery when `p <= n^(-3/2-epsilon)` or under complementation. Above the sparse scale, alternating cubes imply vanishing planted recovery on the stated balanced law. The two-slice control has an integral-flow witness for every feasible input and exponentially small planted recovery probability at fixed density. Field 15 remains unmet. GLOBAL NO NOMINATION.
