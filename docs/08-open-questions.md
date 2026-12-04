@@ -2,6 +2,10 @@
 
 **2026-10-14 status: GLOBAL NO NOMINATION.** This is the live research gate, superseding the historical M5/K2 gates. No trapdoor, PKE, KEM or security claims. See [N1-59](107-morph-n1-59-hyperbolic-geodesic-no-go.md), [N1-58](106-morph-n1-58-principal-minors-no-go.md), [N1-57](105-morph-n1-57-radon-walsh-no-go.md), [N1-56](104-morph-n1-56-finite-bispectrum-no-go.md), [N1-55](103-morph-n1-55-adic-trie-no-go.md), [N1-54](102-morph-n1-54-hankel-realization-no-go.md), [N1-53](101-morph-n1-53-resistance-no-go.md), [N1-52](100-morph-n1-status-2026-10-14.md) and [#196](https://github.com/StanleyLl0yd/morph-kem/issues/196).
 
+## Current constructive question (2026-12-04)
+
+[Certificate-pair source design](foundation/F0-certificate-pair-source-design.md): characterize public offset correlations of a shared-geometry affine cover/hole source for intermediate codimension, with the original unconditional finite-bit law. Compare compact non-tree partition sources and established USA/Hitting algorithms. Stop on a decisive separator or mature-relation reduction; a failed attack does not establish hardness. No Field-15 approval or experiment authorization.
+
 ## Before proposing a new family
 
 1. What *mathematically independent* public relation and distribution are being specified, and why is it not de Bruijn assembly, projective frame normalization, exact electrical-resistance/Laplacian inversion, finite-field Hankel/linear-system realization, p-adic ultrametric digit-trie reconstruction, finite-field cyclic bispectrum shift reconstruction, affine Walsh-Radon inversion, anchored symmetric principal-minor sign switching, anchored rational hyperbolic-geodesic inversion, bounded-width counting DP, a finite-quotient normal form, matching/flow/rank, generic planted CSP or a relabeled mature crypto assumption? Provide positive, falsifiable **Field-15** evidence with references.
