@@ -297,3 +297,7 @@ No security claim.
 ## 2026-12-04 — F0 paired tropical factorization (non-A-ID)
 
 [Constructive paired source and cyclic equality screen](foundation/F0-paired-tropical-factorization.md): generic balanced allocations describe all optimal minor permutations, and positive decrements on a subset of a chosen optimum retain exactly the old optima containing that subset. Independent additive masks give negligible fixed-forest joint TV, yet a polynomial zero-rectangle count has Omega(n^-4) decision advantage on the full unconditional law. Exact color-class difference constraints give full original factorization witness conversion; component-based recovery is conditional only. DEFER the specified repair source, not general tropical rank. No experiments or Field-15 approval.
+
+## 2026-12-04 - F0 normalized PRODSAT transfer obstruction (non-A-ID)
+
+[Exact source, transfer zero and rational contraction section](foundation/F0-prodsat-transfer-obstruction.md): a homogeneous 2-by-2 determinant forces a local zero transfer for any single k>=3 clause, excluding a uniform global nondegeneracy premise. A public qualifying SDR and coefficient norm bounds certify a contractive coupled affine chart; bounded dyadic iterations pass the full normalized energy verifier on every draw of the scaled repair control. No global MHS attack, generated cases or Field-15 evidence.
