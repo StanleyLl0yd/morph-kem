@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-04 - Exact tripartite pair marginals
+
+[Tripartite reconstruction](../docs/foundation/F0-tripartite-hypergraph-pair-margins.md) uses an unfiltered binary product sampler and checks each count in all three marginal arrays. Public triangle components factor the exact fibre. Monotone coupling to the published uncolored component bound gives polynomial witness recovery when `p <= n^(-3/2-epsilon)` or under complementation. Above the sparse scale, alternating cubes imply vanishing planted recovery on the stated balanced law. The two-slice control has an integral-flow witness for every feasible input and exponentially small planted recovery probability at fixed density. Field 15 remains unmet. GLOBAL NO NOMINATION.
+
 ## 2026-12-04 - Triangle expansion under exact and noisy erasures
 
 [Consolidated follow-up](../docs/foundation/F0-turnpike-erasure-triangle-expansion.md) proves high-probability polynomial witness recovery without complete anchors under independent retention, when np⁴/log n tends to infinity and the grid is sufficiently sparse relative to n⁶ and the noise radius. Two expansion rounds discover all marks under the graph event. Exact and noisy pair or whole-value laws retain distinct full verifiers; bounded-error difference constraints restore the original tolerance and a grouped DP verifies noisy whole-value masks. The published Connelly–Gortler–Theran method provides a complementary high-precision regime with p at least C ln(n)/n for C>6, including a full original-verifier finish at radius 1. Field 15 remains unmet. GLOBAL NO NOMINATION.
