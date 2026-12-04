@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-04 - Paired group presentations with exact matched observables
+
+[Constructive analysis](../docs/foundation/F0-paired-simple-group-presentations.md) gives explicit triviality derivations and growing A_n permutation certificates under a bounded fixed-bit reversible word mask. A local-word congruence proves equal raw per-slot profiles through length n; the two groups have exactly trivial maps to all smaller-order finite and all solvable targets. The full nontrivial certificate fibre has n! tuples. Relator mixing alone admits a public separator; generator-trace enumeration gives a law-specific 2^{O(n log^2 n)} exact decision and nontrivial-witness upper bound without enumerating relator masks. The full raw shared-word mask and known low-index attacks require a decisive analytic comparison. HOLD, not evidence of independence from group-based search, no generated cases or canonical stage. GLOBAL NO NOMINATION.
+
 ## 2026-12-04 - Affine cover/hole density and public arrangement width
 
 [Analytical follow-up](../docs/foundation/F0-affine-cover-density-width.md) proves inverse-polynomial decision advantage for m2^(-k)=O(log n) under the unchanged fixed-bit repair law, even though the maximum overlap is Omega(sqrt(n)) with nonvanishing probability at mean two on power-of-two dimensions. Exact public subspace boundary DP and known branchwidth algorithms give quasipolynomial decision and hole recovery near power-of-two ambient dimensions. Compact unweakened irreducible partitions also admit full recovery after single-cell repair. DEFER the current tree source; no general intermediate-regime polynomial separator or cover-witness algorithm proved. Retain the paired-certificate criterion and prioritize different concrete mathematics. No generated cases, candidate, new stage or Field-15 approval. GLOBAL NO NOMINATION.

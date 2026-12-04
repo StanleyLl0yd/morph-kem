@@ -4,7 +4,7 @@
 
 ## Current constructive question (2026-12-04)
 
-[Certificate-pair source design](foundation/F0-certificate-pair-source-design.md) remains a reusable criterion. [Follow-up screens](foundation/F0-affine-cover-density-width.md) establish polynomial distinguishability in the high-codimension regime and quasipolynomial decision near power-of-two ambient dimensions, with exact conditional offset relations and growing maximum-overlap bounds. DEFER the present tree source, without claiming general intermediate-k recovery. Compact unweakened irreducible partitions remain easy; no weakened non-tree law is specified. Next: seek a qualitatively different concrete mechanism with an unconditional paired source, complete any-witness verifier and positive nearest-prior-art comparison, rather than tuning this source. No Field-15 approval or experiment authorization.
+[Certificate-pair source design](foundation/F0-certificate-pair-source-design.md) remains reusable; [tree affine pair](foundation/F0-affine-cover-density-width.md) DEFERRED. The new [paired group-presentation working source](foundation/F0-paired-simple-group-presentations.md) has exact matched quotient and raw word-profile observables, unconditional generation and complete disjoint certificates. HOLD: derive or rule out a public decoder/separator on the exact shared-word mask (free reduction, dictionary recovery, low-index degree-n action). Require positive independence evidence against established group-based search before admission. Do not iterate padding or round-count variants if the mechanism fails. No Field-15 approval or experiment authorization.
 
 ## Before proposing a new family
 
