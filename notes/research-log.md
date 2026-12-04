@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-04 - Exact turnpike erasures
+
+[Two-complete-anchor screen](../docs/foundation/F0-turnpike-erasure.md) separates independent pair and whole-value deletion and checks all observed multiplicities under their respective verifiers. Reflected components preserve every retained pair occurrence, with interval trials enforcing the grid bound. Independent dyadic erasures give an unconditional bound from the universal-vertex count and O(n⁴/M) separation failure, with an additional distance-collision term for whole-value deletion. General constant-retention and combined-noise regimes remain outside the proof. Field 15 unmet. GLOBAL NO NOMINATION.
+
 ## 2026-12-03 - Bounded-noise turnpike and cyclic beltway
 
 [Bounded-noise turnpike](../docs/foundation/F0-turnpike-bounded-noise.md) uses separated sums to label the observations and solves integer difference constraints at the original tolerance. The unconditional failure bound is O((δ+1)n⁴/M) for the stated sparse sampler. [Cyclic beltway](../docs/foundation/F0-beltway-cyclic-grid.md) gives O(n⁴/M) failure for the exact directed multiset, extends to sparse holes by complementation and gives an exact ambiguity control at half density. Field 15 remains unmet. GLOBAL NO NOMINATION.
