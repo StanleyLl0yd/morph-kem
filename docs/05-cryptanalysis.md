@@ -1,5 +1,7 @@
 # 05 — Cryptanalysis ledger
 
+**2026-12-04 F0 random order realizers (non-A-ID).** [Exact realizer search](foundation/F0-random-order-realizers.md) has polynomial witness conversion in both directions with public acyclic coloring. Transitive orientation solves the dimension-two control; a union bound gives high-probability antichain inversion in the many-order control, even when exact planted recovery vanishes. No general fixed-three-order solver is proved. Field 15 unmet.
+
 **2026-12-04 F0 abelian sandpile (non-A-ID).** [Clipped odometer inversion](foundation/F0-sandpile-clipped-odometer.md) uses the burning criterion to characterize legal firing vectors. Public least-action updates return their componentwise least feasible vector under the initial-height caps. Legal stabilization verifies the endpoint and every marked count. Field 15 remains unmet.
 
 **2026-12-04 F0 exact tripartite pair marginals (non-A-ID).** [Source and verifier](foundation/F0-tripartite-hypergraph-pair-margins.md) separates the full count equations by public triangle components. A published component-size bound gives polynomial any-witness recovery for the sparse source and its complement. Alternating cubes prove planted-table ambiguity above the sparse scale. Two slices reduce to integral flow on every feasible instance. Field 15 remains unmet.

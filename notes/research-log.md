@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-04 - Random partial-order realizers
+
+[Random order realizer search](../docs/foundation/F0-random-order-realizers.md) specifies a fixed-bit unconditional permutation law and the full exact intersection verifier. A polynomial-size directed graph of incomparable pairs gives mutually constructive witness reductions with acyclic coloring. The two-order control admits transitive-orientation inversion; the many-order control is an antichain with high probability and separates any-witness recovery from exact planted recovery. No average-case solver or hardness result for three orders is claimed. Field 15 remains unmet. GLOBAL NO NOMINATION.
+
 ## 2026-12-04 - Abelian sandpile with clipped firing counts
 
 [Sandpile inversion](../docs/foundation/F0-sandpile-clipped-odometer.md) specifies an unconditional graph, height and observation-mask sampler. Dhar's burning criterion makes the firing-vector constraints exact. A bounded least-action relaxation returns the componentwise least feasible firing vector, and full stabilization rechecks the endpoint and every clipped count. It succeeds on every honest output. The matched star control separates this from the vanishing probability of exact planted recovery. Field 15 remains unmet. GLOBAL NO NOMINATION.
