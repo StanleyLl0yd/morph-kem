@@ -268,6 +268,10 @@ Reasons include:
 
 Do not build a generalized triangulation engine, theorem-reduction generator, trapdoor, PKE or KEM until a materially new generated relation clears the MORPH-R0 paper gate.
 
+## 2026-12-04 - F0 joint observation matching and compression fork (non-A-ID)
+
+[Relative dual supports](foundation/F0-relative-dual-observation-matching.md) characterize exactly matched joint coordinate projections and adaptive transcripts; separate-channel likelihood expansion gives exact TV and weighted dual-support bounds. For separable compressed certificates with efficient local availability and reconstruction, Gaussian elimination finds a full original witness. Exact erasures give alpha=1-TV; coupled nonseparable maps require a new full-fibre proof. Known linear-code comparator, not Field-15 evidence. No generated cases.
+
 ## Persistent fatal-flaw classes
 
 - generated/planted distribution leakage;
