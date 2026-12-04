@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-04 - Affine cover/hole density and public arrangement width
+
+[Analytical follow-up](../docs/foundation/F0-affine-cover-density-width.md) proves inverse-polynomial decision advantage for m2^(-k)=O(log n) under the unchanged fixed-bit repair law, even though the maximum overlap is Omega(sqrt(n)) with nonvanishing probability at mean two on power-of-two dimensions. Exact public subspace boundary DP and known branchwidth algorithms give quasipolynomial decision and hole recovery near power-of-two ambient dimensions. Compact unweakened irreducible partitions also admit full recovery after single-cell repair. DEFER the current tree source; no general intermediate-regime polynomial separator or cover-witness algorithm proved. Retain the paired-certificate criterion and prioritize different concrete mathematics. No generated cases, candidate, new stage or Field-15 approval. GLOBAL NO NOMINATION.
+
 ## 2026-12-04 - Constructive certificate-pair source design
 
 [Certificate-pair source design](../docs/foundation/F0-certificate-pair-source-design.md) prioritizes two unconditional opposite certificate generators instead of another isolated inversion screen. The quantitative hybrid bound includes all accepted opposite-branch witnesses; the affine cover/hole example has disjoint certificate supports. An explicit fixed-bit sampler shares row-space geometry across branches. The independent-geometry comparator is distinguishable by row-space intersections; rank, overlap and partition boundaries constrain further work. Proof-complexity and finite-geometry primary sources delimit what is already known. Next: public offset-correlation analysis and comparison with compact irreducible partitions, with a stopping rule. No samples, candidate, new stage or positive Field-15 evidence. GLOBAL NO NOMINATION.

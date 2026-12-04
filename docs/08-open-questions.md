@@ -4,7 +4,7 @@
 
 ## Current constructive question (2026-12-04)
 
-[Certificate-pair source design](foundation/F0-certificate-pair-source-design.md): characterize public offset correlations of a shared-geometry affine cover/hole source for intermediate codimension, with the original unconditional finite-bit law. Compare compact non-tree partition sources and established USA/Hitting algorithms. Stop on a decisive separator or mature-relation reduction; a failed attack does not establish hardness. No Field-15 approval or experiment authorization.
+[Certificate-pair source design](foundation/F0-certificate-pair-source-design.md) remains a reusable criterion. [Follow-up screens](foundation/F0-affine-cover-density-width.md) establish polynomial distinguishability in the high-codimension regime and quasipolynomial decision near power-of-two ambient dimensions, with exact conditional offset relations and growing maximum-overlap bounds. DEFER the present tree source, without claiming general intermediate-k recovery. Compact unweakened irreducible partitions remain easy; no weakened non-tree law is specified. Next: seek a qualitatively different concrete mechanism with an unconditional paired source, complete any-witness verifier and positive nearest-prior-art comparison, rather than tuning this source. No Field-15 approval or experiment authorization.
 
 ## Before proposing a new family
 
