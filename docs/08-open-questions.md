@@ -4,7 +4,7 @@
 
 ## Current constructive question (2026-12-04)
 
-[Certificate-pair source design](foundation/F0-certificate-pair-source-design.md) remains a reusable criterion. [Follow-up screens](foundation/F0-affine-cover-density-width.md) establish polynomial distinguishability in the high-codimension regime and quasipolynomial decision near power-of-two ambient dimensions, with exact conditional offset relations and growing maximum-overlap bounds. DEFER the present tree source, without claiming general intermediate-k recovery. Compact unweakened irreducible partitions remain easy; no weakened non-tree law is specified. Next: seek a qualitatively different concrete mechanism with an unconditional paired source, complete any-witness verifier and positive nearest-prior-art comparison, rather than tuning this source. No Field-15 approval or experiment authorization.
+[Certificate-pair source design](foundation/F0-certificate-pair-source-design.md) remains reusable; [tree affine pair](foundation/F0-affine-cover-density-width.md) DEFERRED. The [paired group-presentation source](foundation/F0-paired-simple-group-presentations.md) has exact matched quotient and raw word-profile observables, but public fragment closure gives exact decision and trivial-branch recovery; DEFER, nontrivial degree-n witness search remains unsolved. The distinct [paired modular gain source](foundation/F0-paired-modular-gain-sources.md) matches all nonwinding joint observations and exponentially closely matches every fixed simple winding-cycle marginal, yet public repeated-difference synchronization gives polynomial full-witness recovery with probability tending to one on both branches; DEFER. Retain the joint cycle-image/coset criterion and original certificate-pair framework. Next: seek a genuinely independent mathematical mechanism surviving both public consequence closure and global dictionary/gauge synchronization, rather than tuning these sources. No Field-15 approval or experiment authorization.
 
 ## Before proposing a new family
 
@@ -15,6 +15,8 @@
 5. What independent source distribution, negative control, complete predeclared enumeration horizon, budget and original-verifier cross-check would actually falsify the new claim?
 6. Does the proposed relation admit meaningful quantum search, hidden-shift, hidden-subgroup or other accelerations after the best known classical reduction?
 7. How can independent reviewers reproduce reported issue-only research? N1-46..49 and N1-51 bundles were not committed; do not represent this repository as containing their full experiments.
+
+[Relative dual observation matching](foundation/F0-relative-dual-observation-matching.md) supplies an exact constructive joint-profile criterion, including cyclic overlaps within eligible dependency sets, and a complete-verifier ambiguity criterion for separable compression. The next independent source must supply a mathematically motivated **nonseparable** observation map with proven full-fibre branch separation or a quantitative ambiguity bound, rather than tuning the linear erasure control. Field 15 unmet.
 
 The [Zhao source screen](foundation/F0-random-sum-difference-fibres.md) resolves the any-witness question for the unconditional uniform subset model. On this law, full central bands give high-probability polynomial witness recovery even with large fibres. The independent Field 15 search continues.
 
@@ -27,6 +29,8 @@ The [random order realizer screen](foundation/F0-random-order-realizers.md) supp
 The [clipped sandpile odometer screen](foundation/F0-sandpile-clipped-odometer.md) resolves any-witness recovery for the specified unconditional source. Its proof covers recurrent endpoints and initial caps preserved by the public relaxation. Field 15 remains open for an independent source that survives such public witness algorithms.
 
 The [tripartite pair-marginal screen](foundation/F0-tripartite-hypergraph-pair-margins.md) gives a polynomial witness algorithm below the sparse scale and for the complementary near-full regime. Above the sparse scale, alternating moves can make the planted table statistically unrecoverable. Any-witness search at those balanced densities remains open in this screen. The two-slice flow control resolves the any-witness problem there for every feasible input.
+
+The distinct [paired tropical factorization screen](foundation/F0-paired-tropical-factorization.md) proves a constructive unconditional factorization/minor pair and exact optimal-assignment repair lemma. Even negligible fixed-forest joint TV coexists with inverse-polynomial public equality-count advantage. Full factorization certificates are equivalent to coloring cells into feasible difference-constraint classes. DEFER the monotone-repair law; general source inversion remains unresolved. Future independent sources must screen cyclic constraint-profile matching, not merely raw local marginals. No new experiment authorization.
 
 ## Required procedure
 
