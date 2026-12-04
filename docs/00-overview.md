@@ -28,6 +28,8 @@ MORPH-KEM is a **research-only, attack-first search for an independently motivat
 
 **2026-12-03 turnpike extensions.** [Bounded integer noise](foundation/F0-turnpike-bounded-noise.md) admits polynomial witness recovery at the original radius in a separated sparse regime. [Cyclic reconstruction](foundation/F0-beltway-cyclic-grid.md) admits polynomial recovery for sparse sets and sparse complements, with exact ambiguity on some balanced instances.
 
+**2026-12-04 sparse complex approximate-root screen.** [Isolated leading exponent and public logarithmic contraction](foundation/F0-sfta-isolated-leading-exponent.md) give polynomial bit-time bounded-radius residual witnesses of both real-part signs on the specified high-degree class. Retain the certified local analytic section; no general SFTA/MHS reduction or hardness claim. Field 15 unmet.
+
 **2026-12-03 turnpike reconstruction.** [Exact distance multisets on a finite grid](foundation/F0-turnpike-finite-grid.md) admit deterministic polynomial witness recovery with failure probability O(n⁴/M) on the specified grid source for M ≥ 2n positions. The verifier checks every distance multiplicity. Field 15 remains unmet.
 
 **2026-12-03 additive reconstruction boundary.** [Exact joint sum and difference supports](foundation/F0-random-sum-difference-fibres.md) admit deterministic polynomial any-witness search with high probability on Zhao's uniform subset source. The construction uses simultaneous coverage of both central bands and checks both masks in full. Field 15 remains unmet.

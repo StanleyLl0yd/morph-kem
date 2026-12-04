@@ -24,6 +24,8 @@ The [random order realizer screen](foundation/F0-random-order-realizers.md) supp
 
 The [clipped sandpile odometer screen](foundation/F0-sandpile-clipped-odometer.md) resolves any-witness recovery for the specified unconditional source. Its proof covers recurrent endpoints and initial caps preserved by the public relaxation. Field 15 remains open for an independent source that survives such public witness algorithms.
 
+The [sparse complex approximate-root screen](foundation/F0-sfta-isolated-leading-exponent.md) identifies an exact literature boundary and a polynomial public section for the specified isolated-leading-exponent class, with both half-plane label witnesses. Do not tune that class; any coupled approximate system needs a source law and all normalized accepted witness charts screened. No Field-15 evidence.
+
 The [tripartite pair-marginal screen](foundation/F0-tripartite-hypergraph-pair-margins.md) gives a polynomial witness algorithm below the sparse scale and for the complementary near-full regime. Above the sparse scale, alternating moves can make the planted table statistically unrecoverable. Any-witness search at those balanced densities remains open in this screen. The two-slice flow control resolves the any-witness problem there for every feasible input.
 
 ## Required procedure
