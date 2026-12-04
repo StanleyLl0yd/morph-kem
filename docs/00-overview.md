@@ -60,6 +60,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **Foundation source-first update (2026-10-16):** [Finite-field matroid realization boundary](foundation/F0-matroid-realization-boundaries.md) proves full-original-verifier public sections for rank two, a scoped frame-generated rank-three class, and near-certain honest-law inversion for large-field uniform matroids of any fixed rank. This is **classical geometry/coding-theory prior art**, analytical only, **no positive Field 15**. The [active F0 programme #208](https://github.com/StanleyLl0yd/morph-kem/issues/208) supersedes treating unallocated N1-60 as an automatic source experiment.
 
+**2026-12-04 paired tropical factorization.** [Min-plus allocation fibres and cyclic equality-count screen](foundation/F0-paired-tropical-factorization.md) gives disjoint bounded factorization/unique-assignment-minor certificates, exact optimal matching repair and negligibly close fixed forest marginals. A polynomial rectangle-count distinguisher nevertheless has inverse-polynomial advantage. Exact color-class difference constraints preserve original factorization witnesses. DEFER the monotone-repair source; Field 15 unmet.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.

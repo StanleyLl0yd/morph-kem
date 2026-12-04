@@ -26,6 +26,8 @@ The [clipped sandpile odometer screen](foundation/F0-sandpile-clipped-odometer.m
 
 The [tripartite pair-marginal screen](foundation/F0-tripartite-hypergraph-pair-margins.md) gives a polynomial witness algorithm below the sparse scale and for the complementary near-full regime. Above the sparse scale, alternating moves can make the planted table statistically unrecoverable. Any-witness search at those balanced densities remains open in this screen. The two-slice flow control resolves the any-witness problem there for every feasible input.
 
+The distinct [paired tropical factorization screen](foundation/F0-paired-tropical-factorization.md) proves a constructive unconditional factorization/minor pair and exact optimal-assignment repair lemma. Even negligible fixed-forest joint TV coexists with inverse-polynomial public equality-count advantage. Full factorization certificates are equivalent to coloring cells into feasible difference-constraint classes. DEFER the monotone-repair law; general source inversion remains unresolved. Future independent sources must screen cyclic constraint-profile matching, not merely raw local marginals. No new experiment authorization.
+
 ## Required procedure
 
 Publish all **15 fields** in [MORPH-R0](97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family) *before source samples*. Only a concrete relation that passes the novelty screen may justify a bounded attack-first experiment.
