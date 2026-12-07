@@ -74,6 +74,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-04 normalized coupled PRODSAT.** [Unavoidable transfer zeros and public contraction](foundation/F0-prodsat-transfer-obstruction.md) specifies a fixed-bit witness-bearing coefficient-repair source and full projective approximate verifier. Any single clause of locality at least three has a transfer zero somewhere; a public rational contraction criterion gives polynomial original-verifier recovery for the diagonally dominant coupled control and unscaled 3-local law. A separate planted-point transfer anti-concentration bound does not give a public inverter for higher locality. General MHS/PRODSAT remains unresolved; Field 15 unmet.
 
+**2026-12-07 permutation embedding comparator.** [Honest source and constructive witness multiplicity](foundation/F0-permutation-embedding-fibre.md) gives exact ideal posterior/null size bias, a polynomial public greedy section above quadratic text size, concentration of local replacements and simultaneous independent replacements producing exponentially many accepted witnesses in the stated regime. Exact-secret failure and rare null support do not establish any-witness hardness. DEFER dense; established PPM is comparator only, Field 15 unmet.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.
