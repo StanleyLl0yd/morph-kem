@@ -60,3 +60,60 @@ The sampler of Section 1 produces a genuine complete certificate on every tape b
 Related recent literature: [Fernandez, Strong discrete Morse theory](https://doi.org/10.1017/prm.2025.10105), 2026, studies internal strong collapses and reduced CW structures, not a source-exact inverter for our ordinary elementary-collapse verifier. [Holleben, From points to complexes: A concept of unexpectedness for simplicial complexes](https://doi.org/10.1112/jlms.70632), published July 9, 2026, connects collapsibility to boundary-map triangularity and algebraic parameter properties; these algebraic statements do not imply recovery of a collapse sequence from an expansion law. HTML introduction/abstract and relevant indexed text checked; classical cited abstracts and theorem descriptions checked, not full external proof audit.
 
 **Disposition:** retain the exact full-witness dual-tree/cycle-cut reduction and matroid-repair sufficient section. REJECT endpoint-only branch binding; DEFER sources where the public repair condition holds with overwhelming probability (or more generally with nonnegligible probability for a strong OWF claim). The explicit expansion law remains **HOLD, exploratory proof-search comparator**, not an admitted independent mechanism. Its source-specific average-case inversion, coupling and Field-15 differentiation are unresolved; NP-completeness of general collapsibility supplies none of them. A worthwhile reopening must establish a growing genuinely coupled law with quantitative mass outside the public repair/decomposition screens and source-specific structural reason for difficulty of finding a good tree, not simply more expansions or a small random-tree success ratio. Screen quantum tree search and known algorithms only on a precisely justified surviving law; no claim of quantum resistance, and no experiments before complete MORPH-R0 admission. Analytical self-review, not independent expert validation. H-A/H-B/H-C, D0 HOLD; planted-TI FROZEN; HEPMR BENCHMARK ONLY through AP103. N1-59 canonical, N1-60 free; GLOBAL NO NOMINATION.
+
+## 6. Source-exact vertex-decomposition survival and a matched easy shadow
+
+**2026-12-07 follow-up; same original n^2-step modulo sampler, not a new source variant or an experiment.** This resolves the vertex-wedge part of the distributional question in Section 5, while leaving matroid repair, other decompositions and inversion unresolved.
+
+### 6.1 Exact public block structure
+
+At every step let G be the graph of all edges not incident to the fixed base vertex 1, on N=n-1 vertices, and let H be the graph on those vertices with uv an edge iff the triangle {1,u,v} is present. Every edge 1u is present throughout. The connected-component partitions of G and H are identical throughout the honest process.
+
+Initially both have the three-vertex clique on {2,3,4} and isolated remaining vertices. A triangle/edge expansion that adds a cross-component edge uv must have third vertex 1: a different common neighbor would already put u,v in the same component of G. Such a move adds uv to both G and H, joining the same two components. Every other triangle/edge expansion adds edges within existing components, and a tetrahedron/triangle expansion changes no graph edge and can only add to H an edge already in G. The claim follows by induction. This uses all actions, including no-ops and the nonuniform modulo weights.
+
+All nonroot vertices of any simplex lie in one component C of G, because they are pairwise joined by edges. Hence K is a wedge at 1 of the induced complexes K[C union {1}]. The 1-skeleton of each part with |C|>=2 is 2-vertex-connected: deleting 1 leaves connected C, while deleting any other vertex leaves the universal vertex 1. Singleton parts are bridges. These are precisely the maximal graph blocks; no decomposition of the original complex as a vertex-wedge of smaller parts can split a nonsingleton block. Indeed a vertex-wedge induces a graph cut vertex separating the parts. This does not exclude other separator or collapse-induced decompositions.
+
+The full collapse-to-a-vertex relation decomposes exactly across these parts as an existence and polynomial witness-conversion statement. By Section 2 any accepted witness can be rerooted at 1. Each pair then belongs to a unique part (the vertex 1 itself is never deleted), and simplices from other parts cannot be proper cofaces of either simplex. Restricting the ordered pairs to a part gives a legal sequence to 1; conversely concatenate such sequences. In particular bounded block size, or block size small enough for brute-force search, is an actual public inverter, not just a graph statistic.
+
+### 6.2 A linear-size block with exponentially high probability
+
+**Theorem.** For n>=64, the original honest output has a component of G of size strictly greater than n/16 with probability at least 1-exp(-n). Consequently it has a 2-vertex-connected graph block of size >n/16+1 with at least that probability. No conditioning or removal of any honest tape is used.
+
+Proof. Fix the complete past at a step where the largest G-component has size s<=n/16. There are exactly
+
+    M = (N^2 - sum_C |C|^2)/2 >= N(N-s)/2 >= n^2/3
+
+distinct legal component-merging actions, namely the triangle/edge expansions adding uv and {1,u,v} for each pair in distinct components. The two other edges exist, the missing edge implies the triangle is absent, and the new triangle has no old tetrahedral coface, so the incidence cap is preserved. No other action merges components.
+
+Let A be the number of ALL legal actions including the no-op. Cross-component actions number at most n^2/2. For within-component triangle/edge expansions there are at most N(s-1)/2 candidate unordered endpoint pairs and at most s possible common neighbors per pair (including 1), giving at most n s^2/2 actions. For tetrahedron/triangle expansions, exactly three other triangles of the tetrahedron must already exist. For each present triangle, there are at most s possible fourth vertices of a legal tetrahedron: any nonroot vertices must belong to its same component, and the root is the sole extra option for a nonroot triangle. Count candidate incidences and divide by three. The number of present triangles is at most 4+n^2 since every non-no-op step adds exactly one. Thus
+
+    A <= 1 + n^2/2 + n s^2/2 + s(4+n^2)/3
+      <= n^3/24              (n>=64, s<=n/16).
+
+For the last inequality, divide by n^3 and bound the terms by 1/64^3 + 1/128 + 1/512 + 1/48 + 1/(12*64^2), whose sum is <1/24.
+
+Write Q=2^B for the original fixed-bit range. The specified B ensures Q>=A at every step. Each action has probability at least floor(Q/A)/Q>=1/(2A), including when Q is not divisible by A. The conditional probability of a merge before the first crossing of n/16 is therefore >=M/(2A)>=4/n.
+
+For a self-contained tail bound, let X_t be the indicator of a component merger at step t until the first crossing, and set X_t=1 deterministically at all subsequent steps. This auxiliary variable is only used in the proof, not in the generator. For every history, E[exp(-X_t)|past]<=1-(1-exp(-1))*4/n. Iterated conditional expectation yields
+
+    E exp(-sum_(t=1)^(n^2) X_t)
+       <= (1-4(1-exp(-1))/n)^(n^2)
+       <= exp(-4(1-exp(-1))*n).
+
+On the event that the crossing never occurs, sum X_t is at most N-1<n (each merger decreases the number of components by one). Hence the probability of this event is at most exp(n) times the above expectation, which is <exp(-n). Monotonicity of G preserves the large component to the final step. This proves the theorem.
+
+The result excludes the particular constant-size vertex-wedge amplification counterexample of Section 5 on all but exponentially small mass of THIS law. It does not bound the difficulty of the large block, the size of its residual stopping sets, its treewidth after safe reductions, or the chance of success of matroid repair. Large graph blocks alone do not measure nonlocal collapse difficulty.
+
+### 6.3 Exact matched graph-projection controls
+
+On the same random tape, run the honest generator unchanged. Define its shadow L by retaining the initial base and exactly the triangle/edge expansions of that tape, in their original order, omitting all later tetrahedron/triangle expansions. This defines a joint distribution on (K,L), not a public algorithm for extracting L from K.
+
+Every retained expansion is legal: its two old edges and all vertices are unchanged by omitted tetrahedron moves; its new edge is absent immediately before the move, implying its new triangle is absent as well. No new tetrahedra beyond the initial one occur. Therefore L is collapsible and has precisely the same 1-skeleton as K on EVERY tape (indeed the same graph at every step, if omitted steps are treated as no-ops). The subcomplex L is contained in K and has the same number of edge births and their same triangle witnesses. It retains all four base triangles.
+
+There is a deterministic polynomial public full-verifier inverter for L without knowing its tape: remove the sole tetrahedron with the triangle {2,3,4}, which is free, then peel free edge/triangle pairs in any order, followed by graph-tree collapse. A successful triangle phase exists by reversing the retained expansions and collapsing the remaining cone base; the same tetrahedron removal can be performed first since it does not remove any later expansion pair and creates no cofaces. Section 2's stopping-set argument guarantees arbitrary greedy peeling succeeds. The inverter can verify every original step. This control is not a source-recovery attack on K.
+
+Even a deterministic public control matching the graph projection is possible: take the cone with apex 1 over the graph G viewed as a one-dimensional complex with the single triangle {2,3,4} filled in. It has exactly the same 1-skeleton, satisfies the triangle incidence cap (one tetrahedron), and collapses by pairing each nonempty nonroot simplex with its union with {1} in decreasing dimension. This control matches the entire graph distribution, including the large-block theorem, not the joint triangle/tetrahedron profile or the distribution of full K.
+
+These comparisons isolate the required additional mechanism: the extra tetrahedron/triangle births must obstruct public selection of a good dual tree even though a collapsible graph-identical shadow exists. In particular the large-block property is a necessary-screen improvement only, NOT positive Field-15 evidence, cryptographic entropy evidence, a hardness lower bound, or a candidate. The original source remains HOLD; no experiments or N1 allocation. Before allocating more effort, require a quantitative source-specific result on the obstruction due to those extra births (survival of matroid repair and other public sections, or a genuine new constructive coupling). Otherwise defer rather than tune growth parameters.
+
+**Literature boundary.** [Korandi, Peled and Sudakov, A Random Triadic Process](https://doi.org/10.1137/15M1012487) studies star-started edge additions constrained by an independently sampled 3-uniform hypergraph; its propagation theorem concerns that distinct random law. [Random Simple-Homotopy Theory](https://doi.org/10.1007/s41468-023-00139-4) studies simplification with collapses and pure expansions followed by collapses, not the fixed-length monotone modulo law or the original collapse-only certificate relation here. Publisher abstract/HTML checked; the elementary source-specific theorem above is self-contained, no priority or exhaustive prior-art claim. No external proof review, generated cases, candidate implementation, Field-15 evidence or canonical stage.
