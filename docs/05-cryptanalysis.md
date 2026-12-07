@@ -317,3 +317,7 @@ No security claim.
 ## 2026-12-04 - F0 normalized PRODSAT transfer obstruction (non-A-ID)
 
 [Exact source, transfer zero and rational contraction section](foundation/F0-prodsat-transfer-obstruction.md): a homogeneous 2-by-2 determinant forces a local zero transfer for any single k>=3 clause, excluding a uniform global nondegeneracy premise. A public qualifying SDR and coefficient norm bounds certify a contractive coupled affine chart; bounded dyadic iterations pass the full normalized energy verifier on every draw of the scaled repair control and unscaled 3-local law. The unscaled fixed-locality source has a planted-point transfer small-ball bound O_k(mk(tau+2^-R)^2), not a full-fibre or pathwise result. No global MHS attack, generated cases or Field-15 evidence.
+
+## 2026-12-07 - F0 posterior certificate recombination (non-A-ID)
+
+[Exact source-weighted recombination and list overlap](foundation/F0-posterior-certificate-recombination.md): under a proved conditional-product honest law and efficient local source posterior samplers, one-pair success is delta(1+chi^2(H||Q)), and T-pair failure is at most 1/(delta(T+1)). Two-list second moment accounts for shared samples. Uniform common-tag direct sampling has delta=2^-ell, with exact posterior operator overlap. Complementary halves defeat naive matching but have a public full-verifier section on every tape; low overlap is not hardness. No general coupled-source inverter, experiments or Field-15 evidence.

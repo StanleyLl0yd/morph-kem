@@ -82,6 +82,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-04 normalized coupled PRODSAT.** [Unavoidable transfer zeros and public contraction](foundation/F0-prodsat-transfer-obstruction.md) specifies a fixed-bit witness-bearing coefficient-repair source and full projective approximate verifier. Any single clause of locality at least three has a transfer zero somewhere; a public rational contraction criterion gives polynomial original-verifier recovery for the diagonally dominant coupled control and unscaled 3-local law. A separate planted-point transfer anti-concentration bound does not give a public inverter for higher locality. General MHS/PRODSAT remains unresolved; Field 15 unmet.
 
+**2026-12-07 posterior certificate recombination.** [Exact source-weighted compatibility and two-list search](foundation/F0-posterior-certificate-recombination.md) gives a full-verifier recombination success identity delta(1+chi-square), a bounded repeated-attempt failure guarantee and shared-index second moments. An unconditional common-tag source admits exact posterior overlap accounting. Complementary observed halves give exponentially poor local sampling-based matching yet a deterministic joint section. Selection tool only; Field 15 unmet.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.
