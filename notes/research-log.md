@@ -1,5 +1,13 @@
 # MORPH-KEM research log
 
+## 2026-12-07 - Discrete-topological collapse certificates and cycle/cut repair
+
+[Analytical source and full-witness reduction](../docs/foundation/F0-collapse-dual-tree-cycle-obstruction.md): exact dual-tree/stopping-set and generating-spanning-tree equivalences, binary cycle/cut obstructions, cographic/partition matroid repair, source-exact large graph block with probability >=1-exp(-n), and matched easy shadow. Final decisive section: public star triangle closure selects an independent boundary basis; acyclicity and incidence cap force its complement to be a dual spanning tree. Construct a full original collapse in polynomial time on EVERY honest tape, including relabelings. REJECT the explicit source, preserve all intermediate structural tools; no general spanning-tree-selection algorithm, external proof review, cases, code, N1 allocation or Field-15 approval. GLOBAL NO NOMINATION.
+
+## 2026-12-07 - Sparse-noise degree fibres and full connected witnesses
+
+[Analytical source and attack gate](../docs/foundation/F0-degree-fibre-sparse-noise-enumeration.md) adapts Gaudio et al.'s endpoint-pairing count to any planted graph and proves conditional-on-plant polynomial expected complete f-factor enumeration below and at 2mp=1, extending to a bounded near-critical window; every output is checked against the original graph predicate. For a finite-bit Prüfer planted-tree source the full posterior is uniform, matched-null likelihood is exact, and degree-preserving switches give positive ambiguity despite efficient any-witness inversion. Short-list and joint-containment extensions retain the useful constructive criterion. DEFER screened regimes, not a general connected-factor solver. No cases, code, Field-15 approval or N1 allocation. GLOBAL NO NOMINATION.
+
 ## 2026-12-04 - Paired modular gain sources
 
 [Constructive analysis and full-witness attack](../docs/foundation/F0-paired-modular-gain-sources.md) gives a fixed-bit unconditional pair of opposite modular policy/potential certificates. All nonwinding joint label observations match exactly; every fixed simple winding incidence-cycle marginal is exponentially close, with an exact conditional joint cycle-image criterion. Nevertheless common-neighbor difference modes and layer dictionary translations give polynomial original-verifier witness recovery on both branches with probability tending to one. DEFER this geometry and law; preserve exact observation theorems and screen future sources for global synchronization as well as local consequence closure. No samples, implementation, new canonical stage or independence claim. GLOBAL NO NOMINATION.
@@ -15,6 +23,14 @@
 ## 2026-12-04 - Constructive certificate-pair source design
 
 [Certificate-pair source design](../docs/foundation/F0-certificate-pair-source-design.md) prioritizes two unconditional opposite certificate generators instead of another isolated inversion screen. The quantitative hybrid bound includes all accepted opposite-branch witnesses; the affine cover/hole example has disjoint certificate supports. An explicit fixed-bit sampler shares row-space geometry across branches. The independent-geometry comparator is distinguishable by row-space intersections; rank, overlap and partition boundaries constrain further work. Proof-complexity and finite-geometry primary sources delimit what is already known. Next: public offset-correlation analysis and comparison with compact irreducible partitions, with a stopping rule. No samples, candidate, new stage or positive Field-15 evidence. GLOBAL NO NOMINATION.
+## 2026-12-07 - Globally binding complementarity residuals and scalar Schur closure
+
+[Analytical design and falsification](../docs/foundation/F0-complementarity-residual-fibre-and-rank-one-section.md) proves global residual bijectivity with exact P-LCP witness conversion, a fixed-bit paired source, and polynomial exact rank-one update/coordinate-extension reductions via determinant slopes and rational bisection. A cyclic nonmonotone control has exact proper-subset joint matching and unique full certificates yet a deterministic public section on every draw. DEFER the controls; mature P-LCP comparator only. Revised Pessiland and nondeterministic Kolmogorov literature screened at selected statement level; no assumption transfer. No cases, code, Field-15 approval or N1 allocation. GLOBAL NO NOMINATION.
+
+
+## 2026-12-04 - PRODSAT pinning and Hall slack
+
+[Analytical extension criterion](../docs/foundation/F0-prodsat-pinning-hall-boundary.md) gives universal exact coordinate extension iff a covering SDR avoids the pinned set; a Hall-deficient collection has an explicit product-clause counterexample. All prescribed legal dyadic pins extend under the stated normalized energy/precision bound; any two realizable pin-only labels have opposite-branch ambiguity one. DEFER that mechanism; no general MHS inversion or Field-15 evidence. Zero new cases, implementation or N1 allocation. GLOBAL NO NOMINATION.
 
 ## 2026-12-04 - Random partial-order realizers
 
