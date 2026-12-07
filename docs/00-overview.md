@@ -56,6 +56,8 @@ MORPH-KEM is a **research-only, attack-first search for an independently motivat
 
 **2026-10-22 literature-to-source intake:** [Quantum stabilizer / symplectic-noise and multivariate exponential equations](foundation/F0-external-symplectic-noise-exponential-intake.md) provide higher-quality **independent published comparators**, not novel MORPH hardness. SympLPN decision differs sharply from unrestricted any-error verification; a rigorous generic low-noise (2^{O(sqrt nlog n)}) error-support distinguisher/search upper bound is recorded. No Field-15 admission or candidate; source/quantifier/quantum/bitlength review remains mandatory.
 
+**2026-12-07 complementarity residual design.** [Globally binding residual maps and rank-one sections](foundation/F0-complementarity-residual-fibre-and-rank-one-section.md) construct exact paired full-fibre separation and prove a polynomial-bit-time rank-one extension reduction for public P-matrix decompositions. A cyclic nonmonotone source also has exact local joint matching but deterministic full inversion; DEFER. General residual search is a mature P-LCP comparator, not an independent foundation. Field 15 unmet.
+
 ## Current program
 
 - ~80% genuinely new mathematics and public any-witness inversion attacks, recorded in [#196](https://github.com/StanleyLl0yd/morph-kem/issues/196).
