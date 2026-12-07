@@ -10,6 +10,8 @@
 
 [PRODSAT pinning boundary](foundation/F0-prodsat-pinning-hall-boundary.md): reject coordinate-local branch separation whenever a covering SDR avoids the label coordinates and both predicates have legal grid pins at the stated precision. Failure of the deleted-matching test is not evidence of separation. Require a genuinely coupled full-approximate-fibre invariant, not another scale/locality variant.
 
+[SOS public-face screen](foundation/F0-sos-thickened-subspace-face.md): even high-order singularities of a hidden linear subspace expose the full Gram face by directional derivative identities. A publicly recoverable face with a short interior witness admits an exact polynomial section. REJECT the explicit source; do not mistake numerical ill-conditioning or a sampled low rank for hardness. Seek nonseparable certificate mechanisms beyond mature convex and rank-constrained feasibility.
+
 ## Before proposing a new family
 
 1. What *mathematically independent* public relation and distribution are being specified, and why is it not de Bruijn assembly, projective frame normalization, exact electrical-resistance/Laplacian inversion, finite-field Hankel/linear-system realization, p-adic ultrametric digit-trie reconstruction, finite-field cyclic bispectrum shift reconstruction, affine Walsh-Radon inversion, anchored symmetric principal-minor sign switching, anchored rational hyperbolic-geodesic inversion, bounded-width counting DP, a finite-quotient normal form, matching/flow/rank, generic planted CSP or a relabeled mature crypto assumption? Provide positive, falsifiable **Field-15** evidence with references.

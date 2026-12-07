@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-07 - Exact SOS certificates and hidden thickened-subspace faces
+
+[Analytical source and attack gate](../docs/foundation/F0-sos-thickened-subspace-face.md) proves a polynomial exact rational section with a public face and short relative-interior witness, and the convex range-span criterion. An unconditional triangularly masked high-order linear-ideal-power SOS source exposes its hidden subspace through directional derivative identities of the first homogeneous part; all original Gram certificates are confined to the recovered minimal face. Full inversion on every honest tape; REJECT the control. Near-feasible repeated-squaring LMI with immediate exact inversion separates ill-conditioning from hardness. Mature SDP/proof-automatability literature screened; no samples, implementation, independent proof review, Field-15 approval or N1 allocation. GLOBAL NO NOMINATION.
+
 ## 2026-12-04 - Paired modular gain sources
 
 [Constructive analysis and full-witness attack](../docs/foundation/F0-paired-modular-gain-sources.md) gives a fixed-bit unconditional pair of opposite modular policy/potential certificates. All nonwinding joint label observations match exactly; every fixed simple winding incidence-cycle marginal is exponentially close, with an exact conditional joint cycle-image criterion. Nevertheless common-neighbor difference modes and layer dictionary translations give polynomial original-verifier witness recovery on both branches with probability tending to one. DEFER this geometry and law; preserve exact observation theorems and screen future sources for global synchronization as well as local consequence closure. No samples, implementation, new canonical stage or independence claim. GLOBAL NO NOMINATION.
