@@ -1,5 +1,13 @@
 # MORPH-KEM research log
 
+## 2026-12-04 - Paired modular gain sources
+
+[Constructive analysis and full-witness attack](../docs/foundation/F0-paired-modular-gain-sources.md) gives a fixed-bit unconditional pair of opposite modular policy/potential certificates. All nonwinding joint label observations match exactly; every fixed simple winding incidence-cycle marginal is exponentially close, with an exact conditional joint cycle-image criterion. Nevertheless common-neighbor difference modes and layer dictionary translations give polynomial original-verifier witness recovery on both branches with probability tending to one. DEFER this geometry and law; preserve exact observation theorems and screen future sources for global synchronization as well as local consequence closure. No samples, implementation, new canonical stage or independence claim. GLOBAL NO NOMINATION.
+
+## 2026-12-04 - Paired group presentations with exact matched observables
+
+[Constructive analysis](../docs/foundation/F0-paired-simple-group-presentations.md) gives explicit triviality derivations and growing A_n permutation certificates under a bounded fixed-bit reversible word mask. A local-word congruence proves equal raw per-slot profiles through length n; the two groups have exactly trivial maps to all smaller-order finite and all solvable targets. The full nontrivial certificate fibre has n! tuples. Relator mixing alone admits a public separator; generator-trace enumeration gives a law-specific 2^{O(n log^2 n)} exact decision and nontrivial-witness upper bound without enumerating relator masks. Public substring saturation recovers masked seed identities without either mask, constant-block matching proves identity words, and proof-carrying free-group folding gives an exact polynomial separator and a bounded accepted trivial-branch proof on every draw. DEFER the exact raw source; no polynomial nontrivial-representation recovery. Retain the constructive matched-profile theorem and the reusable fragment-closure gate. No independence claim, generated cases or canonical stage. GLOBAL NO NOMINATION.
+
 ## 2026-12-04 - Affine cover/hole density and public arrangement width
 
 [Analytical follow-up](../docs/foundation/F0-affine-cover-density-width.md) proves inverse-polynomial decision advantage for m2^(-k)=O(log n) under the unchanged fixed-bit repair law, even though the maximum overlap is Omega(sqrt(n)) with nonvanishing probability at mean two on power-of-two dimensions. Exact public subspace boundary DP and known branchwidth algorithms give quasipolynomial decision and hole recovery near power-of-two ambient dimensions. Compact unweakened irreducible partitions also admit full recovery after single-cell repair. DEFER the current tree source; no general intermediate-regime polynomial separator or cover-witness algorithm proved. Retain the paired-certificate criterion and prioritize different concrete mathematics. No generated cases, candidate, new stage or Field-15 approval. GLOBAL NO NOMINATION.
@@ -23,6 +31,10 @@
 ## 2026-12-04 - Triangle expansion under exact and noisy erasures
 
 [Consolidated follow-up](../docs/foundation/F0-turnpike-erasure-triangle-expansion.md) proves high-probability polynomial witness recovery without complete anchors under independent retention, when np⁴/log n tends to infinity and the grid is sufficiently sparse relative to n⁶ and the noise radius. Two expansion rounds discover all marks under the graph event. Exact and noisy pair or whole-value laws retain distinct full verifiers; bounded-error difference constraints restore the original tolerance and a grouped DP verifies noisy whole-value masks. The published Connelly–Gortler–Theran method provides a complementary high-precision regime with p at least C ln(n)/n for C>6, including a full original-verifier finish at radius 1. Field 15 remains unmet. GLOBAL NO NOMINATION.
+
+## 2026-12-04 - Sign-coherent tripartite matching source
+
+[Analytical source screen](../docs/foundation/F0-sign-coherent-tripartite-matchings.md) proves an alternating-component full-fibre parity criterion, a growing unconditional degree-two pair with disjoint label fibres, exact individual pair-view matching and two matched joint views. The remaining two-view partition leak and full degree-two bipartite coloring section give deterministic public recovery on every honest output. Exact label-fibre counts; no unrestricted matching theorem. DEFER the source, retain design tests; no samples, implementation, Field-15 approval or N1 allocation. GLOBAL NO NOMINATION.
 
 ## 2026-12-04 - Exact turnpike erasures
 
@@ -469,6 +481,10 @@ Do not build a generalized face-pairing engine, theorem-reduction generator, BPT
 
 No security claim.
 
+## 2026-12-04 - Joint profile design via relative dual supports
+
+[Analytical design lemma](../docs/foundation/F0-relative-dual-observation-matching.md) proves exact fixed/adaptive joint matching by relative dual support exclusion, a shared even-row constraint control, full product-channel TV identities and bounds, exact original-verifier ambiguity for erasures, and a public linear section under separable local-section hypotheses. Nonseparable compression retains the matching guarantee but must separately establish full-fibre branch separation, novelty and resistance to public closure. Retain as constructive design tool; no independent source nomination, numerical cases, implementation or N1 allocation. GLOBAL NO NOMINATION.
+
 ## 2026-12-02 - Parallel external-literature and proof-search intake
 
 [Source-linked F0 note](../docs/foundation/F0-2026-12-02-meta-complexity-proof-search-intake.md): CIRG 30 Nov fixed-rank structured-lattice asymptotic quantum result is not practical ML-KEM/ML-DSA break; November ePrint 2026/2776 local-description OWF characterization and 2026/2813 proof-complexity generators are priority literature leads, not admitted PQ assumptions. Explicit fixed-length common-decoder label inversion is ordinary consistency learning; null support <=2^(s-M) despite exact affine public section. Multi-view tags alone do not add independent hardness. Tree-generated hitting CNF leaf clauses admit an exact polynomial public m-1-step resolution refutation by recursive arbitrary-common-variable restriction; no general hitting/DAG proof-search result. Full PDF/proof audits outstanding, zero new empirical cases or A-ID, N1-60 unallocated. GLOBAL NO NOMINATION. This parallel addendum avoids modifying the pending MESS PR #275's leading ledger entries.
@@ -476,3 +492,7 @@ No security claim.
 ## 2026-12-02 - F0 full-text source gate and original program-fibre reconstruction
 
 [Updated intake Sections 5–7](../docs/foundation/F0-2026-12-02-meta-complexity-proof-search-intake.md): both prior inaccessible PDFs recovered via Open Cryptology (41/125 pages); checked selected exact definitions and theorem statements, not all proofs. Source-exact local description price charges retained-set rank, tags and program; fixed-tape any-certificate search differs from public-randomness quantiles. Conditional PQ PRF comparator gives any-certificate success <=Adv_PRF + 2^(s+1-m) + C(m,2)2^-n but imports existing hardness. Plain PCG nonimage-certification quantifier cannot coexist with an unconditional polynomial short-cert generator for the same nonimage relation. New November Myrisiotis reconfiguration Theorem 4.9 mandatory program cylinder u||1^d||0||w has x=H w, exact N=2m+3, r=2m+2-2d, polynomial original native deadline. Public Gaussian section outputs full original accepted program for EVERY x, even where exponential fibre components are proved; original uniform w yields exact uniform x, optimal planted recovery 2^(-(r-m)), any-witness success one. Fifteen-field negative gate recorded. No numerical experiment, new stage or independent candidate. GLOBAL NO NOMINATION.
+
+## 2026-12-04 - Paired tropical factorization and nonsingular minors
+
+[Analytical construction](../docs/foundation/F0-paired-tropical-factorization.md) supplies fixed-bit unconditional opposite min-plus factorization and unique-optimum-minor certificates; generic balanced allocations give exact optimal permutation multiplicity and minimal monotone lock sets. All fixed forest observations have negligible joint TV after row/column masking, but a destroyed zero rectangle and negligible accidental creation give Omega(n^-4) polynomial decision advantage. Feasible color classes admit bounded original factorization reconstruction by difference constraints; the component-closure attack has an unproved source coverage condition. DEFER the monotone-repair source, retain the constructive repair theorem and the cyclic-equality screen. No cases, code, new stage, candidate, or Field-15 approval. GLOBAL NO NOMINATION.
