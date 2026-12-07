@@ -24,6 +24,8 @@ MORPH-KEM is a **research-only, attack-first search for an independently motivat
 
 **2026-12-04 tripartite pair marginals.** [Exact count reconstruction](foundation/F0-tripartite-hypergraph-pair-margins.md) gives polynomial witness recovery for sparse and nearly full product sources. In the two-slice control, integral flow returns a valid table even when the planted table has exponentially small recovery probability. Field 15 remains unmet.
 
+**2026-12-04 sign-coherent tripartite matchings.** [Full-fibre parity and joint projection screen](foundation/F0-sign-coherent-tripartite-matchings.md) constructs unconditional opposite branches with exact individual pair-view matching and disjoint full certificate fibres. A joint partition leak and public degree-two coloring section solve the specified source on every draw. DEFER; Field 15 unmet.
+
 **2026-12-04 triangle expansion.** [Erasures with and without bounded integer noise](foundation/F0-turnpike-erasure-triangle-expansion.md) admit polynomial original-verifier witness recovery at constant retention on sufficiently sparse grids. Separate whole-value noisy verification uses dynamic programming. Field 15 remains unmet.
 
 **2026-12-04 turnpike erasures.** [Exact missing measurements](foundation/F0-turnpike-erasure.md) admit polynomial any-witness recovery when two complete anchors survive and the sparse ruler satisfies the stated separation conditions. The independent pair and whole-value erasure laws have different full verifiers. Field 15 remains unmet.
