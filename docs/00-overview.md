@@ -72,6 +72,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-04 paired tropical factorization.** [Min-plus allocation fibres and cyclic equality-count screen](foundation/F0-paired-tropical-factorization.md) gives disjoint bounded factorization/unique-assignment-minor certificates, exact optimal matching repair and negligibly close fixed forest marginals. A polynomial rectangle-count distinguisher nevertheless has inverse-polynomial advantage. Exact color-class difference constraints preserve original factorization witnesses. DEFER the monotone-repair source; Field 15 unmet.
 
+**2026-12-04 normalized coupled PRODSAT.** [Unavoidable transfer zeros and public contraction](foundation/F0-prodsat-transfer-obstruction.md) specifies a fixed-bit witness-bearing coefficient-repair source and full projective approximate verifier. Any single clause of locality at least three has a transfer zero somewhere; a public rational contraction criterion gives polynomial original-verifier recovery for the diagonally dominant coupled control and unscaled 3-local law. A separate planted-point transfer anti-concentration bound does not give a public inverter for higher locality. General MHS/PRODSAT remains unresolved; Field 15 unmet.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.
