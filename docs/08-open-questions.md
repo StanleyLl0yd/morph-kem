@@ -5,8 +5,10 @@
 ## Current constructive question (2026-12-04)
 
 [Certificate-pair source design](foundation/F0-certificate-pair-source-design.md) remains reusable; [tree affine pair](foundation/F0-affine-cover-density-width.md) DEFERRED. The [paired group-presentation source](foundation/F0-paired-simple-group-presentations.md) has exact matched quotient and raw word-profile observables, but public fragment closure gives exact decision and trivial-branch recovery; DEFER, nontrivial degree-n witness search remains unsolved. The distinct [paired modular gain source](foundation/F0-paired-modular-gain-sources.md) matches all nonwinding joint observations and exponentially closely matches every fixed simple winding-cycle marginal, yet public repeated-difference synchronization gives polynomial full-witness recovery with probability tending to one on both branches; DEFER. Retain the joint cycle-image/coset criterion and original certificate-pair framework. Next: seek a genuinely independent mathematical mechanism surviving both public consequence closure and global dictionary/gauge synchronization, rather than tuning these sources. No Field-15 approval or experiment authorization.
-
 [Complementarity residual design](foundation/F0-complementarity-residual-fibre-and-rank-one-section.md) supplies a concrete all-fibre binding mechanism and a scalar Schur attack gate. The original residual search is exactly P-LCP in the general template; low-rank/public bounded-extension controls are resolved. Seek genuinely different globally binding coupled residuals, not more P-LCP rank or coefficient variants. No Field-15 admission.
+
+
+[PRODSAT pinning boundary](foundation/F0-prodsat-pinning-hall-boundary.md): reject coordinate-local branch separation whenever a covering SDR avoids the label coordinates and both predicates have legal grid pins at the stated precision. Failure of the deleted-matching test is not evidence of separation. Require a genuinely coupled full-approximate-fibre invariant, not another scale/locality variant.
 
 ## Before proposing a new family
 
@@ -30,9 +32,13 @@ The [random order realizer screen](foundation/F0-random-order-realizers.md) supp
 
 The [clipped sandpile odometer screen](foundation/F0-sandpile-clipped-odometer.md) resolves any-witness recovery for the specified unconditional source. Its proof covers recurrent endpoints and initial caps preserved by the public relaxation. Field 15 remains open for an independent source that survives such public witness algorithms.
 
+The [sparse complex approximate-root screen](foundation/F0-sfta-isolated-leading-exponent.md) identifies an exact literature boundary and a polynomial public section for the specified isolated-leading-exponent class, with both half-plane label witnesses. Do not tune that class; any coupled approximate system needs a source law and all normalized accepted witness charts screened. No Field-15 evidence.
+
 The [tripartite pair-marginal screen](foundation/F0-tripartite-hypergraph-pair-margins.md) gives a polynomial witness algorithm below the sparse scale and for the complementary near-full regime. Above the sparse scale, alternating moves can make the planted table statistically unrecoverable. Any-witness search at those balanced densities remains open in this screen. The two-slice flow control resolves the any-witness problem there for every feasible input.
 
 The distinct [paired tropical factorization screen](foundation/F0-paired-tropical-factorization.md) proves a constructive unconditional factorization/minor pair and exact optimal-assignment repair lemma. Even negligible fixed-forest joint TV coexists with inverse-polynomial public equality-count advantage. Full factorization certificates are equivalent to coloring cells into feasible difference-constraint classes. DEFER the monotone-repair law; general source inversion remains unresolved. Future independent sources must screen cyclic constraint-profile matching, not merely raw local marginals. No new experiment authorization.
+
+[Normalized PRODSAT transfer screen](foundation/F0-prodsat-transfer-obstruction.md) supplies a bounded unconditional coefficient-repair sampler, complete all-chart finite-bit verifier, and unavoidable single-clause transfer zeros for locality >=3. A public contractive chart defeats the scaled coupled control and unscaled 3-local law. The planted-point transfer small-ball bound for fixed locality does not control other accepted roots. For independent synthesis, require a source-specific mechanism surviving chart selection, low-radius propagation and degenerate strata; a transfer zero alone does not establish a global alternate witness. No Field-15 approval.
 
 ## Required procedure
 
