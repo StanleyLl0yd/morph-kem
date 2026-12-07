@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-07 - Discrete-topological collapse certificates and cycle/cut repair
+
+[Analytical source and full-witness reduction](../docs/foundation/F0-collapse-dual-tree-cycle-obstruction.md): exact dual-tree/stopping-set and generating-spanning-tree equivalences, binary cycle/cut obstructions, cographic/partition matroid repair, source-exact large graph block with probability >=1-exp(-n), and matched easy shadow. Final decisive section: public star triangle closure selects an independent boundary basis; acyclicity and incidence cap force its complement to be a dual spanning tree. Construct a full original collapse in polynomial time on EVERY honest tape, including relabelings. REJECT the explicit source, preserve all intermediate structural tools; no general spanning-tree-selection algorithm, external proof review, cases, code, N1 allocation or Field-15 approval. GLOBAL NO NOMINATION.
+
 ## 2026-12-07 - Sparse-noise degree fibres and full connected witnesses
 
 [Analytical source and attack gate](../docs/foundation/F0-degree-fibre-sparse-noise-enumeration.md) adapts Gaudio et al.'s endpoint-pairing count to any planted graph and proves conditional-on-plant polynomial expected complete f-factor enumeration below and at 2mp=1, extending to a bounded near-critical window; every output is checked against the original graph predicate. For a finite-bit Prüfer planted-tree source the full posterior is uniform, matched-null likelihood is exact, and degree-preserving switches give positive ambiguity despite efficient any-witness inversion. Short-list and joint-containment extensions retain the useful constructive criterion. DEFER screened regimes, not a general connected-factor solver. No cases, code, Field-15 approval or N1 allocation. GLOBAL NO NOMINATION.
