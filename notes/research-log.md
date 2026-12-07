@@ -32,6 +32,10 @@
 
 [Consolidated follow-up](../docs/foundation/F0-turnpike-erasure-triangle-expansion.md) proves high-probability polynomial witness recovery without complete anchors under independent retention, when np⁴/log n tends to infinity and the grid is sufficiently sparse relative to n⁶ and the noise radius. Two expansion rounds discover all marks under the graph event. Exact and noisy pair or whole-value laws retain distinct full verifiers; bounded-error difference constraints restore the original tolerance and a grouped DP verifies noisy whole-value masks. The published Connelly–Gortler–Theran method provides a complementary high-precision regime with p at least C ln(n)/n for C>6, including a full original-verifier finish at radius 1. Field 15 remains unmet. GLOBAL NO NOMINATION.
 
+## 2026-12-04 - Sign-coherent tripartite matching source
+
+[Analytical source screen](../docs/foundation/F0-sign-coherent-tripartite-matchings.md) proves an alternating-component full-fibre parity criterion, a growing unconditional degree-two pair with disjoint label fibres, exact individual pair-view matching and two matched joint views. The remaining two-view partition leak and full degree-two bipartite coloring section give deterministic public recovery on every honest output. Exact label-fibre counts; no unrestricted matching theorem. DEFER the source, retain design tests; no samples, implementation, Field-15 approval or N1 allocation. GLOBAL NO NOMINATION.
+
 ## 2026-12-04 - Exact turnpike erasures
 
 [Two-complete-anchor screen](../docs/foundation/F0-turnpike-erasure.md) separates independent pair and whole-value deletion and checks all observed multiplicities under their respective verifiers. Reflected components preserve every retained pair occurrence, with interval trials enforcing the grid bound. Independent dyadic erasures give an unconditional bound from the universal-vertex count and O(n⁴/M) separation failure, with an additional distance-collision term for whole-value deletion. General constant-retention and combined-noise regimes remain outside the proof. Field 15 unmet. GLOBAL NO NOMINATION.
@@ -39,6 +43,10 @@
 ## 2026-12-03 - Bounded-noise turnpike and cyclic beltway
 
 [Bounded-noise turnpike](../docs/foundation/F0-turnpike-bounded-noise.md) uses separated sums to label the observations and solves integer difference constraints at the original tolerance. The unconditional failure bound is O((δ+1)n⁴/M) for the stated sparse sampler. [Cyclic beltway](../docs/foundation/F0-beltway-cyclic-grid.md) gives O(n⁴/M) failure for the exact directed multiset, extends to sparse holes by complementation and gives an exact ambiguity control at half density. Field 15 remains unmet. GLOBAL NO NOMINATION.
+
+## 2026-12-04 - Sparse complex approximate-root discovery screen
+
+[Analytical SFTA boundary](../docs/foundation/F0-sfta-isolated-leading-exponent.md): ITCS 2026 exact-vs-approximate MHS distinction; public certified relative Taylor disk and local logarithmic contraction give polynomial bit-time witnesses within the original radius/residual and either half-plane on every input of a growing isolated-leading-exponent class. Both-sign accepted-fibre ambiguity persists independent of planted source. DEFER specified class, retain analytic section; general SFTA/MHS unresolved, no experiment or canonical stage. GLOBAL NO NOMINATION.
 
 ## 2026-12-03 - Exact turnpike on a finite grid
 
@@ -67,6 +75,10 @@
 ## 2026-12-02 - Original Boolean MESS fibre moments and statistical boundary
 
 [Source-preserving analytic follow-up](../docs/foundation/F0-mess-exponential-cyclic-character-screen.md#5-2026-12-02-follow-up-exact-false-witness-moments-and-plantednull-likelihood): for every fixed planted Boolean x and fixed honest coefficient sequence, each wrong witness passes all m original membership checks with probability rho=(|L|/(q-1))^m; any two distinct wrong witnesses have pairwise independent acceptance indicators via a determinant +/-1 exponent minor. Exact false-witness mean/variance (2^n-1)rho and (2^n-1)rho(1-rho), with two-sided probability bounds for nonuniqueness. Original null witness count has mean mu=2^n rho and variance mu(1-rho). Under uniform secret and iid uniform coefficient law only, honest/null likelihood ratio W/mu, posterior uniform on accepted fibre, and statistical TV bounded by max(0,1-mu) and min(1,0.5 sqrt((1-rho)/mu)). L=G yields identical public distributions and trivial witness x'=0, so indistinguishability alone is not search hardness. No general polynomial inverter, parameter recommendation, new experiment, A-ID, Field15 or stage. Prior #275 CI cancellations could not be rerun because GitHub rejected both as over a month old; this substantive follow-up refreshes the existing PR rather than creating a redundant branch. GLOBAL NO NOMINATION.
+
+## 2026-12-04 - Owner-directed discovery-first methodology
+
+[Active research strategy](../docs/foundation/F0-discovery-first-strategy-2026-12-04.md): adaptive 35/30/20/10/5 allocation, staged research funnel, constructive synthesis and information-gain stopping rules, parallel roles with shared checkpoints. Replaces only the prior research allocation and operational approach; all scientific admission, original-verifier, historical evidence, freeze/reopening and integration safeguards remain. No new mathematical result, case, nomination or canonical stage in this governance update.
 
 ## 2026-10-22 - Published MESS source-faithful character special-case NO-GO
 
@@ -472,6 +484,10 @@ Key findings:
 Do not build a generalized face-pairing engine, theorem-reduction generator, BPT-R2 implementation, trapdoor, PKE or KEM from the current state. Re-open BPT only when a concrete generated relation is materially distinct from both T0/T1 and the Hamiltonian-path reduction family and clears the full MORPH-R0 specification on paper first.
 
 No security claim.
+
+## 2026-12-04 - Joint profile design via relative dual supports
+
+[Analytical design lemma](../docs/foundation/F0-relative-dual-observation-matching.md) proves exact fixed/adaptive joint matching by relative dual support exclusion, a shared even-row constraint control, full product-channel TV identities and bounds, exact original-verifier ambiguity for erasures, and a public linear section under separable local-section hypotheses. Nonseparable compression retains the matching guarantee but must separately establish full-fibre branch separation, novelty and resistance to public closure. Retain as constructive design tool; no independent source nomination, numerical cases, implementation or N1 allocation. GLOBAL NO NOMINATION.
 
 ## 2026-12-02 - Parallel external-literature and proof-search intake
 

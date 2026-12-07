@@ -20,7 +20,11 @@
 
 **2026-12-03 F0 bounded-noise and cyclic reconstruction (non-A-ID).** [Bounded-error turnpike](foundation/F0-turnpike-bounded-noise.md) labels all observations from separated endpoint sums and solves integer difference constraints at the original radius δ, with failure O((δ+1)n⁴/M). [Cyclic beltway](foundation/F0-beltway-cyclic-grid.md) tries observed directed differences as anchors and checks the full multiset. The failure bound is O(n⁴/M) on the sparse grid. Complementation also covers sparse holes and gives exact ambiguity for some half-filled grids. Field 15 remains unmet.
 
+**2026-12-04 F0 sign-coherent tripartite matchings (non-A-ID).** [Analytical screen](foundation/F0-sign-coherent-tripartite-matchings.md): exact alternating-component parity criterion, explicit coupled degree-two family, equal separate pair-projection laws but deterministic joint partition leak. Public incidence-graph coloring recovers a full accepted witness and counts both label fibres in polynomial time on every feasible degree-two input. DEFER the specified source; no higher-degree attack or hardness claim.
+
 **2026-12-03 F0 finite-grid turnpike (non-A-ID).** [Source and full distance-multiset verifier](foundation/F0-turnpike-finite-grid.md). Two endpoint constraints and one interior anchor recover the planted ruler up to reflection in polynomial bit time outside two affine-coincidence events. The explicit failure bound is O(n⁴/M) on the stated sparse sampler, including its collision fallback. The full verifier checks all counts. Field 15 remains unmet.
+
+**2026-12-04 F0 sparse complex approximate roots (non-A-ID).** [Analytical screen](foundation/F0-sfta-isolated-leading-exponent.md) proves a deterministic polynomial original approximate-root section for an isolated leading monomial plus polynomial-degree tail, under explicit coefficient/degree bounds. Both half-plane labels have accepted witnesses on every such input. The public relative Taylor certificate and logarithmic contraction do not resolve general SFTA or approximate MHS. No experiments; DEFER specified class.
 
 **2026-12-03 F0 joint additive supports (non-A-ID).** [Zhao source and exact joint verifier](foundation/F0-random-sum-difference-fibres.md). When both central bands are full, filling the middle preserves every sum and every signed difference. A public enumeration of logarithmic fringes followed by the full verifier finds an accepted witness in deterministic polynomial time with high probability on the unconditional uniform source. The verified fibre can simultaneously have size 2^(n−O(log n)) with high probability. Field 15 remains unmet.
 
@@ -267,6 +271,10 @@ Reasons include:
 - mature Regina-style simplification, isomorphism signatures, edge collapses and Pachner navigation must be treated as attacker capabilities.
 
 Do not build a generalized triangulation engine, theorem-reduction generator, trapdoor, PKE or KEM until a materially new generated relation clears the MORPH-R0 paper gate.
+
+## 2026-12-04 - F0 joint observation matching and compression fork (non-A-ID)
+
+[Relative dual supports](foundation/F0-relative-dual-observation-matching.md) characterize exactly matched joint coordinate projections and adaptive transcripts; separate-channel likelihood expansion gives exact TV and weighted dual-support bounds. For separable compressed certificates with efficient local availability and reconstruction, Gaussian elimination finds a full original witness. Exact erasures give alpha=1-TV; coupled nonseparable maps require a new full-fibre proof. Known linear-code comparator, not Field-15 evidence. No generated cases.
 
 ## Persistent fatal-flaw classes
 
