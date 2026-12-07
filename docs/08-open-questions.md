@@ -10,6 +10,8 @@
 
 [PRODSAT pinning boundary](foundation/F0-prodsat-pinning-hall-boundary.md): reject coordinate-local branch separation whenever a covering SDR avoids the label coordinates and both predicates have legal grid pins at the stated precision. Failure of the deleted-matching test is not evidence of separation. Require a genuinely coupled full-approximate-fibre invariant, not another scale/locality variant.
 
+[Selector intersection-closure screen](foundation/F0-selector-intersection-closure.md): a complete small escape catalogue gives an original-witness conversion but also bounded pair co-occurrence of forbidden rectangles. An exact public large-intersection closure and small-boundary enumeration give counting, conditioning and full inversion. Seek source-native complete certificate construction without either this public counting representation or generic CSP padding; growing collision budget alone supplies no independent foundation.
+
 ## Before proposing a new family
 
 1. What *mathematically independent* public relation and distribution are being specified, and why is it not de Bruijn assembly, projective frame normalization, exact electrical-resistance/Laplacian inversion, finite-field Hankel/linear-system realization, p-adic ultrametric digit-trie reconstruction, finite-field cyclic bispectrum shift reconstruction, affine Walsh-Radon inversion, anchored symmetric principal-minor sign switching, anchored rational hyperbolic-geodesic inversion, bounded-width counting DP, a finite-quotient normal form, matching/flow/rank, generic planted CSP or a relabeled mature crypto assumption? Provide positive, falsifiable **Field-15** evidence with references.

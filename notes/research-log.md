@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-07 - Selector certificates and exact large-intersection closure
+
+[Constructive analysis](../docs/foundation/F0-selector-intersection-closure.md) screens the October 2026 ETH dualization reduction, optimizes nonempty hash-bucket padding and gives complete two-way original witness conversion with a repeat-containing minimal-transversal catalogue. A general output-sensitive exact union/complement counting theorem uses the distinct large-intersection closure and enumerated small boundary points; rank/unrank and conditional sampling follow on public product domains. Constant pair-escape budget implies singleton deep intersections, so the compact-catalogue regime has full deterministic inversion even when the valid selector is unique. DEFER that class, preserve the reusable counting and representation-cost tools. No experiments, implementation, independent expert review, canonical allocation or Field-15 approval. GLOBAL NO NOMINATION.
+
 ## 2026-12-04 - Paired modular gain sources
 
 [Constructive analysis and full-witness attack](../docs/foundation/F0-paired-modular-gain-sources.md) gives a fixed-bit unconditional pair of opposite modular policy/potential certificates. All nonwinding joint label observations match exactly; every fixed simple winding incidence-cycle marginal is exponentially close, with an exact conditional joint cycle-image criterion. Nevertheless common-neighbor difference modes and layer dictionary translations give polynomial original-verifier witness recovery on both branches with probability tending to one. DEFER this geometry and law; preserve exact observation theorems and screen future sources for global synchronization as well as local consequence closure. No samples, implementation, new canonical stage or independence claim. GLOBAL NO NOMINATION.
