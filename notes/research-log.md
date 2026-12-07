@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-07 - Sparse-noise degree fibres and full connected witnesses
+
+[Analytical source and attack gate](../docs/foundation/F0-degree-fibre-sparse-noise-enumeration.md) adapts Gaudio et al.'s endpoint-pairing count to any planted graph and proves conditional-on-plant polynomial expected complete f-factor enumeration below and at 2mp=1, extending to a bounded near-critical window; every output is checked against the original graph predicate. For a finite-bit Prüfer planted-tree source the full posterior is uniform, matched-null likelihood is exact, and degree-preserving switches give positive ambiguity despite efficient any-witness inversion. Short-list and joint-containment extensions retain the useful constructive criterion. DEFER screened regimes, not a general connected-factor solver. No cases, code, Field-15 approval or N1 allocation. GLOBAL NO NOMINATION.
+
 ## 2026-12-04 - Paired modular gain sources
 
 [Constructive analysis and full-witness attack](../docs/foundation/F0-paired-modular-gain-sources.md) gives a fixed-bit unconditional pair of opposite modular policy/potential certificates. All nonwinding joint label observations match exactly; every fixed simple winding incidence-cycle marginal is exponentially close, with an exact conditional joint cycle-image criterion. Nevertheless common-neighbor difference modes and layer dictionary translations give polynomial original-verifier witness recovery on both branches with probability tending to one. DEFER this geometry and law; preserve exact observation theorems and screen future sources for global synchronization as well as local consequence closure. No samples, implementation, new canonical stage or independence claim. GLOBAL NO NOMINATION.

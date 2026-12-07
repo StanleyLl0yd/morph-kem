@@ -10,6 +10,8 @@
 
 [PRODSAT pinning boundary](foundation/F0-prodsat-pinning-hall-boundary.md): reject coordinate-local branch separation whenever a covering SDR avoids the label coordinates and both predicates have legal grid pins at the stated precision. Failure of the deleted-matching test is not evidence of separation. Require a genuinely coupled full-approximate-fibre invariant, not another scale/locality variant.
 
+[Sparse-noise degree fibres](foundation/F0-degree-fibre-sparse-noise-enumeration.md) identify a broad small-relaxation obstruction to nonlocal graph certificates: any public polynomial list containing the planted degree vector with inverse-polynomial probability yields an accepted witness in the proved sparse/critical windows, even with a stronger polynomial full graph verifier. Require a genuinely coupled observation or source-native joint-noise mechanism, not merely a higher noise parameter. No Field-15 admission.
+
 ## Before proposing a new family
 
 1. What *mathematically independent* public relation and distribution are being specified, and why is it not de Bruijn assembly, projective frame normalization, exact electrical-resistance/Laplacian inversion, finite-field Hankel/linear-system realization, p-adic ultrametric digit-trie reconstruction, finite-field cyclic bispectrum shift reconstruction, affine Walsh-Radon inversion, anchored symmetric principal-minor sign switching, anchored rational hyperbolic-geodesic inversion, bounded-width counting DP, a finite-quotient normal form, matching/flow/rank, generic planted CSP or a relabeled mature crypto assumption? Provide positive, falsifiable **Field-15** evidence with references.
