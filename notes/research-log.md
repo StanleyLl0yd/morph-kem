@@ -15,6 +15,10 @@
 ## 2026-12-04 - Constructive certificate-pair source design
 
 [Certificate-pair source design](../docs/foundation/F0-certificate-pair-source-design.md) prioritizes two unconditional opposite certificate generators instead of another isolated inversion screen. The quantitative hybrid bound includes all accepted opposite-branch witnesses; the affine cover/hole example has disjoint certificate supports. An explicit fixed-bit sampler shares row-space geometry across branches. The independent-geometry comparator is distinguishable by row-space intersections; rank, overlap and partition boundaries constrain further work. Proof-complexity and finite-geometry primary sources delimit what is already known. Next: public offset-correlation analysis and comparison with compact irreducible partitions, with a stopping rule. No samples, candidate, new stage or positive Field-15 evidence. GLOBAL NO NOMINATION.
+## 2026-12-07 - Globally binding complementarity residuals and scalar Schur closure
+
+[Analytical design and falsification](../docs/foundation/F0-complementarity-residual-fibre-and-rank-one-section.md) proves global residual bijectivity with exact P-LCP witness conversion, a fixed-bit paired source, and polynomial exact rank-one update/coordinate-extension reductions via determinant slopes and rational bisection. A cyclic nonmonotone control has exact proper-subset joint matching and unique full certificates yet a deterministic public section on every draw. DEFER the controls; mature P-LCP comparator only. Revised Pessiland and nondeterministic Kolmogorov literature screened at selected statement level; no assumption transfer. No cases, code, Field-15 approval or N1 allocation. GLOBAL NO NOMINATION.
+
 
 ## 2026-12-04 - PRODSAT pinning and Hall slack
 
