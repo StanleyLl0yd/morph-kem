@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-07 - Signed simplex volumes and conditional linear gluing
+
+[Paper-only screen](../docs/foundation/F0-volume-conditional-linear-section.md) proves the exact public boundary-observation space, full accepted-fibre count, conditional homogeneous-image intersection attack bound q^(-(R-r_*)), and explicit facet-connected projection rank n-d. Disk consequence: q^(-(n-h)) full-honest-law success, even on degenerate coordinate tapes. Exact rank-two completion conversion and Fourier rank formula in dimension two. REJECT low-deficiency controls, retain the reusable conditional-image test; high-deficiency geometry remains comparator only. No cases, code, independent review, canonical stage or Field-15 evidence. GLOBAL NO NOMINATION.
+
 ## 2026-12-07 - Discrete-topological collapse certificates and cycle/cut repair
 
 [Analytical source and full-witness reduction](../docs/foundation/F0-collapse-dual-tree-cycle-obstruction.md): exact dual-tree/stopping-set and generating-spanning-tree equivalences, binary cycle/cut obstructions, cographic/partition matroid repair, source-exact large graph block with probability >=1-exp(-n), and matched easy shadow. Final decisive section: public star triangle closure selects an independent boundary basis; acyclicity and incidence cap force its complement to be a dual spanning tree. Construct a full original collapse in polynomial time on EVERY honest tape, including relabelings. REJECT the explicit source, preserve all intermediate structural tools; no general spanning-tree-selection algorithm, external proof review, cases, code, N1 allocation or Field-15 approval. GLOBAL NO NOMINATION.
