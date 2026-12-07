@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-07 - Exact congruence-cover cut periods and irreducible-profile section
+
+[Analytical screen](../docs/foundation/F0-exact-congruence-cover-cut-section.md) identifies mature dense-pinwheel equivalence and proves full deterministic inversion of the explicit three-prime irreducible modulus profile; REJECT that source. Exact gcd cut-period constraints yield complete public mask DP on supplied logarithmic numeric-width trees; prefix counts recover a pinned missing equal-modulus block without enumerating the period. Global translation gives a free L-element orbit, not hardness. No samples, implementation, Field-15 approval or N1 allocation. GLOBAL NO NOMINATION.
+
 ## 2026-12-04 - Paired modular gain sources
 
 [Constructive analysis and full-witness attack](../docs/foundation/F0-paired-modular-gain-sources.md) gives a fixed-bit unconditional pair of opposite modular policy/potential certificates. All nonwinding joint label observations match exactly; every fixed simple winding incidence-cycle marginal is exponentially close, with an exact conditional joint cycle-image criterion. Nevertheless common-neighbor difference modes and layer dictionary translations give polynomial original-verifier witness recovery on both branches with probability tending to one. DEFER this geometry and law; preserve exact observation theorems and screen future sources for global synchronization as well as local consequence closure. No samples, implementation, new canonical stage or independence claim. GLOBAL NO NOMINATION.

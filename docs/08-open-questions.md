@@ -8,6 +8,8 @@
 
 [PRODSAT pinning boundary](foundation/F0-prodsat-pinning-hall-boundary.md): reject coordinate-local branch separation whenever a covering SDR avoids the label coordinates and both predicates have legal grid pins at the stated precision. Failure of the deleted-matching test is not evidence of separation. Require a genuinely coupled full-approximate-fibre invariant, not another scale/locality variant.
 
+[Exact congruence-cover screen](foundation/F0-exact-congruence-cover-cut-section.md): the 2026 three-prime irreducible modulus profile admits a public full-witness section; REJECT the exact source. Retain cut-period constraints and completion gates, but general dense pinwheel is established scheduling mathematics, not an independent foundation. Seek a different source-first mechanism, not additional refinement/translation variants.
+
 ## Before proposing a new family
 
 1. What *mathematically independent* public relation and distribution are being specified, and why is it not de Bruijn assembly, projective frame normalization, exact electrical-resistance/Laplacian inversion, finite-field Hankel/linear-system realization, p-adic ultrametric digit-trie reconstruction, finite-field cyclic bispectrum shift reconstruction, affine Walsh-Radon inversion, anchored symmetric principal-minor sign switching, anchored rational hyperbolic-geodesic inversion, bounded-width counting DP, a finite-quotient normal form, matching/flow/rank, generic planted CSP or a relabeled mature crypto assumption? Provide positive, falsifiable **Field-15** evidence with references.
