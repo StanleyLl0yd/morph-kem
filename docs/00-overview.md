@@ -16,11 +16,15 @@ MORPH-KEM is a **research-only, attack-first search for an independently motivat
 
 **2026-12-04 discovery-driven source design.** [Certificate-pair source design](foundation/F0-certificate-pair-source-design.md) compares proof-system wrappers with opposite verifiable certificates. It gives a quantitative decision-to-full-witness implication and an unconditional shared-geometry affine cover/hole working source, with explicit attack boundaries. The next question is offset-correlation leakage, not another unrelated inverse problem. No nomination; Field 15 remains unmet.
 
+**2026-12-04 joint-profile source-design lemma.** [Relative dual supports and certificate compression](foundation/F0-relative-dual-observation-matching.md) give exact fixed and adaptive joint matching for specified dependency sets, full separate-channel TV bounds, and an exact erasure ambiguity/TV identity. Retain the nonseparable compression gate; known linear-code controls do not establish Field 15.
+
 **2026-12-04 random partial orders.** [Exact realizer recovery](foundation/F0-random-order-realizers.md) reduces the entire verifier relation to acyclic coloring of a polynomial-size public digraph. Dimension two has a deterministic public section, and sufficiently many orders yield an antichain with high probability. Fixed-three-order average-case recovery remains open in this screen; Field 15 is unmet.
 
 **2026-12-04 abelian sandpile.** [Inversion with clipped odometer observations](foundation/F0-sandpile-clipped-odometer.md) finds an accepted initial state for every draw of the specified unconditional source. The algorithm computes the least feasible firing vector and rechecks the full legal stabilization. Field 15 remains unmet.
 
 **2026-12-04 tripartite pair marginals.** [Exact count reconstruction](foundation/F0-tripartite-hypergraph-pair-margins.md) gives polynomial witness recovery for sparse and nearly full product sources. In the two-slice control, integral flow returns a valid table even when the planted table has exponentially small recovery probability. Field 15 remains unmet.
+
+**2026-12-04 sign-coherent tripartite matchings.** [Full-fibre parity and joint projection screen](foundation/F0-sign-coherent-tripartite-matchings.md) constructs unconditional opposite branches with exact individual pair-view matching and disjoint full certificate fibres. A joint partition leak and public degree-two coloring section solve the specified source on every draw. DEFER; Field 15 unmet.
 
 **2026-12-04 triangle expansion.** [Erasures with and without bounded integer noise](foundation/F0-turnpike-erasure-triangle-expansion.md) admit polynomial original-verifier witness recovery at constant retention on sufficiently sparse grids. Separate whole-value noisy verification uses dynamic programming. Field 15 remains unmet.
 
@@ -56,8 +60,8 @@ MORPH-KEM is a **research-only, attack-first search for an independently motivat
 
 ## Current program
 
-- ~80% genuinely new mathematics and public any-witness inversion attacks, recorded in [#196](https://github.com/StanleyLl0yd/morph-kem/issues/196).
-- ~20% restricted HEPMR review through AP103 in [#195](https://github.com/StanleyLl0yd/morph-kem/issues/195); **BENCHMARK ONLY**, no wider scan.
+- [Discovery-first research strategy](foundation/F0-discovery-first-strategy-2026-12-04.md): adaptive 35/30/20/10/5 allocation to independent discovery, constructive synthesis, falsification, surviving hypotheses and historical comparators. Track active F0 work in [#208](https://github.com/StanleyLl0yd/morph-kem/issues/208); canonical N1 in [#196](https://github.com/StanleyLl0yd/morph-kem/issues/196).
+- Restricted HEPMR review through AP103 in [#195](https://github.com/StanleyLl0yd/morph-kem/issues/195) remains **BENCHMARK ONLY**, no wider scan. The historical 80/20 split is superseded; admission and reopening gates are not.
 - [N1-52 checkpoint](100-morph-n1-status-2026-10-14.md) records 593,305 exact toy protocol cases plus 40 controls since N1-34. The independent relations [N1-53](101-morph-n1-53-resistance-no-go.md) through [N1-59](107-morph-n1-59-hyperbolic-geodesic-no-go.md) all fail by exact polynomial public any-witness sections. New families: [N1-56 cyclic bispectrum](104-morph-n1-56-finite-bispectrum-no-go.md), [N1-57 Walsh-Radon tomography](105-morph-n1-57-radon-walsh-no-go.md), [N1-58 symmetric principal minors](106-morph-n1-58-principal-minors-no-go.md), and [N1-59 rational hyperbolic-geodesic cosh-distance](107-morph-n1-59-hyperbolic-geodesic-no-go.md). No new toy enumerations. N1-60 remains **unallocated**; no new stage without independent positive Field-15 evidence.
 
 Additional independently developed no-go proofs were retained under [supplemental notes](supplemental/README.md): [Pauli symplectic Gram](supplemental/s1-pauli-symplectic-public-section.md) and [anchored phaseless integer minors](supplemental/s2-anchored-phaseless-minor-public-section.md). Their original issue labels collided with the canonical N1 timeline, which is unchanged; neither added empirical cases.
@@ -65,6 +69,8 @@ Additional independently developed no-go proofs were retained under [supplementa
 For every proposed public instance `P`, the attacker wins by producing **any** `candidate` satisfying `Verify(P,candidate)`; planted-source recovery is not required. Generated distribution, public bitlength, the fibre `Equivalent(P)`, polynomial verifier, known normal forms, classical/quantum attacks and Field-15 distinctness must be explicit *before* code.
 
 **Foundation source-first update (2026-10-16):** [Finite-field matroid realization boundary](foundation/F0-matroid-realization-boundaries.md) proves full-original-verifier public sections for rank two, a scoped frame-generated rank-three class, and near-certain honest-law inversion for large-field uniform matroids of any fixed rank. This is **classical geometry/coding-theory prior art**, analytical only, **no positive Field 15**. The [active F0 programme #208](https://github.com/StanleyLl0yd/morph-kem/issues/208) supersedes treating unallocated N1-60 as an automatic source experiment.
+
+**2026-12-04 paired tropical factorization.** [Min-plus allocation fibres and cyclic equality-count screen](foundation/F0-paired-tropical-factorization.md) gives disjoint bounded factorization/unique-assignment-minor certificates, exact optimal matching repair and negligibly close fixed forest marginals. A polynomial rectangle-count distinguisher nevertheless has inverse-polynomial advantage. Exact color-class difference constraints preserve original factorization witnesses. DEFER the monotone-repair source; Field 15 unmet.
 
 ## Historical materials
 

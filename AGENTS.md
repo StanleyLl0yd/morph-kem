@@ -22,16 +22,22 @@ This repository is a cryptographic research project, not a production cryptograp
 9. Do not delete attack code or failed experiments merely because they weaken the proposal.
 10. Any external factual or literature claim added to research documents must include a source.
 
-## Independent-foundation pivot (2026-10-21)
+## Active discovery-first strategy (2026-12-04)
+
+- Follow the owner-authorized [Discovery-First research strategy](docs/foundation/F0-discovery-first-strategy-2026-12-04.md), superseding the historical 80/20 allocation only, not the admission, reopening, verification or safety rules. Use adaptive initial allocation 35/30/20/10/5; optimize information gain and constructive mechanisms, not output volume.
+- Apply DISCOVERY → SCREENING → HYPOTHESIS → FALSIFICATION → ADMISSION → VALIDATION → NOMINATION. Preliminary paper-only leads need proportionate screening, not full admission paperwork; the full MORPH-R0 gate including Field 15 remains mandatory before experiments or primitive implementation.
+- Restore exact GitHub state and shared checkpoint, coordinate work across chats with unique working IDs, preserve independent ongoing work and use existing results. Continue high-value authorized work while CI is pending, without repetitive polling, speculative branches or weakened merge gates. Independent model review is not external expert validation.
+
+## Independent-foundation pivot (2026-10-21; historical decision)
 
 - [Decision record](docs/foundation/F0-independent-foundation-pivot-2026-10-21.md): planted-TI moves to **FROZEN/comparator**; do not extend its random-greedy rank/tail PR series by default. Reopen only for a qualitatively new full-public original-verifier algorithm or independent candidate clearing Field 15. This is not a claim the existing TI problem is polynomially easy.
-- Independent source-first mathematics takes active priority (~80%); bounded HEPMR remains ~20% benchmark only. First new analytic [deformation-lift NO-GO](docs/foundation/F0-deformation-tower-public-lift-screen.md) and singular-obstruction D0 **HOLD**; no new experiments/crypto implementation/N1 reservations.
+- The historical 80/20 allocation is superseded by the active discovery-first strategy above; independent mathematics remains the priority and HEPMR benchmark only. First new analytic [deformation-lift NO-GO](docs/foundation/F0-deformation-tower-public-lift-screen.md) and singular-obstruction D0 **HOLD**; no new experiments/crypto implementation/N1 reservations.
 - Complete original any-witness verification, honest unconditional source law, proven-vs-known novelty boundaries and exact-head CI/branch hygiene remain mandatory. Historical findings are not overwritten.
 
 ## Current MORPH-N1 gate (2026-10-14)
 
 - Source of truth for active research: the latest numbered `docs/10*-morph-n1-*.md` outcome (currently `docs/107-morph-n1-59-hyperbolic-geodesic-no-go.md`), frozen N1-52 summary `docs/100-morph-n1-status-2026-10-14.md`, issue #196 and the complete 15-field gate in `docs/97-morph-r0-cross-line-postmortem.md`.
-- **GLOBAL NO NOMINATION**. Strategy ~80% independent new mathematics, ~20% bounded HEPMR (#195, BENCHMARK ONLY through AP103). Research-only; no trapdoor, PKE/KEM, OWF/PQ claim or implementation branch for an unadmitted primitive.
+- **GLOBAL NO NOMINATION**. Follow the active discovery-first strategy; HEPMR (#195) remains BENCHMARK ONLY through AP103. Research-only; no trapdoor, PKE/KEM, OWF/PQ claim or implementation branch for an unadmitted primitive.
 - For every public `P`, attacker success is any member of `Equivalent(P)={candidate:Verify(P,candidate)}`. Require generation distribution, polynomial public verifier, full public-bitlength and entropy analysis, known canonicals/normal forms/attacks, matched controls, frozen validation, quantum screen and independently justified Field 15 *before* code.
 - Historical N1-19 PARTIAL 19/30, N1-23 PARTIAL 9/12, N1-26 HOLD/BENCHMARK must not be silently completed. Do not rescue rejected results by parameter changes; do not restart broad HEPMR AP scans.
 - Distinguish GitHub-issue-only N1 result claims from code, scripts, tests and archived artifacts actually committed to this repository. Never claim uncommitted datasets or case totals were locally reproduced.

@@ -20,6 +20,8 @@
 
 **2026-12-03 F0 bounded-noise and cyclic reconstruction (non-A-ID).** [Bounded-error turnpike](foundation/F0-turnpike-bounded-noise.md) labels all observations from separated endpoint sums and solves integer difference constraints at the original radius δ, with failure O((δ+1)n⁴/M). [Cyclic beltway](foundation/F0-beltway-cyclic-grid.md) tries observed directed differences as anchors and checks the full multiset. The failure bound is O(n⁴/M) on the sparse grid. Complementation also covers sparse holes and gives exact ambiguity for some half-filled grids. Field 15 remains unmet.
 
+**2026-12-04 F0 sign-coherent tripartite matchings (non-A-ID).** [Analytical screen](foundation/F0-sign-coherent-tripartite-matchings.md): exact alternating-component parity criterion, explicit coupled degree-two family, equal separate pair-projection laws but deterministic joint partition leak. Public incidence-graph coloring recovers a full accepted witness and counts both label fibres in polynomial time on every feasible degree-two input. DEFER the specified source; no higher-degree attack or hardness claim.
+
 **2026-12-03 F0 finite-grid turnpike (non-A-ID).** [Source and full distance-multiset verifier](foundation/F0-turnpike-finite-grid.md). Two endpoint constraints and one interior anchor recover the planted ruler up to reflection in polynomial bit time outside two affine-coincidence events. The explicit failure bound is O(n⁴/M) on the stated sparse sampler, including its collision fallback. The full verifier checks all counts. Field 15 remains unmet.
 
 **2026-12-04 F0 sparse complex approximate roots (non-A-ID).** [Analytical screen](foundation/F0-sfta-isolated-leading-exponent.md) proves a deterministic polynomial original approximate-root section for an isolated leading monomial plus polynomial-degree tail, under explicit coefficient/degree bounds. Both half-plane labels have accepted witnesses on every such input. The public relative Taylor certificate and logarithmic contraction do not resolve general SFTA or approximate MHS. No experiments; DEFER specified class.
@@ -270,6 +272,10 @@ Reasons include:
 
 Do not build a generalized triangulation engine, theorem-reduction generator, trapdoor, PKE or KEM until a materially new generated relation clears the MORPH-R0 paper gate.
 
+## 2026-12-04 - F0 joint observation matching and compression fork (non-A-ID)
+
+[Relative dual supports](foundation/F0-relative-dual-observation-matching.md) characterize exactly matched joint coordinate projections and adaptive transcripts; separate-channel likelihood expansion gives exact TV and weighted dual-support bounds. For separable compressed certificates with efficient local availability and reconstruction, Gaussian elimination finds a full original witness. Exact erasures give alpha=1-TV; coupled nonseparable maps require a new full-fibre proof. Known linear-code comparator, not Field-15 evidence. No generated cases.
+
 ## Persistent fatal-flaw classes
 
 - generated/planted distribution leakage;
@@ -295,3 +301,7 @@ No security claim.
 ## 2026-12-02 - F0 source-exact local-description and reconfiguration follow-up (non-A-ID)
 
 [Full-text source boundaries and proofs](foundation/F0-2026-12-02-meta-complexity-proof-search-intake.md#5-2026-12-02-source-access-follow-up-exact-definitions-and-conditional-comparator): exact local certificate price and full fixed-tape verifier; conditional PQ PRF comparator bounds any accepted certificate success by PRF advantage plus short-description null support and duplicate-point probability, NOT independent hardness. For Myrisiotis arXiv:2611.09020 Theorem 4.9, public full-row-rank H provides a Gaussian section to the exact-length native program u||1^d||0||w' at the theorem's original polynomial deadline. Uniform honest w maps to uniform x, exponential fragmentation on most targets and planted recovery 2^(-(r-m)) coexist with any-witness success one. No bound on unrelated paths/shorter clock; 15 fields reviewed, Field15 fails. Plain PCG and public Resolution lower-bound extraction are distinct interfaces. No new experiments or nomination.
+
+## 2026-12-04 — F0 paired tropical factorization (non-A-ID)
+
+[Constructive paired source and cyclic equality screen](foundation/F0-paired-tropical-factorization.md): generic balanced allocations describe all optimal minor permutations, and positive decrements on a subset of a chosen optimum retain exactly the old optima containing that subset. Independent additive masks give negligible fixed-forest joint TV, yet a polynomial zero-rectangle count has Omega(n^-4) decision advantage on the full unconditional law. Exact color-class difference constraints give full original factorization witness conversion; component-based recovery is conditional only. DEFER the specified repair source, not general tropical rank. No experiments or Field-15 approval.

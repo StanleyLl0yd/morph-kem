@@ -8,7 +8,7 @@
 
 **Reopening gate:** a substantially different full-public tensor-adaptive algorithm with a proved asymptotic improvement *beyond the existing algorithm class*, or a mathematically independent relation with a complete unconditional source/full-verifier specification and positive Field-15 prior-art differentiation. Reopening requires one explicit review checkpoint with falsifiable performance/comparison criterion, not automatic PR production. No KEM/PKE/trapdoor branch.
 
-**Research allocation:** roughly 80% independently motivated mathematical inversion relations and attack-first falsification, 20% existing bounded HEPMR. Do not equate an endless chain of easy no-go lemmas with positive progress. Stop a workstream that has no independently sourced mathematical object and no feasible original-source interface.
+**Historical research allocation (2026-10-21):** roughly 80% independently motivated mathematical inversion relations and attack-first falsification, 20% existing bounded HEPMR. The allocation is superseded by the [2026-12-04 discovery-first strategy](F0-discovery-first-strategy-2026-12-04.md); this pivot's freeze, reopening and safety conditions remain in force. Do not equate an endless chain of easy no-go lemmas with positive progress. Stop a workstream that has no independently sourced mathematical object and no feasible original-source interface.
 
 ## New frontier: obstruction-based algebraic lifting (working question D0; HOLD)
 
