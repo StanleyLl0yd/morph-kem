@@ -32,6 +32,8 @@ MORPH-KEM is a **research-only, attack-first search for an independently motivat
 
 **2026-12-03 turnpike extensions.** [Bounded integer noise](foundation/F0-turnpike-bounded-noise.md) admits polynomial witness recovery at the original radius in a separated sparse regime. [Cyclic reconstruction](foundation/F0-beltway-cyclic-grid.md) admits polynomial recovery for sparse sets and sparse complements, with exact ambiguity on some balanced instances.
 
+**2026-12-04 sparse complex approximate-root screen.** [Isolated leading exponent and public logarithmic contraction](foundation/F0-sfta-isolated-leading-exponent.md) give polynomial bit-time bounded-radius residual witnesses of both real-part signs on the specified high-degree class. Retain the certified local analytic section; no general SFTA/MHS reduction or hardness claim. Field 15 unmet.
+
 **2026-12-03 turnpike reconstruction.** [Exact distance multisets on a finite grid](foundation/F0-turnpike-finite-grid.md) admit deterministic polynomial witness recovery with failure probability O(n⁴/M) on the specified grid source for M ≥ 2n positions. The verifier checks every distance multiplicity. Field 15 remains unmet.
 
 **2026-12-03 additive reconstruction boundary.** [Exact joint sum and difference supports](foundation/F0-random-sum-difference-fibres.md) admit deterministic polynomial any-witness search with high probability on Zhao's uniform subset source. The construction uses simultaneous coverage of both central bands and checks both masks in full. Field 15 remains unmet.
@@ -55,8 +57,14 @@ MORPH-KEM is a **research-only, attack-first search for an independently motivat
 **2026-10-22 public tensor-action linear-decomposition risk:** [Shared-tensor completion public section](foundation/F0-public-linear-action-shared-tensor-section.md) recovers a commuting public finitely-generated linear-action shared value from a public orbit-pair basis, without recovering hidden group words. This is established Myasnikov–Roman'kov and Chen–Wang 2026 cryptanalysis, not an independent crypto hardness assumption. Full source/verifier caveats preserved; NO NOMINATION.
 
 **2026-10-22 literature-to-source intake:** [Quantum stabilizer / symplectic-noise and multivariate exponential equations](foundation/F0-external-symplectic-noise-exponential-intake.md) provide higher-quality **independent published comparators**, not novel MORPH hardness. SympLPN decision differs sharply from unrestricted any-error verification; a rigorous generic low-noise (2^{O(sqrt nlog n)}) error-support distinguisher/search upper bound is recorded. No Field-15 admission or candidate; source/quantifier/quantum/bitlength review remains mandatory.
-
 **2026-12-07 discrete-topological certificate search.** [Dual-tree cycle obstruction, matroid repair and triangle-closure section](foundation/F0-collapse-dual-tree-cycle-obstruction.md) proves a deterministic polynomial full-certificate inverter on EVERY draw of the explicit monotone expansion law. A public star generates all graph edges by triangle propagation; the complement of the selected triangle basis is necessarily a dual spanning tree. REJECT this source; retain general certificate equivalence, repair and quantitative large-block/matched-control tools. General generating-tree selection unresolved, Field 15 unmet.
+
+**2026-12-07 sparse-noise degree fibres.** [Complete enumeration and the connected-tree comparator](foundation/F0-degree-fibre-sparse-noise-enumeration.md) adapts alternating-circuit counting to any planted graph with exposed degrees and independent insertion noise. At 2mp<=1 (and a bounded near-critical window), output-sensitive f-factor enumeration followed by the full predicate has polynomial expected time and polynomial capped inversion with high probability. Exact posterior and ambiguity for uniform planted trees; DEFER the screened controls. Field 15 unmet.
+
+**2026-12-07 complementarity residual design.** [Globally binding residual maps and rank-one sections](foundation/F0-complementarity-residual-fibre-and-rank-one-section.md) construct exact paired full-fibre separation and prove a polynomial-bit-time rank-one extension reduction for public P-matrix decompositions. A cyclic nonmonotone source also has exact local joint matching but deterministic full inversion; DEFER. General residual search is a mature P-LCP comparator, not an independent foundation. Field 15 unmet.
+
+
+**2026-12-04 PRODSAT pinning boundary.** [Hall slack and full-fibre ambiguity](foundation/F0-prodsat-pinning-hall-boundary.md) characterizes universal coordinate extension by an SDR avoiding the pinned blocks, including an explicit converse counterexample. At sufficient dyadic precision both realizable coordinate-local labels have full accepted witnesses; DEFER this label mechanism, not general MHS. Field 15 unmet.
 
 ## Current program
 
@@ -71,6 +79,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 **Foundation source-first update (2026-10-16):** [Finite-field matroid realization boundary](foundation/F0-matroid-realization-boundaries.md) proves full-original-verifier public sections for rank two, a scoped frame-generated rank-three class, and near-certain honest-law inversion for large-field uniform matroids of any fixed rank. This is **classical geometry/coding-theory prior art**, analytical only, **no positive Field 15**. The [active F0 programme #208](https://github.com/StanleyLl0yd/morph-kem/issues/208) supersedes treating unallocated N1-60 as an automatic source experiment.
 
 **2026-12-04 paired tropical factorization.** [Min-plus allocation fibres and cyclic equality-count screen](foundation/F0-paired-tropical-factorization.md) gives disjoint bounded factorization/unique-assignment-minor certificates, exact optimal matching repair and negligibly close fixed forest marginals. A polynomial rectangle-count distinguisher nevertheless has inverse-polynomial advantage. Exact color-class difference constraints preserve original factorization witnesses. DEFER the monotone-repair source; Field 15 unmet.
+
+**2026-12-04 normalized coupled PRODSAT.** [Unavoidable transfer zeros and public contraction](foundation/F0-prodsat-transfer-obstruction.md) specifies a fixed-bit witness-bearing coefficient-repair source and full projective approximate verifier. Any single clause of locality at least three has a transfer zero somewhere; a public rational contraction criterion gives polynomial original-verifier recovery for the diagonally dominant coupled control and unscaled 3-local law. A separate planted-point transfer anti-concentration bound does not give a public inverter for higher locality. General MHS/PRODSAT remains unresolved; Field 15 unmet.
 
 ## Historical materials
 
