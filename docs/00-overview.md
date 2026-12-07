@@ -56,6 +56,8 @@ MORPH-KEM is a **research-only, attack-first search for an independently motivat
 
 **2026-10-22 literature-to-source intake:** [Quantum stabilizer / symplectic-noise and multivariate exponential equations](foundation/F0-external-symplectic-noise-exponential-intake.md) provide higher-quality **independent published comparators**, not novel MORPH hardness. SympLPN decision differs sharply from unrestricted any-error verification; a rigorous generic low-noise (2^{O(sqrt nlog n)}) error-support distinguisher/search upper bound is recorded. No Field-15 admission or candidate; source/quantifier/quantum/bitlength review remains mandatory.
 
+**2026-12-07 discrete-topological certificate search.** [Dual-tree cycle obstruction and matroid repair](foundation/F0-collapse-dual-tree-cycle-obstruction.md) defines an unconditional elementary-expansion source and reduces complete collapse certificates to dual spanning-tree selection with an exact residual stopping-set test. Binary boundary classes locate obstructions on branching-edge cycles; a cographic/partition matroid repair gives a public sufficient section. Source-specific average-case search remains HOLD, endpoint-only binding rejected. Field 15 unmet.
+
 ## Current program
 
 - [Discovery-first research strategy](foundation/F0-discovery-first-strategy-2026-12-04.md): adaptive 35/30/20/10/5 allocation to independent discovery, constructive synthesis, falsification, surviving hypotheses and historical comparators. Track active F0 work in [#208](https://github.com/StanleyLl0yd/morph-kem/issues/208); canonical N1 in [#196](https://github.com/StanleyLl0yd/morph-kem/issues/196).
