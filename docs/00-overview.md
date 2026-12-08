@@ -92,6 +92,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-07 geometric determinant screen.** [Conditional linear sections and facet gluing](foundation/F0-volume-conditional-linear-section.md) prove exact honest-source any-witness success at least q^(-(R-r_*)) for a fixed public projection and obtain r_*=n-d for the specified facet-connected complexes. Triangulated disks over GF(8) with logarithmically many interior vertices are defeated; preserve the joint rank law and exact fibre conversion. General high-deficiency geometry is a comparator only; Field 15 unmet.
 
+**2026-12-08 primitive certificate construction.** [Connected Graver-move gluing and public box-range sections](foundation/F0-primitive-box-certificate-gluing.md) give an exact native two-point certificate source, connected synchronization preserving primitivity, rounded LP coordinate-range recovery and a determinant-bounded wide-direction section. Reject tight-box and explicit padded high-nullity controls; retain constructive criteria, not a new integer-programming assumption. Field 15 unmet.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.

@@ -54,6 +54,8 @@ The distinct [paired tropical factorization screen](foundation/F0-paired-tropica
 
 [Signed simplex-volume screen](foundation/F0-volume-conditional-linear-section.md): before proposing new coupled geometric observations, test every useful public conditional-linear chart; for a conditionally uniform last witness block, q^(-(R-r_*)) >= 1/poly(n) already defeats one-wayness on the full honest source. High deficiency alone is not evidence; distinguish from finite-field rank minimization, rigidity and general CSP. No Field-15 admission.
 
+[Primitive certificate gluing](foundation/F0-primitive-box-certificate-gluing.md): distinguish exact two-point generation from hiding the alternate. Test rounded public coordinate extrema, sparse correction and determinant-bounded wide-direction sections before considering additive primitive sources. Tight or real-range-preserving padding is publicly invertible; generic signed subset-sum and bounded integer feasibility remain comparators. No Field-15 admission.
+
 ## Required procedure
 
 Publish all **15 fields** in [MORPH-R0](97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family) *before source samples*. Only a concrete relation that passes the novelty screen may justify a bounded attack-first experiment.

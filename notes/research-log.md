@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-08 - Primitive certificate gluing and public padded-box recovery
+
+[Paper-only constructive screen](../docs/foundation/F0-primitive-box-certificate-gluing.md) synchronizes local conformally primitive integer moves by connected marked-coordinate equations, preserving global primitivity even with high rational nullity. Exact tight-box two-point fibres leak their complement. Rounded LP coordinate ranges and sparse corrections give a two-point recovery criterion; determinant-bounded shrunk boxes yield nonzero integer moves without uniqueness. A complete relabeled binary guard-padded source has exactly one alternate and public LP recovery on every tape. REJECT these controls, retain the native constructive tool and attack boundaries; generic bounded integer search is a comparator. No cases, code, independent review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
+
 ## 2026-12-07 - Signed simplex volumes and conditional linear gluing
 
 [Paper-only screen](../docs/foundation/F0-volume-conditional-linear-section.md) proves the exact public boundary-observation space, full accepted-fibre count, conditional homogeneous-image intersection attack bound q^(-(R-r_*)), and explicit facet-connected projection rank n-d. Disk consequence: q^(-(n-h)) full-honest-law success, even on degenerate coordinate tapes. Exact rank-two completion conversion and Fourier rank formula in dimension two. REJECT low-deficiency controls, retain the reusable conditional-image test; high-deficiency geometry remains comparator only. No cases, code, independent review, canonical stage or Field-15 evidence. GLOBAL NO NOMINATION.
