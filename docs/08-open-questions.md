@@ -62,6 +62,8 @@ The distinct [paired tropical factorization screen](foundation/F0-paired-tropica
 
 [Switching deck alignment](foundation/F0-switching-deck-common-alignment.md): a common invariant can synchronize separately relabelled certificates using only one good hidden anchor, and the complete original witness may then be reconstructed by majority. Screen native joint sources for such common canonical alignment before investing in them. Uniform complete switching decks are rejected; known GI/reconstruction comparator only. No Field-15 approval.
 
+[Primitive certificate gluing](foundation/F0-primitive-box-certificate-gluing.md): test public extrema, sparse corrections, determinant-bounded directions and exact modular/projective-column quotients. Even full real coordinate ranges, growing integrality gaps and connected rational column matroid do not escape the stronger control's bounded aggregate nullity. Do not iterate integer padding; seek independent non-additive native certificates. No Field-15 admission.
+
 ## Required procedure
 
 Publish all **15 fields** in [MORPH-R0](97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family) *before source samples*. Only a concrete relation that passes the novelty screen may justify a bounded attack-first experiment.

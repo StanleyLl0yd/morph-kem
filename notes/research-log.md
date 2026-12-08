@@ -1,5 +1,13 @@
 # MORPH-KEM research log
 
+## 2026-12-08 - Primitive certificate gluing and exact public quotients
+
+[Paper-only constructive screen](../docs/foundation/F0-primitive-box-certificate-gluing.md) synchronizes local conformally primitive moves and derives exact two-point generation, rounded LP recovery, determinant-bounded sections, modular binary equality reduction and projective-column aggregation. The stronger unique-alternate source has full real coordinate ranges, high nullity and connected quotient column matroid; public nullity-one aggregate search nonetheless inverts every tape. REJECT controls; retain constructive tools. No cases, code, independent review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-08 - Owner-approved Discovery-First allocation amendment
+
+The active adaptive allocation is 35/40/15/8/2, in the established workstream order, replacing the initial 35/30/20/10/5. Emphasize constructive independent non-additive certificate generation, combining reusable mechanisms from #308, #310–312 without iterating rejected controls. All admission, attack-first, verification, safety and freeze/reopening gates remain mandatory. [Strategy](../docs/foundation/F0-discovery-first-strategy-2026-12-04.md); [owner decision record](https://github.com/StanleyLl0yd/morph-kem/pull/312#issuecomment-7518518666).
+
 ## 2026-12-08 - Native bitrade source and exact coset-overlap sections
 
 [Paper-only constructive screen](../docs/foundation/F0-bitrade-coset-overlap.md) gives native two-mark generation from cosets or orientable face coloring, the exact global partition of candidate triangles into shifts, componentwise matching/2-SAT, and public local autocorrelation selection. Odd-modulus Heisenberg coset candidates are CRT idempotent shifts; the unique minimum overlap recovers a full disjoint mate even with growing candidate multiplicity. Fixed-genus Euler saturation yields a separate full distinct-mate section; nonflag chain control retained. REJECT the proved classes; no experiments, implementation, canonical stage, independent expert review or Field-15 evidence. GLOBAL NO NOMINATION.
