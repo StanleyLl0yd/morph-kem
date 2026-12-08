@@ -106,6 +106,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-08 certified nonimage feature spans.** [Native rank certificates and exact public span screen](foundation/F0-certified-nonimage-feature-span.md) gives sound rank-saturating nonimage witnesses, a distribution-free kernel rank test, conditional basis recovery and a Boolean entropy/VC-rank boundary. Low effective rank can destroy paired indistinguishability even in huge ambient feature spaces; high rank is not hardness. A compact nonlinear exact certificate remains open. Field 15 unmet.
 
+**2026-12-08 native set-valued exclusion.** [Matched sources and aggregate certificates](foundation/F0-native-set-valued-exclusion.md) give exact matched marginal laws without a deterministic common tag, a weighted conditional rectangle distinguisher and a full negative-witness aggregation bound even when single-pair compatibility is exponentially rare. Native containment and public proof construction remain required; no independent source or Field-15 evidence.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.

@@ -68,6 +68,8 @@ The distinct [paired tropical factorization screen](foundation/F0-paired-tropica
 
 [Certified nonimage feature-span screen](foundation/F0-certified-nonimage-feature-span.md): require exact sound deterministic verification and unconditional joint source; reject publicly sampleable low-effective-rank separating features, including implicit high-dimensional kernels. Seek compact nonlinear certificates outside those spans with substantive independent mathematics. Distinguish decision from original-witness search and do not rely on demi-bit hardness incompatible with dense short nonimage witnesses. Field 15 unmet.
 
+[Native set-valued exclusion](foundation/F0-native-set-valued-exclusion.md): seek a natural local containment certificate for the entire latent fibre with positive lifts and compact negative joint exclusion under exact matched marginal laws. Require resistance to public conditional proposals with small local star capacity and to aggregate weak certified exclusions, including adaptive residual covering with local finite-list fitting; rare single-pair compatibility is not sufficient. No independent hard mechanism established; no Field-15 admission.
+
 ## Required procedure
 
 Publish all **15 fields** in [MORPH-R0](97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family) *before source samples*. Only a concrete relation that passes the novelty screen may justify a bounded attack-first experiment.
