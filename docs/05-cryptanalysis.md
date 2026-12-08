@@ -333,3 +333,7 @@ No security claim.
 ## 2026-12-07 - F0 posterior certificate recombination (non-A-ID)
 
 [Exact source-weighted recombination and list overlap](foundation/F0-posterior-certificate-recombination.md): under a proved conditional-product honest law and efficient local source posterior samplers, one-pair success is delta(1+chi^2(H||Q)), and T-pair failure is at most 1/(delta(T+1)). Two-list second moment accounts for shared samples. Uniform common-tag direct sampling has delta=2^-ell, with exact posterior operator overlap. Complementary halves defeat naive matching but have a public full-verifier section on every tape; low overlap is not hardness. No general coupled-source inverter, experiments or Field-15 evidence.
+
+## 2026-12-08 - F0 switching-deck common alignment (non-A-ID)
+
+[Exact source, invariant rigidity and public section](foundation/F0-switching-deck-common-alignment.md): all full decks have n candidate reconstructions up to relabeling and polynomial Turing reduction to GI with matching and explicit isomorphisms. Uniform complete signs give rigid triangle invariant except exp(-Omega(n)); one random anchor link has the classical canonization promise with probability 1-o(1), transferred to all cards by switching invariance. Align then take majority to recover every original witness component; on the good event the full fibre is exactly n!. REJECT the explicit source; no general GI or reconstruction theorem, experiments or Field-15 evidence.

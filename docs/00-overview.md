@@ -94,6 +94,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-07 posterior certificate recombination.** [Exact source-weighted compatibility and two-list search](foundation/F0-posterior-certificate-recombination.md) gives a full-verifier recombination success identity delta(1+chi-square), a bounded repeated-attempt failure guarantee and shared-index second moments. An unconditional common-tag source admits exact posterior overlap accounting. Complementary observed halves give exponentially poor local sampling-based matching yet a deterministic joint section. Selection tool only; Field 15 unmet.
 
+**2026-12-08 switching deck common alignment.** [Exact invariant rigidity and full-certificate section](foundation/F0-switching-deck-common-alignment.md) gives a GI upper-bound reduction on arbitrary full decks, exponentially unlikely triangle-invariant symmetries for uniform signs, one-good-anchor common alignment and deterministic majority recovery of the complete original witness with probability 1-o(1). REJECT this explicit source; mature switching/GI comparator, Field 15 unmet.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.

@@ -544,3 +544,7 @@ No security claim.
 ## 2026-12-07 - Posterior certificate recombination and constructive selection
 
 [Paper-only source-weighted compatibility theorem](../docs/foundation/F0-posterior-certificate-recombination.md) gives exact one-pair success delta(1+chi^2), bounded repeated-attempt failure, two-list shared-index second moments, uniform common-tag direct source and posterior operator overlap. Efficient conditional lifting can dominate blind matching. A complete complementary-half control has exponentially small independent matching and exact public null equality, but deterministic full-verifier inversion on every tape. Retain the criteria, reject the qualified easy controls; no candidate, samples, code, independent expert review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-08 - Switching-deck common-invariant rigidity and recovery
+
+[Paper-only source-first analysis](../docs/foundation/F0-switching-deck-common-alignment.md) derives arbitrary full-deck search reduction to GI, exact exponentially small symmetry bound for the uniform complete-sign triangle invariant, transfer of one successful random link canonization to all anonymous cards, and strict-majority original-verifier recovery with probability 1-o(1). The good-event full accepted fibre is exactly n!. Retain common-invariant alignment as a constructive screen, reject the explicit source; no candidate, samples, code, independent expert proof review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
