@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-08 - Native bitrade source and exact coset-overlap sections
+
+[Paper-only constructive screen](../docs/foundation/F0-bitrade-coset-overlap.md) gives native two-mark generation from cosets or orientable face coloring, the exact global partition of candidate triangles into shifts, componentwise matching/2-SAT, and public local autocorrelation selection. Odd-modulus Heisenberg coset candidates are CRT idempotent shifts; the unique minimum overlap recovers a full disjoint mate even with growing candidate multiplicity. Fixed-genus Euler saturation yields a separate full distinct-mate section; nonflag chain control retained. REJECT the proved classes; no experiments, implementation, canonical stage, independent expert review or Field-15 evidence. GLOBAL NO NOMINATION.
+
 ## 2026-12-08 - Multiple-mark source lifting and second-certificate sampling
 
 [Constructive paper-only analysis](../docs/foundation/F0-multiple-mark-source-lift.md) derives exact multiple-mark densities, higher-moment transfer and two sharp counterexamples to unjustified second-moment/negligibility claims. An explicit overlap-count/unrank algorithm generates two distinct Hamilton cycles in a cubic graph, with bounded fair-bit trials and valid fallback on every tape. Classical small subgraph conditioning and uniform integrability transfer the known near-uniform Hamilton sampler to the double-marked law, giving full second-certificate recovery 1-o(1). REJECT the specified source, retain the source-design and moment-budget tool. No new experiments, implementation, canonical allocation, independent expert review or Field-15 evidence. GLOBAL NO NOMINATION.
