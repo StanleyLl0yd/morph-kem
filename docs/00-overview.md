@@ -94,6 +94,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-07 posterior certificate recombination.** [Exact source-weighted compatibility and two-list search](foundation/F0-posterior-certificate-recombination.md) gives a full-verifier recombination success identity delta(1+chi-square), a bounded repeated-attempt failure guarantee and shared-index second moments. An unconditional common-tag source admits exact posterior overlap accounting. Complementary observed halves give exponentially poor local sampling-based matching yet a deterministic joint section. Selection tool only; Field 15 unmet.
 
+**2026-12-08 non-additive quotient diamonds.** [Native relative quotient construction and generation depth](foundation/F0-relative-quotient-diamonds.md) gives complete paired rational certificates from subgroup products, including nonnormal public extensions and noncoprime degrees, and an exact full-fibre formula. Principal subfields give an exact relative-generation-depth screen; a nonnormal PGL2 source has a one-generator public section. REJECT this explicit source, retain constructive method; mature rational decomposition comparator only, Field 15 unmet.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.

@@ -333,3 +333,7 @@ No security claim.
 ## 2026-12-07 - F0 posterior certificate recombination (non-A-ID)
 
 [Exact source-weighted recombination and list overlap](foundation/F0-posterior-certificate-recombination.md): under a proved conditional-product honest law and efficient local source posterior samplers, one-pair success is delta(1+chi^2(H||Q)), and T-pair failure is at most 1/(delta(T+1)). Two-list second moment accounts for shared samples. Uniform common-tag direct sampling has delta=2^-ell, with exact posterior operator overlap. Complementary halves defeat naive matching but have a public full-verifier section on every tape; low overlap is not hardness. No general coupled-source inverter, experiments or Field-15 evidence.
+
+## 2026-12-08 - F0 relative quotient-diamond generation (non-A-ID)
+
+[Native construction and principal-field screen](foundation/F0-relative-quotient-diamonds.md): exact subgroup-product pair source and complete accepted-witness count; nonnormal PGL2 control with gcd(a,b)=2 and large finite-field gauge. Relative generating rank equals minimal principal-intersection depth in the source; constant rank admits polynomial any-witness search, arbitrary dense separable univariate covers have a quasipolynomial enumeration bound. REJECT the explicit control; retain synthesis and rank screen, no general hardness result or Field-15 evidence.

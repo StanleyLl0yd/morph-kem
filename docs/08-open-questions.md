@@ -56,6 +56,8 @@ The distinct [paired tropical factorization screen](foundation/F0-paired-tropica
 
 [Posterior certificate recombination screen](foundation/F0-posterior-certificate-recombination.md): require a proved unconditional source law, actual local posterior sampling or conditional lifts, and full joint verification. Quantify prior compatibility and honest-weighted public overlap before treating composition as hard; small matching probability, even with exactly independent public marginals, need not obstruct direct joint sections. Do not iterate tag sizes for novelty. No Field-15 approval.
 
+[Non-additive quotient diamonds](foundation/F0-relative-quotient-diamonds.md): native subgroup-product synthesis gives full-fibre separation, not independence. For a common separable univariate quotient, check principal subfields and relative generation depth before pursuing larger degrees; even nonnormal covers can have polynomial public sections. Seek native nonseparable generation outside this mature quotient, not another PGL2 variant. Field 15 unmet.
+
 ## Required procedure
 
 Publish all **15 fields** in [MORPH-R0](97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family) *before source samples*. Only a concrete relation that passes the novelty screen may justify a bounded attack-first experiment.
