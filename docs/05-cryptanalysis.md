@@ -329,3 +329,7 @@ No security claim.
 ## 2026-12-07 - F0 random permutation embedding fibre (non-A-ID)
 
 [Exact source, dense search and local replacement](foundation/F0-permutation-embedding-fibre.md): fixed-tape sampling with explicit TV transfer; public greedy bin search succeeds with exponentially small ideal failure for n>=(1+epsilon)k^2. The ideal exact posterior is uniform on accepted embeddings. With N=n-k, k and N/k growing, W/(4N/k) converges in L2 to one; nonadjacent position/rank slots permit independent legal replacements and a superpolynomial accepted fibre with high probability when min(k,N/k) grows sufficiently fast. No search lower bound; rare null support is statistical only. Established PPM/CSP comparator, Field 15 unmet; zero experiments.
+
+## 2026-12-07 - F0 posterior certificate recombination (non-A-ID)
+
+[Exact source-weighted recombination and list overlap](foundation/F0-posterior-certificate-recombination.md): under a proved conditional-product honest law and efficient local source posterior samplers, one-pair success is delta(1+chi^2(H||Q)), and T-pair failure is at most 1/(delta(T+1)). Two-list second moment accounts for shared samples. Uniform common-tag direct sampling has delta=2^-ell, with exact posterior operator overlap. Complementary halves defeat naive matching but have a public full-verifier section on every tape; low overlap is not hardness. No general coupled-source inverter, experiments or Field-15 evidence.

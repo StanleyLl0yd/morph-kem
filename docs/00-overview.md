@@ -92,6 +92,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-07 geometric determinant screen.** [Conditional linear sections and facet gluing](foundation/F0-volume-conditional-linear-section.md) prove exact honest-source any-witness success at least q^(-(R-r_*)) for a fixed public projection and obtain r_*=n-d for the specified facet-connected complexes. Triangulated disks over GF(8) with logarithmically many interior vertices are defeated; preserve the joint rank law and exact fibre conversion. General high-deficiency geometry is a comparator only; Field 15 unmet.
 
+**2026-12-07 posterior certificate recombination.** [Exact source-weighted compatibility and two-list search](foundation/F0-posterior-certificate-recombination.md) gives a full-verifier recombination success identity delta(1+chi-square), a bounded repeated-attempt failure guarantee and shared-index second moments. An unconditional common-tag source admits exact posterior overlap accounting. Complementary observed halves give exponentially poor local sampling-based matching yet a deterministic joint section. Selection tool only; Field 15 unmet.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.

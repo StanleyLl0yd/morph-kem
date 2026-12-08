@@ -54,6 +54,8 @@ The distinct [paired tropical factorization screen](foundation/F0-paired-tropica
 
 [Signed simplex-volume screen](foundation/F0-volume-conditional-linear-section.md): before proposing new coupled geometric observations, test every useful public conditional-linear chart; for a conditionally uniform last witness block, q^(-(R-r_*)) >= 1/poly(n) already defeats one-wayness on the full honest source. High deficiency alone is not evidence; distinguish from finite-field rank minimization, rigidity and general CSP. No Field-15 admission.
 
+[Posterior certificate recombination screen](foundation/F0-posterior-certificate-recombination.md): require a proved unconditional source law, actual local posterior sampling or conditional lifts, and full joint verification. Quantify prior compatibility and honest-weighted public overlap before treating composition as hard; small matching probability, even with exactly independent public marginals, need not obstruct direct joint sections. Do not iterate tag sizes for novelty. No Field-15 approval.
+
 ## Required procedure
 
 Publish all **15 fields** in [MORPH-R0](97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family) *before source samples*. Only a concrete relation that passes the novelty screen may justify a bounded attack-first experiment.
