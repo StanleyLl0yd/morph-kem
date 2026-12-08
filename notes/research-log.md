@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-07 - Selector certificates and exact large-intersection closure
+
+[Constructive analysis](../docs/foundation/F0-selector-intersection-closure.md) screens the October 2026 ETH dualization reduction, optimizes nonempty hash-bucket padding and gives complete two-way original witness conversion with a repeat-containing minimal-transversal catalogue. A general output-sensitive exact union/complement counting theorem uses the distinct large-intersection closure and enumerated small boundary points; rank/unrank and conditional sampling follow on public product domains. Constant pair-escape budget implies singleton deep intersections, so the compact-catalogue regime has full deterministic inversion even when the valid selector is unique. DEFER that class, preserve the reusable counting and representation-cost tools. No experiments, implementation, independent expert review, canonical allocation or Field-15 approval. GLOBAL NO NOMINATION.
+
 ## 2026-12-07 - Exact SOS certificates and hidden thickened-subspace faces
 
 [Analytical source and attack gate](../docs/foundation/F0-sos-thickened-subspace-face.md) proves a polynomial exact rational section with a public face and short relative-interior witness, and the convex range-span criterion. An unconditional triangularly masked high-order linear-ideal-power SOS source exposes its hidden subspace through directional derivative identities of the first homogeneous part; all original Gram certificates are confined to the recovered minimal face. Full inversion on every honest tape; REJECT the control. Near-feasible repeated-squaring LMI with immediate exact inversion separates ill-conditioning from hardness. Mature SDP/proof-automatability literature screened; no samples, implementation, independent proof review, Field-15 approval or N1 allocation. GLOBAL NO NOMINATION.
