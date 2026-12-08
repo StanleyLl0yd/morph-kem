@@ -102,6 +102,10 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-08 primitive certificate construction.** [Connected Graver-move gluing and exact public quotients](foundation/F0-primitive-box-certificate-gluing.md) gives native two-point generation, rounded LP recovery, determinant-bounded sections and exact binary/projective-column compression. A stronger connected high-nullity control survives LP ranges and constant-sparse correction but has a public nullity-one aggregate section. REJECT stated controls; retain constructive criteria, not a new integer-programming assumption. Field 15 unmet.
 
+**2026-12-08 non-additive quotient diamonds.** [Native relative quotient construction and generation depth](foundation/F0-relative-quotient-diamonds.md) gives complete paired rational certificates, exact accepted-fibre counts and the normalized generic joint-incidence density rho. Nonnormal PGL2 and strict-gap split PSL2 controls are publicly inverted; retain synthesis and rank/density criteria, not mature rational decomposition as a new assumption. Field 15 unmet.
+
+**2026-12-08 certified nonimage feature spans.** [Native rank certificates and exact public span screen](foundation/F0-certified-nonimage-feature-span.md) gives sound rank-saturating nonimage witnesses, a distribution-free kernel rank test, conditional basis recovery and a Boolean entropy/VC-rank boundary. Low effective rank can destroy paired indistinguishability even in huge ambient feature spaces; high rank is not hardness. A compact nonlinear exact certificate remains open. Field 15 unmet.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.

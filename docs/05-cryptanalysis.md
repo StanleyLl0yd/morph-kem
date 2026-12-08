@@ -343,3 +343,11 @@ No security claim.
 ## 2026-12-08 - F0 switching-deck common alignment (non-A-ID)
 
 [Exact source, invariant rigidity and public section](foundation/F0-switching-deck-common-alignment.md): all full decks have n candidate reconstructions up to relabeling and polynomial Turing reduction to GI with matching and explicit isomorphisms. Uniform complete signs give rigid triangle invariant except exp(-Omega(n)); one random anchor link has the classical canonization promise with probability 1-o(1), transferred to all cards by switching invariance. Align then take majority to recover every original witness component; on the good event the full fibre is exactly n!. REJECT the explicit source; no general GI or reconstruction theorem, experiments or Field-15 evidence.
+
+## 2026-12-08 - F0 relative quotient-diamond generation (non-A-ID)
+
+[Native construction and principal-field screen](foundation/F0-relative-quotient-diamonds.md): exact subgroup-product source and complete accepted-witness count; nonnormal PGL2 control, relative generator/principal-intersection depth, quasipolynomial dense separable search. Exact normalized joint incidence rho=abm/(cd) and strict-gap construction; split PSL2 sparse control is publicly inverted by conjugate enumeration. REJECT stated controls; retain synthesis and screening, no independent Field-15 evidence.
+
+## 2026-12-08 - F0 certified nonimage feature spans (non-A-ID)
+
+[Native rank-saturating certificates](foundation/F0-certified-nonimage-feature-span.md) give exact sound nonimage verification; a public conditional sampler yields an exchangeability-based low-effective-rank kernel distinguisher and anti-concentration permits full negative-witness recovery for the rank verifier. VC dimension and entropy give a precise limitation of this screen. Distinguishing alone is not full amplified-witness inversion; high rank is not hardness. No experiments, code or Field-15 evidence.

@@ -64,6 +64,10 @@ The distinct [paired tropical factorization screen](foundation/F0-paired-tropica
 
 [Primitive certificate gluing](foundation/F0-primitive-box-certificate-gluing.md): test public extrema, sparse corrections, determinant-bounded directions and exact modular/projective-column quotients. Even full real coordinate ranges, growing integrality gaps and connected rational column matroid do not escape the stronger control's bounded aggregate nullity. Do not iterate integer padding; seek independent non-additive native certificates. No Field-15 admission.
 
+[Non-additive quotient diamonds](foundation/F0-relative-quotient-diamonds.md): principal-field generation depth and exact normalized joint-incidence fraction are public attack/synthesis criteria. Complementary separable diamonds are Cartesian after common-field agreement; strict sparsity alone does not evade split automorphism enumeration. Seek independent nonseparable mechanisms, not more group/rational variants.
+
+[Certified nonimage feature-span screen](foundation/F0-certified-nonimage-feature-span.md): require exact sound deterministic verification and unconditional joint source; reject publicly sampleable low-effective-rank separating features, including implicit high-dimensional kernels. Seek compact nonlinear certificates outside those spans with substantive independent mathematics. Distinguish decision from original-witness search and do not rely on demi-bit hardness incompatible with dense short nonimage witnesses. Field 15 unmet.
+
 ## Required procedure
 
 Publish all **15 fields** in [MORPH-R0](97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family) *before source samples*. Only a concrete relation that passes the novelty screen may justify a bounded attack-first experiment.

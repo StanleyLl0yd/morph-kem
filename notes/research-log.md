@@ -564,3 +564,15 @@ No security claim.
 ## 2026-12-08 - Switching-deck common-invariant rigidity and recovery
 
 [Paper-only source-first analysis](../docs/foundation/F0-switching-deck-common-alignment.md) derives arbitrary full-deck search reduction to GI, exact exponentially small symmetry bound for the uniform complete-sign triangle invariant, transfer of one successful random link canonization to all anonymous cards, and strict-majority original-verifier recovery with probability 1-o(1). The good-event full accepted fibre is exactly n!. Retain common-invariant alignment as a constructive screen, reject the explicit source; no candidate, samples, code, independent expert proof review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-08 - Native non-additive quotient diamonds
+
+[Paper-only constructive batch](../docs/foundation/F0-relative-quotient-diamonds.md) derives paired rational source generation, full-fibre count, relative generation depth and normalized joint incidence, including sparse strict-gap synthesis. Nonnormal PGL2 and split PSL2 controls have public polynomial sections; general dense univariate bound is quasipolynomial. REJECT controls; retain structural tools. No samples, code, independent review or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-08 - Native certified nonimages and public feature spans
+
+[Paper-only constructive supplement](../docs/foundation/F0-certified-nonimage-feature-span.md) specifies native rank-saturating nonimage witnesses, a public conditional-sample kernel rank test with exact exchangeability error, anti-concentration basis recovery, and a Boolean min-entropy/VC-rank obstruction to low effective dimension. Separates decision from full-verifier recovery and clarifies the demi-bit density conflict. Retain the design tools; no concrete independent candidate, experiments, implementation, canonical stage or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-08 - Nonlinear certified exclusion and centered star capacity
+
+[Supplement, section 6](../docs/foundation/F0-certified-nonimage-feature-span.md#6-nonlinear-certificates-exact-sample-consistency-screen-and-constructive-conjunction-boundary) extends the conditional-sample screen to nonlinear predicate consistency using the established centered star number and a finite-class rare-region bound. Unions add centered star bounds, whereas conjunction of two tail classes can have exponential star capacity; exact native joint exclusion control shows the boundary without implying hardness. Retain the joint-empty-preimage design requirement, not the easy ordered control. No candidate, experiments, code, independent review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
