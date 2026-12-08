@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-07 - Exact congruence-cover cut periods and irreducible-profile section
+
+[Analytical screen](../docs/foundation/F0-exact-congruence-cover-cut-section.md) identifies mature dense-pinwheel equivalence and proves full deterministic inversion of the explicit three-prime irreducible modulus profile; REJECT that source. Exact gcd cut-period constraints yield complete public mask DP on supplied logarithmic numeric-width trees; prefix counts recover a pinned missing equal-modulus block without enumerating the period. Global translation gives a free L-element orbit, not hardness. No samples, implementation, Field-15 approval or N1 allocation. GLOBAL NO NOMINATION.
+
 ## 2026-12-07 - Discrete-topological collapse certificates and cycle/cut repair
 
 [Analytical source and full-witness reduction](../docs/foundation/F0-collapse-dual-tree-cycle-obstruction.md): exact dual-tree/stopping-set and generating-spanning-tree equivalences, binary cycle/cut obstructions, cographic/partition matroid repair, source-exact large graph block with probability >=1-exp(-n), and matched easy shadow. Final decisive section: public star triangle closure selects an independent boundary basis; acyclicity and incidence cap force its complement to be a dual spanning tree. Construct a full original collapse in polynomial time on EVERY honest tape, including relabelings. REJECT the explicit source, preserve all intermediate structural tools; no general spanning-tree-selection algorithm, external proof review, cases, code, N1 allocation or Field-15 approval. GLOBAL NO NOMINATION.
