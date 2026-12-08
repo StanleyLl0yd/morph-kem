@@ -46,6 +46,8 @@ The distinct [paired tropical factorization screen](foundation/F0-paired-tropica
 
 [Random permutation embedding comparator](foundation/F0-permutation-embedding-fibre.md): distinguish full any-witness recovery from exact-secret identifiability and null support. Independent legal position/rank replacements construct a large subfibre; a proposed binding label must survive all such moves. The dense regime has a public section, and sparse PPM is a mature comparator, not an independent foundation. Do not iterate its density parameters for novelty.
 
+[Switching deck alignment](foundation/F0-switching-deck-common-alignment.md): a common invariant can synchronize separately relabelled certificates using only one good hidden anchor, and the complete original witness may then be reconstructed by majority. Screen native joint sources for such common canonical alignment before investing in them. Uniform complete switching decks are rejected; known GI/reconstruction comparator only. No Field-15 approval.
+
 ## Required procedure
 
 Publish all **15 fields** in [MORPH-R0](97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family) *before source samples*. Only a concrete relation that passes the novelty screen may justify a bounded attack-first experiment.

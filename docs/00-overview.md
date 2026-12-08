@@ -84,6 +84,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-07 permutation embedding comparator.** [Honest source and constructive witness multiplicity](foundation/F0-permutation-embedding-fibre.md) gives exact ideal posterior/null size bias, a polynomial public greedy section above quadratic text size, concentration of local replacements and simultaneous independent replacements producing exponentially many accepted witnesses in the stated regime. Exact-secret failure and rare null support do not establish any-witness hardness. DEFER dense; established PPM is comparator only, Field 15 unmet.
 
+**2026-12-08 switching deck common alignment.** [Exact invariant rigidity and full-certificate section](foundation/F0-switching-deck-common-alignment.md) gives a GI upper-bound reduction on arbitrary full decks, exponentially unlikely triangle-invariant symmetries for uniform signs, one-good-anchor common alignment and deterministic majority recovery of the complete original witness with probability 1-o(1). REJECT this explicit source; mature switching/GI comparator, Field 15 unmet.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.

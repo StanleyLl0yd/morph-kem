@@ -321,3 +321,7 @@ No security claim.
 ## 2026-12-07 - F0 random permutation embedding fibre (non-A-ID)
 
 [Exact source, dense search and local replacement](foundation/F0-permutation-embedding-fibre.md): fixed-tape sampling with explicit TV transfer; public greedy bin search succeeds with exponentially small ideal failure for n>=(1+epsilon)k^2. The ideal exact posterior is uniform on accepted embeddings. With N=n-k, k and N/k growing, W/(4N/k) converges in L2 to one; nonadjacent position/rank slots permit independent legal replacements and a superpolynomial accepted fibre with high probability when min(k,N/k) grows sufficiently fast. No search lower bound; rare null support is statistical only. Established PPM/CSP comparator, Field 15 unmet; zero experiments.
+
+## 2026-12-08 - F0 switching-deck common alignment (non-A-ID)
+
+[Exact source, invariant rigidity and public section](foundation/F0-switching-deck-common-alignment.md): all full decks have n candidate reconstructions up to relabeling and polynomial Turing reduction to GI with matching and explicit isomorphisms. Uniform complete signs give rigid triangle invariant except exp(-Omega(n)); one random anchor link has the classical canonization promise with probability 1-o(1), transferred to all cards by switching invariance. Align then take majority to recover every original witness component; on the good event the full fibre is exactly n!. REJECT the explicit source; no general GI or reconstruction theorem, experiments or Field-15 evidence.
