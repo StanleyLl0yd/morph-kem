@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-08 - Native bitrade source and exact coset-overlap sections
+
+[Paper-only constructive screen](../docs/foundation/F0-bitrade-coset-overlap.md) gives native two-mark generation from cosets or orientable face coloring, the exact global partition of candidate triangles into shifts, componentwise matching/2-SAT, and public local autocorrelation selection. Odd-modulus Heisenberg coset candidates are CRT idempotent shifts; the unique minimum overlap recovers a full disjoint mate even with growing candidate multiplicity. Fixed-genus Euler saturation yields a separate full distinct-mate section; nonflag chain control retained. REJECT the proved classes; no experiments, implementation, canonical stage, independent expert review or Field-15 evidence. GLOBAL NO NOMINATION.
+
 ## 2026-12-07 - Selector certificates and exact large-intersection closure
 
 [Constructive analysis](../docs/foundation/F0-selector-intersection-closure.md) screens the October 2026 ETH dualization reduction, optimizes nonempty hash-bucket padding and gives complete two-way original witness conversion with a repeat-containing minimal-transversal catalogue. A general output-sensitive exact union/complement counting theorem uses the distinct large-intersection closure and enumerated small boundary points; rank/unrank and conditional sampling follow on public product domains. Constant pair-escape budget implies singleton deep intersections, so the compact-catalogue regime has full deterministic inversion even when the valid selector is unique. DEFER that class, preserve the reusable counting and representation-cost tools. No experiments, implementation, independent expert review, canonical allocation or Field-15 approval. GLOBAL NO NOMINATION.
