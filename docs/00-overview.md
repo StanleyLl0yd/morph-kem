@@ -96,6 +96,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-08 switching deck common alignment.** [Exact invariant rigidity and full-certificate section](foundation/F0-switching-deck-common-alignment.md) gives a GI upper-bound reduction on arbitrary full decks, exponentially unlikely triangle-invariant symmetries for uniform signs, one-good-anchor common alignment and deterministic majority recovery of the complete original witness with probability 1-o(1). REJECT this explicit source; mature switching/GI comparator, Field 15 unmet.
 
+**2026-12-08 multiple-mark source lifting.** [Exact overlap unranking and moment transfer](foundation/F0-multiple-mark-source-lift.md) construct an unconditional two-distinct-Hamilton-certificate sampler and derive the correct moment cost of publishing one mark. Uniform integrability, not mere bounded second moment, transfers the known public near-uniform generator to the doubly marked cubic graph law. REJECT this explicit source, retain the constructive source-lifting criterion; Field 15 unmet.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.

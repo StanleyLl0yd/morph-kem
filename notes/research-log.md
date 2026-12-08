@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-08 - Multiple-mark source lifting and second-certificate sampling
+
+[Constructive paper-only analysis](../docs/foundation/F0-multiple-mark-source-lift.md) derives exact multiple-mark densities, higher-moment transfer and two sharp counterexamples to unjustified second-moment/negligibility claims. An explicit overlap-count/unrank algorithm generates two distinct Hamilton cycles in a cubic graph, with bounded fair-bit trials and valid fallback on every tape. Classical small subgraph conditioning and uniform integrability transfer the known near-uniform Hamilton sampler to the double-marked law, giving full second-certificate recovery 1-o(1). REJECT the specified source, retain the source-design and moment-budget tool. No new experiments, implementation, canonical allocation, independent expert review or Field-15 evidence. GLOBAL NO NOMINATION.
+
 ## 2026-12-07 - Signed simplex volumes and conditional linear gluing
 
 [Paper-only screen](../docs/foundation/F0-volume-conditional-linear-section.md) proves the exact public boundary-observation space, full accepted-fibre count, conditional homogeneous-image intersection attack bound q^(-(R-r_*)), and explicit facet-connected projection rank n-d. Disk consequence: q^(-(n-h)) full-honest-law success, even on degenerate coordinate tapes. Exact rank-two completion conversion and Fourier rank formula in dimension two. REJECT low-deficiency controls, retain the reusable conditional-image test; high-deficiency geometry remains comparator only. No cases, code, independent review, canonical stage or Field-15 evidence. GLOBAL NO NOMINATION.
