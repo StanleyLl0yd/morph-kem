@@ -1,8 +1,20 @@
 # MORPH-KEM research log
 
-## 2026-12-08 - Primitive certificate gluing and public padded-box recovery
+## 2026-12-08 - Primitive certificate gluing and exact public quotients
 
-[Paper-only constructive screen](../docs/foundation/F0-primitive-box-certificate-gluing.md) synchronizes local conformally primitive integer moves by connected marked-coordinate equations, preserving global primitivity even with high rational nullity. Exact tight-box two-point fibres leak their complement. Rounded LP coordinate ranges and sparse corrections give a two-point recovery criterion; determinant-bounded shrunk boxes yield nonzero integer moves without uniqueness. A complete relabeled binary guard-padded source has exactly one alternate and public LP recovery on every tape. REJECT these controls, retain the native constructive tool and attack boundaries; generic bounded integer search is a comparator. No cases, code, independent review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
+[Paper-only constructive screen](../docs/foundation/F0-primitive-box-certificate-gluing.md) synchronizes local conformally primitive moves and derives exact two-point generation, rounded LP recovery, determinant-bounded sections, modular binary equality reduction and projective-column aggregation. The stronger unique-alternate source has full real coordinate ranges, high nullity and connected quotient column matroid; public nullity-one aggregate search nonetheless inverts every tape. REJECT controls; retain constructive tools. No cases, code, independent review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-08 - Owner-approved Discovery-First allocation amendment
+
+The active adaptive allocation is 35/40/15/8/2, in the established workstream order, replacing the initial 35/30/20/10/5. Emphasize constructive independent non-additive certificate generation, combining reusable mechanisms from #308, #310–312 without iterating rejected controls. All admission, attack-first, verification, safety and freeze/reopening gates remain mandatory. [Strategy](../docs/foundation/F0-discovery-first-strategy-2026-12-04.md); [owner decision record](https://github.com/StanleyLl0yd/morph-kem/pull/312#issuecomment-7518518666).
+
+## 2026-12-08 - Native bitrade source and exact coset-overlap sections
+
+[Paper-only constructive screen](../docs/foundation/F0-bitrade-coset-overlap.md) gives native two-mark generation from cosets or orientable face coloring, the exact global partition of candidate triangles into shifts, componentwise matching/2-SAT, and public local autocorrelation selection. Odd-modulus Heisenberg coset candidates are CRT idempotent shifts; the unique minimum overlap recovers a full disjoint mate even with growing candidate multiplicity. Fixed-genus Euler saturation yields a separate full distinct-mate section; nonflag chain control retained. REJECT the proved classes; no experiments, implementation, canonical stage, independent expert review or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-08 - Multiple-mark source lifting and second-certificate sampling
+
+[Constructive paper-only analysis](../docs/foundation/F0-multiple-mark-source-lift.md) derives exact multiple-mark densities, higher-moment transfer and two sharp counterexamples to unjustified second-moment/negligibility claims. An explicit overlap-count/unrank algorithm generates two distinct Hamilton cycles in a cubic graph, with bounded fair-bit trials and valid fallback on every tape. Classical small subgraph conditioning and uniform integrability transfer the known near-uniform Hamilton sampler to the double-marked law, giving full second-certificate recovery 1-o(1). REJECT the specified source, retain the source-design and moment-budget tool. No new experiments, implementation, canonical allocation, independent expert review or Field-15 evidence. GLOBAL NO NOMINATION.
 
 ## 2026-12-07 - Signed simplex volumes and conditional linear gluing
 
@@ -544,3 +556,11 @@ No security claim.
 ## 2026-12-07 - Random permutation embeddings: honest-source search and constructive multiplicity
 
 [Paper-only comparator](../docs/foundation/F0-permutation-embedding-fibre.md) establishes the unconditional finite-tape PPM law, exact ideal uniform embedding posterior and null size bias; fixed-bin greedy inverts the dense regime with high probability on the full honest law. Composition and matching moments give W/(4N/k)->1 in L2, then position/rank nonadjacency constructs 2^(sqrt(min(k,N/k))/20) accepted embeddings with high probability. Exact planted recovery vanishes even when any-witness inversion succeeds; statistical null separation is not computational evidence. 2026 universality/online embedding/counting literature and established FPT/CSP algorithms screened. DEFER dense and retain sparse as established comparator only. No experiments, implementation, independent proof review, canonical stage or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-07 - Posterior certificate recombination and constructive selection
+
+[Paper-only source-weighted compatibility theorem](../docs/foundation/F0-posterior-certificate-recombination.md) gives exact one-pair success delta(1+chi^2), bounded repeated-attempt failure, two-list shared-index second moments, uniform common-tag direct source and posterior operator overlap. Efficient conditional lifting can dominate blind matching. A complete complementary-half control has exponentially small independent matching and exact public null equality, but deterministic full-verifier inversion on every tape. Retain the criteria, reject the qualified easy controls; no candidate, samples, code, independent expert review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-08 - Switching-deck common-invariant rigidity and recovery
+
+[Paper-only source-first analysis](../docs/foundation/F0-switching-deck-common-alignment.md) derives arbitrary full-deck search reduction to GI, exact exponentially small symmetry bound for the uniform complete-sign triangle invariant, transfer of one successful random link canonization to all anonymous cards, and strict-majority original-verifier recovery with probability 1-o(1). The good-event full accepted fibre is exactly n!. Retain common-invariant alignment as a constructive screen, reject the explicit source; no candidate, samples, code, independent expert proof review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.

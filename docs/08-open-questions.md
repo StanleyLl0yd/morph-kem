@@ -10,6 +10,8 @@
 
 [PRODSAT pinning boundary](foundation/F0-prodsat-pinning-hall-boundary.md): reject coordinate-local branch separation whenever a covering SDR avoids the label coordinates and both predicates have legal grid pins at the stated precision. Failure of the deleted-matching test is not evidence of separation. Require a genuinely coupled full-approximate-fibre invariant, not another scale/locality variant.
 
+[Bitrade coset-overlap screen](foundation/F0-bitrade-coset-overlap.md): native distinct-certificate generation by cosets or face coloring does not suffice; test public local matching components, coherent overlap signatures and Euler-saturated embeddings. Growing candidate multiplicity and noncommutativity do not escape the odd-modulus Heisenberg section. Seek a genuinely independent obstruction rather than another modulus/known Latin trade or exact-cover variant.
+
 [Selector intersection-closure screen](foundation/F0-selector-intersection-closure.md): a complete small escape catalogue gives an original-witness conversion but also bounded pair co-occurrence of forbidden rectangles. An exact public large-intersection closure and small-boundary enumeration give counting, conditioning and full inversion. Seek source-native complete certificate construction without either this public counting representation or generic CSP padding; growing collision budget alone supplies no independent foundation.
 
 [SOS public-face screen](foundation/F0-sos-thickened-subspace-face.md): even high-order singularities of a hidden linear subspace expose the full Gram face by directional derivative identities. A publicly recoverable face with a short interior witness admits an exact polynomial section. REJECT the explicit source; do not mistake numerical ill-conditioning or a sampled low rank for hardness. Seek nonseparable certificate mechanisms beyond mature convex and rank-constrained feasibility.
@@ -19,6 +21,8 @@
 [Sparse-noise degree fibres](foundation/F0-degree-fibre-sparse-noise-enumeration.md) identify a broad small-relaxation obstruction to nonlocal graph certificates: any public polynomial list containing the planted degree vector with inverse-polynomial probability yields an accepted witness in the proved sparse/critical windows, even with a stronger polynomial full graph verifier. Require a genuinely coupled observation or source-native joint-noise mechanism, not merely a higher noise parameter. No Field-15 admission.
 
 [Collapse-certificate triangle-closure section](foundation/F0-collapse-dual-tree-cycle-obstruction.md) closes the explicit monotone expansion law: public star propagation constructs an accepted full collapse on every tape, with exact dual-tree complement. Retain the general generating-tree/full-witness equivalence, cycle/cut repair and source-exact large-block theorem; do not extend the defeated growth source. Any independent reopening must avoid efficiently identifiable generating trees and distinguish the mechanism from weak saturation and discrete Morse search. No Field-15 admission.
+
+[Multiple-mark source lifting](foundation/F0-multiple-mark-source-lift.md): seek native distinct-certificate overlap unranking without public per-instance witness sampling. Exact falling-factorial marking changes the public law; higher moments can transfer negligible success, whereas uniform integrability alone transfers o(1). The explicit double-marked cubic Hamilton source fails through near-uniform public sampling. Retain the constructive criteria, not degree/mark-count variants. Field 15 unmet.
 
 ## Before proposing a new family
 
@@ -54,7 +58,11 @@ The distinct [paired tropical factorization screen](foundation/F0-paired-tropica
 
 [Signed simplex-volume screen](foundation/F0-volume-conditional-linear-section.md): before proposing new coupled geometric observations, test every useful public conditional-linear chart; for a conditionally uniform last witness block, q^(-(R-r_*)) >= 1/poly(n) already defeats one-wayness on the full honest source. High deficiency alone is not evidence; distinguish from finite-field rank minimization, rigidity and general CSP. No Field-15 admission.
 
-[Primitive certificate gluing](foundation/F0-primitive-box-certificate-gluing.md): distinguish exact two-point generation from hiding the alternate. Test rounded public coordinate extrema, sparse correction and determinant-bounded wide-direction sections before considering additive primitive sources. Tight or real-range-preserving padding is publicly invertible; generic signed subset-sum and bounded integer feasibility remain comparators. No Field-15 admission.
+[Posterior certificate recombination screen](foundation/F0-posterior-certificate-recombination.md): require a proved unconditional source law, actual local posterior sampling or conditional lifts, and full joint verification. Quantify prior compatibility and honest-weighted public overlap before treating composition as hard; small matching probability, even with exactly independent public marginals, need not obstruct direct joint sections. Do not iterate tag sizes for novelty. No Field-15 approval.
+
+[Switching deck alignment](foundation/F0-switching-deck-common-alignment.md): a common invariant can synchronize separately relabelled certificates using only one good hidden anchor, and the complete original witness may then be reconstructed by majority. Screen native joint sources for such common canonical alignment before investing in them. Uniform complete switching decks are rejected; known GI/reconstruction comparator only. No Field-15 approval.
+
+[Primitive certificate gluing](foundation/F0-primitive-box-certificate-gluing.md): test public extrema, sparse corrections, determinant-bounded directions and exact modular/projective-column quotients. Even full real coordinate ranges, growing integrality gaps and connected rational column matroid do not escape the stronger control's bounded aggregate nullity. Do not iterate integer padding; seek independent non-additive native certificates. No Field-15 admission.
 
 ## Required procedure
 
