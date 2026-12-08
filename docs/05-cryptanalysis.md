@@ -317,3 +317,7 @@ No security claim.
 ## 2026-12-04 - F0 normalized PRODSAT transfer obstruction (non-A-ID)
 
 [Exact source, transfer zero and rational contraction section](foundation/F0-prodsat-transfer-obstruction.md): a homogeneous 2-by-2 determinant forces a local zero transfer for any single k>=3 clause, excluding a uniform global nondegeneracy premise. A public qualifying SDR and coefficient norm bounds certify a contractive coupled affine chart; bounded dyadic iterations pass the full normalized energy verifier on every draw of the scaled repair control and unscaled 3-local law. The unscaled fixed-locality source has a planted-point transfer small-ball bound O_k(mk(tau+2^-R)^2), not a full-fibre or pathwise result. No global MHS attack, generated cases or Field-15 evidence.
+
+## 2026-12-07 - F0 random permutation embedding fibre (non-A-ID)
+
+[Exact source, dense search and local replacement](foundation/F0-permutation-embedding-fibre.md): fixed-tape sampling with explicit TV transfer; public greedy bin search succeeds with exponentially small ideal failure for n>=(1+epsilon)k^2. The ideal exact posterior is uniform on accepted embeddings. With N=n-k, k and N/k growing, W/(4N/k) converges in L2 to one; nonadjacent position/rank slots permit independent legal replacements and a superpolynomial accepted fibre with high probability when min(k,N/k) grows sufficiently fast. No search lower bound; rare null support is statistical only. Established PPM/CSP comparator, Field 15 unmet; zero experiments.

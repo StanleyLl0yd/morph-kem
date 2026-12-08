@@ -44,6 +44,8 @@ The distinct [paired tropical factorization screen](foundation/F0-paired-tropica
 
 [Normalized PRODSAT transfer screen](foundation/F0-prodsat-transfer-obstruction.md) supplies a bounded unconditional coefficient-repair sampler, complete all-chart finite-bit verifier, and unavoidable single-clause transfer zeros for locality >=3. A public contractive chart defeats the scaled coupled control and unscaled 3-local law. The planted-point transfer small-ball bound for fixed locality does not control other accepted roots. For independent synthesis, require a source-specific mechanism surviving chart selection, low-radius propagation and degenerate strata; a transfer zero alone does not establish a global alternate witness. No Field-15 approval.
 
+[Random permutation embedding comparator](foundation/F0-permutation-embedding-fibre.md): distinguish full any-witness recovery from exact-secret identifiability and null support. Independent legal position/rank replacements construct a large subfibre; a proposed binding label must survive all such moves. The dense regime has a public section, and sparse PPM is a mature comparator, not an independent foundation. Do not iterate its density parameters for novelty.
+
 ## Required procedure
 
 Publish all **15 fields** in [MORPH-R0](97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family) *before source samples*. Only a concrete relation that passes the novelty screen may justify a bounded attack-first experiment.
