@@ -1,5 +1,21 @@
 # MORPH-KEM research log
 
+## 2026-12-07 - Signed simplex volumes and conditional linear gluing
+
+[Paper-only screen](../docs/foundation/F0-volume-conditional-linear-section.md) proves the exact public boundary-observation space, full accepted-fibre count, conditional homogeneous-image intersection attack bound q^(-(R-r_*)), and explicit facet-connected projection rank n-d. Disk consequence: q^(-(n-h)) full-honest-law success, even on degenerate coordinate tapes. Exact rank-two completion conversion and Fourier rank formula in dimension two. REJECT low-deficiency controls, retain the reusable conditional-image test; high-deficiency geometry remains comparator only. No cases, code, independent review, canonical stage or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-07 - Selector certificates and exact large-intersection closure
+
+[Constructive analysis](../docs/foundation/F0-selector-intersection-closure.md) screens the October 2026 ETH dualization reduction, optimizes nonempty hash-bucket padding and gives complete two-way original witness conversion with a repeat-containing minimal-transversal catalogue. A general output-sensitive exact union/complement counting theorem uses the distinct large-intersection closure and enumerated small boundary points; rank/unrank and conditional sampling follow on public product domains. Constant pair-escape budget implies singleton deep intersections, so the compact-catalogue regime has full deterministic inversion even when the valid selector is unique. DEFER that class, preserve the reusable counting and representation-cost tools. No experiments, implementation, independent expert review, canonical allocation or Field-15 approval. GLOBAL NO NOMINATION.
+
+## 2026-12-07 - Exact SOS certificates and hidden thickened-subspace faces
+
+[Analytical source and attack gate](../docs/foundation/F0-sos-thickened-subspace-face.md) proves a polynomial exact rational section with a public face and short relative-interior witness, and the convex range-span criterion. An unconditional triangularly masked high-order linear-ideal-power SOS source exposes its hidden subspace through directional derivative identities of the first homogeneous part; all original Gram certificates are confined to the recovered minimal face. Full inversion on every honest tape; REJECT the control. Near-feasible repeated-squaring LMI with immediate exact inversion separates ill-conditioning from hardness. Mature SDP/proof-automatability literature screened; no samples, implementation, independent proof review, Field-15 approval or N1 allocation. GLOBAL NO NOMINATION.
+
+## 2026-12-07 - Exact congruence-cover cut periods and irreducible-profile section
+
+[Analytical screen](../docs/foundation/F0-exact-congruence-cover-cut-section.md) identifies mature dense-pinwheel equivalence and proves full deterministic inversion of the explicit three-prime irreducible modulus profile; REJECT that source. Exact gcd cut-period constraints yield complete public mask DP on supplied logarithmic numeric-width trees; prefix counts recover a pinned missing equal-modulus block without enumerating the period. Global translation gives a free L-element orbit, not hardness. No samples, implementation, Field-15 approval or N1 allocation. GLOBAL NO NOMINATION.
+
 ## 2026-12-07 - Discrete-topological collapse certificates and cycle/cut repair
 
 [Analytical source and full-witness reduction](../docs/foundation/F0-collapse-dual-tree-cycle-obstruction.md): exact dual-tree/stopping-set and generating-spanning-tree equivalences, binary cycle/cut obstructions, cographic/partition matroid repair, source-exact large graph block with probability >=1-exp(-n), and matched easy shadow. Final decisive section: public star triangle closure selects an independent boundary basis; acyclicity and incidence cap force its complement to be a dual spanning tree. Construct a full original collapse in polynomial time on EVERY honest tape, including relabelings. REJECT the explicit source, preserve all intermediate structural tools; no general spanning-tree-selection algorithm, external proof review, cases, code, N1 allocation or Field-15 approval. GLOBAL NO NOMINATION.
@@ -524,6 +540,10 @@ No security claim.
 ## 2026-12-07 - Random permutation embeddings: honest-source search and constructive multiplicity
 
 [Paper-only comparator](../docs/foundation/F0-permutation-embedding-fibre.md) establishes the unconditional finite-tape PPM law, exact ideal uniform embedding posterior and null size bias; fixed-bin greedy inverts the dense regime with high probability on the full honest law. Composition and matching moments give W/(4N/k)->1 in L2, then position/rank nonadjacency constructs 2^(sqrt(min(k,N/k))/20) accepted embeddings with high probability. Exact planted recovery vanishes even when any-witness inversion succeeds; statistical null separation is not computational evidence. 2026 universality/online embedding/counting literature and established FPT/CSP algorithms screened. DEFER dense and retain sparse as established comparator only. No experiments, implementation, independent proof review, canonical stage or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-07 - Posterior certificate recombination and constructive selection
+
+[Paper-only source-weighted compatibility theorem](../docs/foundation/F0-posterior-certificate-recombination.md) gives exact one-pair success delta(1+chi^2), bounded repeated-attempt failure, two-list shared-index second moments, uniform common-tag direct source and posterior operator overlap. Efficient conditional lifting can dominate blind matching. A complete complementary-half control has exponentially small independent matching and exact public null equality, but deterministic full-verifier inversion on every tape. Retain the criteria, reject the qualified easy controls; no candidate, samples, code, independent expert review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
 
 ## 2026-12-08 - Switching-deck common-invariant rigidity and recovery
 
