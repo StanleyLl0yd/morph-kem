@@ -88,6 +88,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-07 permutation embedding comparator.** [Honest source and constructive witness multiplicity](foundation/F0-permutation-embedding-fibre.md) gives exact ideal posterior/null size bias, a polynomial public greedy section above quadratic text size, concentration of local replacements and simultaneous independent replacements producing exponentially many accepted witnesses in the stated regime. Exact-secret failure and rare null support do not establish any-witness hardness. DEFER dense; established PPM is comparator only, Field 15 unmet.
 
+**2026-12-08 multiple-mark source lifting.** [Exact overlap unranking and moment transfer](foundation/F0-multiple-mark-source-lift.md) construct an unconditional two-distinct-Hamilton-certificate sampler and derive the correct moment cost of publishing one mark. Uniform integrability, not mere bounded second moment, transfers the known public near-uniform generator to the doubly marked cubic graph law. REJECT this explicit source, retain the constructive source-lifting criterion; Field 15 unmet.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.

@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-08 - Multiple-mark source lifting and second-certificate sampling
+
+[Constructive paper-only analysis](../docs/foundation/F0-multiple-mark-source-lift.md) derives exact multiple-mark densities, higher-moment transfer and two sharp counterexamples to unjustified second-moment/negligibility claims. An explicit overlap-count/unrank algorithm generates two distinct Hamilton cycles in a cubic graph, with bounded fair-bit trials and valid fallback on every tape. Classical small subgraph conditioning and uniform integrability transfer the known near-uniform Hamilton sampler to the double-marked law, giving full second-certificate recovery 1-o(1). REJECT the specified source, retain the source-design and moment-budget tool. No new experiments, implementation, canonical allocation, independent expert review or Field-15 evidence. GLOBAL NO NOMINATION.
+
 ## 2026-12-07 - Exact SOS certificates and hidden thickened-subspace faces
 
 [Analytical source and attack gate](../docs/foundation/F0-sos-thickened-subspace-face.md) proves a polynomial exact rational section with a public face and short relative-interior witness, and the convex range-span criterion. An unconditional triangularly masked high-order linear-ideal-power SOS source exposes its hidden subspace through directional derivative identities of the first homogeneous part; all original Gram certificates are confined to the recovered minimal face. Full inversion on every honest tape; REJECT the control. Near-feasible repeated-squaring LMI with immediate exact inversion separates ill-conditioning from hardness. Mature SDP/proof-automatability literature screened; no samples, implementation, independent proof review, Field-15 approval or N1 allocation. GLOBAL NO NOMINATION.
