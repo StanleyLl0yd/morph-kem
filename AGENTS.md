@@ -24,7 +24,7 @@ This repository is a cryptographic research project, not a production cryptograp
 
 ## Active discovery-first strategy (2026-12-04)
 
-- Follow the owner-authorized [Discovery-First research strategy](docs/foundation/F0-discovery-first-strategy-2026-12-04.md), superseding the historical 80/20 allocation only, not the admission, reopening, verification or safety rules. Use adaptive initial allocation 35/30/20/10/5; optimize information gain and constructive mechanisms, not output volume.
+- Follow the owner-authorized [Discovery-First research strategy](docs/foundation/F0-discovery-first-strategy-2026-12-04.md), superseding the historical 80/20 allocation only, not the admission, reopening, verification or safety rules. Use adaptive allocation 35/40/15/8/2 (owner amendment 2026-12-08; initial 35/30/20/10/5 is historical); optimize information gain and constructive mechanisms, not output volume. Prioritize independent non-additive native certificate generation; mandatory attack-first and verification gates are unchanged.
 - Apply DISCOVERY → SCREENING → HYPOTHESIS → FALSIFICATION → ADMISSION → VALIDATION → NOMINATION. Preliminary paper-only leads need proportionate screening, not full admission paperwork; the full MORPH-R0 gate including Field 15 remains mandatory before experiments or primitive implementation.
 - Restore exact GitHub state and shared checkpoint, coordinate work across chats with unique working IDs, preserve independent ongoing work and use existing results. Continue high-value authorized work while CI is pending, without repetitive polling, speculative branches or weakened merge gates. Independent model review is not external expert validation.
 

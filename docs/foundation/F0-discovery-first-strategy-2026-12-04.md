@@ -6,15 +6,15 @@
 
 **Discovery-First, Hypothesis-Driven, Constructive, Attack-First, Parallel, Evidence-Based, Autonomous Research.** Seek an independently motivated mathematical foundation for meaningful average-case one-wayness and eventually a credible post-quantum construction. Optimize the probability of meaningful discovery per unit of effort, elapsed time, computation and context. Neither activity nor complexity is scientific progress. Negative results matter when they eliminate meaningful classes or yield reusable constructive mechanisms.
 
-| Research workstream | Initial share |
+| Research workstream | Active share (2026-12-08) |
 | --- | ---: |
 | Source-first independent mathematical discovery | 35% |
-| Constructive synthesis and hypothesis generation | 30% |
-| Attack-first falsification and adversarial analysis | 20% |
-| Deeper work on the strongest surviving hypotheses | 10% |
-| Bounded historical research, HEPMR and comparators | 5% |
+| Constructive synthesis and hypothesis generation | 40% |
+| Attack-first falsification and adversarial analysis | 15% |
+| Deeper work on the strongest surviving hypotheses | 8% |
+| Bounded historical research, HEPMR and comparators | 2% |
 
-These are adaptive guidelines, not quotas, and do not authorize any reopening. Change investment according to evidence, information gain, hypothesis quality and blockers. Do not revive FROZEN, HOLD, DEFER or BENCHMARK ONLY work by merely changing parameters or notation.
+The owner-approved 2026-12-08 allocation 35/40/15/8/2 supersedes the initial 2026-12-04 allocation 35/30/20/10/5, which is retained here as history. Prioritize an independent non-additive native certificate-generation mechanism and constructive synthesis of reusable results from #308 and #310–312, with exact source laws and full-verifier semantics; do not iterate rejected integer padding or mature comparator variants for output volume. See [decision record](https://github.com/StanleyLl0yd/morph-kem/pull/312#issuecomment-7518518666). These are adaptive guidelines, not quotas, and do not authorize any reopening or reduction of mandatory cryptanalysis, review, admission or verification. Change investment according to evidence, information gain, hypothesis quality and blockers. Do not revive FROZEN, HOLD, DEFER or BENCHMARK ONLY work by merely changing parameters or notation.
 
 ## Restore shared state and exploit parallel work
 

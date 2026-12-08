@@ -1,5 +1,21 @@
 # MORPH-KEM research log
 
+## 2026-12-08 - Primitive certificate gluing and exact public quotients
+
+[Paper-only constructive screen](../docs/foundation/F0-primitive-box-certificate-gluing.md) synchronizes local conformally primitive moves and derives exact two-point generation, rounded LP recovery, determinant-bounded sections, modular binary equality reduction and projective-column aggregation. The stronger unique-alternate source has full real coordinate ranges, high nullity and connected quotient column matroid; public nullity-one aggregate search nonetheless inverts every tape. REJECT controls; retain constructive tools. No cases, code, independent review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-08 - Owner-approved Discovery-First allocation amendment
+
+The active adaptive allocation is 35/40/15/8/2, in the established workstream order, replacing the initial 35/30/20/10/5. Emphasize constructive independent non-additive certificate generation, combining reusable mechanisms from #308, #310–312 without iterating rejected controls. All admission, attack-first, verification, safety and freeze/reopening gates remain mandatory. [Strategy](../docs/foundation/F0-discovery-first-strategy-2026-12-04.md); [owner decision record](https://github.com/StanleyLl0yd/morph-kem/pull/312#issuecomment-7518518666).
+
+## 2026-12-08 - Native bitrade source and exact coset-overlap sections
+
+[Paper-only constructive screen](../docs/foundation/F0-bitrade-coset-overlap.md) gives native two-mark generation from cosets or orientable face coloring, the exact global partition of candidate triangles into shifts, componentwise matching/2-SAT, and public local autocorrelation selection. Odd-modulus Heisenberg coset candidates are CRT idempotent shifts; the unique minimum overlap recovers a full disjoint mate even with growing candidate multiplicity. Fixed-genus Euler saturation yields a separate full distinct-mate section; nonflag chain control retained. REJECT the proved classes; no experiments, implementation, canonical stage, independent expert review or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-08 - Multiple-mark source lifting and second-certificate sampling
+
+[Constructive paper-only analysis](../docs/foundation/F0-multiple-mark-source-lift.md) derives exact multiple-mark densities, higher-moment transfer and two sharp counterexamples to unjustified second-moment/negligibility claims. An explicit overlap-count/unrank algorithm generates two distinct Hamilton cycles in a cubic graph, with bounded fair-bit trials and valid fallback on every tape. Classical small subgraph conditioning and uniform integrability transfer the known near-uniform Hamilton sampler to the double-marked law, giving full second-certificate recovery 1-o(1). REJECT the specified source, retain the source-design and moment-budget tool. No new experiments, implementation, canonical allocation, independent expert review or Field-15 evidence. GLOBAL NO NOMINATION.
+
 ## 2026-12-07 - Signed simplex volumes and conditional linear gluing
 
 [Paper-only screen](../docs/foundation/F0-volume-conditional-linear-section.md) proves the exact public boundary-observation space, full accepted-fibre count, conditional homogeneous-image intersection attack bound q^(-(R-r_*)), and explicit facet-connected projection rank n-d. Disk consequence: q^(-(n-h)) full-honest-law success, even on degenerate coordinate tapes. Exact rank-two completion conversion and Fourier rank formula in dimension two. REJECT low-deficiency controls, retain the reusable conditional-image test; high-deficiency geometry remains comparator only. No cases, code, independent review, canonical stage or Field-15 evidence. GLOBAL NO NOMINATION.
@@ -545,6 +561,18 @@ No security claim.
 
 [Paper-only source-weighted compatibility theorem](../docs/foundation/F0-posterior-certificate-recombination.md) gives exact one-pair success delta(1+chi^2), bounded repeated-attempt failure, two-list shared-index second moments, uniform common-tag direct source and posterior operator overlap. Efficient conditional lifting can dominate blind matching. A complete complementary-half control has exponentially small independent matching and exact public null equality, but deterministic full-verifier inversion on every tape. Retain the criteria, reject the qualified easy controls; no candidate, samples, code, independent expert review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
 
+## 2026-12-08 - Switching-deck common-invariant rigidity and recovery
+
+[Paper-only source-first analysis](../docs/foundation/F0-switching-deck-common-alignment.md) derives arbitrary full-deck search reduction to GI, exact exponentially small symmetry bound for the uniform complete-sign triangle invariant, transfer of one successful random link canonization to all anonymous cards, and strict-majority original-verifier recovery with probability 1-o(1). The good-event full accepted fibre is exactly n!. Retain common-invariant alignment as a constructive screen, reject the explicit source; no candidate, samples, code, independent expert proof review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
+
 ## 2026-12-08 - Native non-additive quotient diamonds
 
-[Paper-only constructive batch](../docs/foundation/F0-relative-quotient-diamonds.md) derives exact rational paired certificate generation from subgroup-product diamonds, complete fibre count, unconditional finite-tape nonnormal PGL2 control over a large explicit field, and a public principal-subfield search bounded by relative generation depth. The explicit source has a one-additional-generator subgroup and is REJECT; general dense separable univariate search bound is quasipolynomial, not universal polynomial inversion. Preserve the constructive method and screen; no samples, experiments, code, independent expert review or Field-15 evidence. GLOBAL NO NOMINATION.
+[Paper-only constructive batch](../docs/foundation/F0-relative-quotient-diamonds.md) derives paired rational source generation, full-fibre count, relative generation depth and normalized joint incidence, including sparse strict-gap synthesis. Nonnormal PGL2 and split PSL2 controls have public polynomial sections; general dense univariate bound is quasipolynomial. REJECT controls; retain structural tools. No samples, code, independent review or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-08 - Native certified nonimages and public feature spans
+
+[Paper-only constructive supplement](../docs/foundation/F0-certified-nonimage-feature-span.md) specifies native rank-saturating nonimage witnesses, a public conditional-sample kernel rank test with exact exchangeability error, anti-concentration basis recovery, and a Boolean min-entropy/VC-rank obstruction to low effective dimension. Separates decision from full-verifier recovery and clarifies the demi-bit density conflict. Retain the design tools; no concrete independent candidate, experiments, implementation, canonical stage or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-08 - Nonlinear certified exclusion and centered star capacity
+
+[Supplement, section 6](../docs/foundation/F0-certified-nonimage-feature-span.md#6-nonlinear-certificates-exact-sample-consistency-screen-and-constructive-conjunction-boundary) extends the conditional-sample screen to nonlinear predicate consistency using the established centered star number and a finite-class rare-region bound. Unions add centered star bounds, whereas conjunction of two tail classes can have exponential star capacity; exact native joint exclusion control shows the boundary without implying hardness. Retain the joint-empty-preimage design requirement, not the easy ordered control. No candidate, experiments, code, independent review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
