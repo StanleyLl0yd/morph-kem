@@ -52,6 +52,8 @@ The distinct [paired tropical factorization screen](foundation/F0-paired-tropica
 
 [Random permutation embedding comparator](foundation/F0-permutation-embedding-fibre.md): distinguish full any-witness recovery from exact-secret identifiability and null support. Independent legal position/rank replacements construct a large subfibre; a proposed binding label must survive all such moves. The dense regime has a public section, and sparse PPM is a mature comparator, not an independent foundation. Do not iterate its density parameters for novelty.
 
+[Signed simplex-volume screen](foundation/F0-volume-conditional-linear-section.md): before proposing new coupled geometric observations, test every useful public conditional-linear chart; for a conditionally uniform last witness block, q^(-(R-r_*)) >= 1/poly(n) already defeats one-wayness on the full honest source. High deficiency alone is not evidence; distinguish from finite-field rank minimization, rigidity and general CSP. No Field-15 admission.
+
 ## Required procedure
 
 Publish all **15 fields** in [MORPH-R0](97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family) *before source samples*. Only a concrete relation that passes the novelty screen may justify a bounded attack-first experiment.

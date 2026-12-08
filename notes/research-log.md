@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-07 - Signed simplex volumes and conditional linear gluing
+
+[Paper-only screen](../docs/foundation/F0-volume-conditional-linear-section.md) proves the exact public boundary-observation space, full accepted-fibre count, conditional homogeneous-image intersection attack bound q^(-(R-r_*)), and explicit facet-connected projection rank n-d. Disk consequence: q^(-(n-h)) full-honest-law success, even on degenerate coordinate tapes. Exact rank-two completion conversion and Fourier rank formula in dimension two. REJECT low-deficiency controls, retain the reusable conditional-image test; high-deficiency geometry remains comparator only. No cases, code, independent review, canonical stage or Field-15 evidence. GLOBAL NO NOMINATION.
+
 ## 2026-12-07 - Selector certificates and exact large-intersection closure
 
 [Constructive analysis](../docs/foundation/F0-selector-intersection-closure.md) screens the October 2026 ETH dualization reduction, optimizes nonempty hash-bucket padding and gives complete two-way original witness conversion with a repeat-containing minimal-transversal catalogue. A general output-sensitive exact union/complement counting theorem uses the distinct large-intersection closure and enumerated small boundary points; rank/unrank and conditional sampling follow on public product domains. Constant pair-escape budget implies singleton deep intersections, so the compact-catalogue regime has full deterministic inversion even when the valid selector is unique. DEFER that class, preserve the reusable counting and representation-cost tools. No experiments, implementation, independent expert review, canonical allocation or Field-15 approval. GLOBAL NO NOMINATION.

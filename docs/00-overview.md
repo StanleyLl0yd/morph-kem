@@ -90,6 +90,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-07 permutation embedding comparator.** [Honest source and constructive witness multiplicity](foundation/F0-permutation-embedding-fibre.md) gives exact ideal posterior/null size bias, a polynomial public greedy section above quadratic text size, concentration of local replacements and simultaneous independent replacements producing exponentially many accepted witnesses in the stated regime. Exact-secret failure and rare null support do not establish any-witness hardness. DEFER dense; established PPM is comparator only, Field 15 unmet.
 
+**2026-12-07 geometric determinant screen.** [Conditional linear sections and facet gluing](foundation/F0-volume-conditional-linear-section.md) prove exact honest-source any-witness success at least q^(-(R-r_*)) for a fixed public projection and obtain r_*=n-d for the specified facet-connected complexes. Triangulated disks over GF(8) with logarithmically many interior vertices are defeated; preserve the joint rank law and exact fibre conversion. General high-deficiency geometry is a comparator only; Field 15 unmet.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.
