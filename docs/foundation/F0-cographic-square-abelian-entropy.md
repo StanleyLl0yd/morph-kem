@@ -82,3 +82,91 @@ Important limits:
 ## 5. Disposition and decision-changing next step
 
 The real tower question at depth two is now exactly a single cographic product feasibility question; any native rational cographic proof can be lifted to the full unchanged original verifier. The exact entropic version has a complete algebraic characterization, and the reported homomorphic example supplies a concrete conditional separation from one-level graphic extendibility. This is a meaningful constructive structural theorem, not evidence that the full public inverse is hard. The genuinely unresolved step is whether the specific non-Abelian entropy obstruction forces a REAL cographic rank inequality (or whether a real extension exists despite exact entropy infeasibility). Seek an analytic derivation of the six-cross obstruction from cographic polymatroid constraints, or a mathematically explicit counterexample to that transfer. Do not enumerate larger auxiliary factors, use solver timeouts, or launch a fixed-template source campaign. If no such independently motivated variable-support proof and scalable matched source emerges, deprioritize this tensor line in favor of a different native non-additive mechanism. No quantum lower bound or positive Field-15 evidence. No admission, N1 allocation, samples, code, experiments or nomination. GLOBAL NO NOMINATION.
+
+## 6. A constructive real-polymatroid transfer of six-cross via independent splits
+
+**2026-12-09, X-20261209-six-cross-split-5fc9318f.** This follow-up resolves a substantial part of the transfer question: the full robust six-cross inequality is a consequence of real tensor-product constraints for an explicit small auxiliary binary matroid of rank eight. The existing [single-level auxiliary-arrangement verifier](F0-rank-obstruction-search-and-succinct-boundary.md) can use this factor without any entropic or lattice oracle. This is NOT a proof of transfer to the earlier symmetric U_(2,3) tower or to M*(K_(3,3)) specifically. In particular no accepted original depth-two tower certificate for the Khazaei profile has yet been obtained. No generated samples, code, experiments, stage allocation or candidate.
+
+### 6.1 Independent-split lemma, with quantitative error
+
+Let r be any normalized real polymatroid on E. Let M be the vector matroid of a finite publicly specified list of nonzero binary column vectors f in GF(2)^m; repeated columns, if any, are distinct parallel labels. Assume a real polymatroid product p on E x F with all rectangle constraints p(X x Y)=r(X)t(Y), t the ordinary rank of these auxiliary columns. Write X@f for the copy of the base set X at f and write juxtaposition of sets for union. Define conditional ranks H_p(A|B)=p(AB)-p(B) and conditional mutual ranks I_p(A;B|C)=p(AC)+p(BC)-p(C)-p(ABC). All chain rules and inequalities below are identities or consequences of real normalization, monotonicity and submodularity, not assumptions of entropy.
+
+Two useful consequences of the rectangle constraints (compare Bérczi et al., Lemmas 4.5–4.6 in [arXiv:2507.10709v1](https://arxiv.org/html/2507.10709v1)):
+
+- If f belongs to the linear span of a listed set B, then X@f is determined in rank by the union of X@b for b in B. This follows by the equal rectangle ranks, and remains true in any larger conditioning set by submodularity.
+- Copies on an independent list of factor columns are rank-additive, even for different base subsets at different columns. Indeed the full E copies have additive rank by the rectangle equality. The nonnegative submodular additivity defect for two disjoint copies is nondecreasing under enlarging either set, so restrictions also have zero defect. Induction proves the assertion for independent lists.
+
+Let W be the span of the factor columns already used in a set C of observations, together with a distinguished root column v. Let f be a nonzero listed column in W, and assume C contains z@f for some observed base label z. Pick a fresh listed column a outside W and a listed column b=f+a. Add the observation set D=P@a union Q@b for arbitrary base sets P,Q. Define the base error
+
+    Delta(z;P,Q)=H_r(z|P)+H_r(z|Q)+I_r(P;Q|z).
+
+No exact-common-information promise is needed for the following inequality:
+
+    0 <= I_p(E@v;D|C) <= Delta(z;P,Q).                 (A)
+
+Proof of the upper bound: a,b are independent, and z@f is determined by z@a,z@b. Therefore
+
+    H_p(D|C) <= H_p(D|z@f)
+      = p(D)+H_p(z@f|D)-r(z)
+      <= r(P)+r(Q)+H_r(z|P)+H_r(z|Q)-r(z)
+      = r(Pz)+r(Qz)-r(z).
+
+For the other conditional rank, choose a listed basis B of W containing only already used columns (including the root if necessary). Add every full observation E@b0 for b0 in B. These determine all old observations, including E@v and E@f. Given these full copies, Q@b and Q@a determine each other, since b=a+f and a=b+f; this holds labelwise by the rectangle span rule. Hence the conditional rank of D given these full copies is exactly r(PQ): reduce D to (PQ)@a, independent from B. Conditioning on the full copies can only decrease conditional rank, so H_p(D|C E@v)>=r(PQ). Subtracting the two bounds gives I_p(E@v;D|C)<=I_r(P;Q|z)+H_r(z|PQ)<=Delta(z;P,Q). Nonnegativity is submodularity. This proves (A) as a finite linear-rank derivation. In particular an exact common-information split (Delta=0) preserves the ENTIRE root conditional-rank deficit, not merely a chosen label value. Each split costs at most its local error, even if the public root and the old constraints are correlated.
+
+### 6.2 Explicit twenty-column factor and full six-cross inequality
+
+Use the sixteen labels and Delta notation from Khazaei, [Separating Abelian and Homomorphic Entropy Cones](https://arxiv.org/abs/2608.09543), Theorem 8, inequality (18), and the algebraic proof of Theorem 3. The [author-uploaded full article](https://www.researchgate.net/publication/412114167_Separating_Abelian_and_Homomorphic_Entropy_Cones) was inspected at these formulas and Section IV. The inequality and the underlying six-cross element calculation are prior art. The new contribution here is a real tensor-polymatroid derivation of the ENTIRE robust inequality using independent splits and a specified auxiliary factor.
+
+Define eight independent auxiliary binary basis vectors v,e1,...,e7. For clarity all lower-case Greek-free form names below (u,w,R,S,Aij,Bij,Lx,Ly,T2,T3,T4) denote AUXILIARY COLUMN VECTORS, not base variables. The factor F has the root v, the fourteen new columns in the following ordered split table, and the five final columns defined below. Its rank is exactly eight since v and each fresh ei are included. Each fresh vector lies outside the span of all previously introduced columns. At each step b=f+a, with f the parent column, a the first child and b the second child. The three right-hand columns specify the base observation label z present at the parent, and the sets P,Q to add at the two children.
+
+| Parent f | First child a | Second child b | z | P | Q |
+|---|---|---|---|---|---|
+| v | u=e1 | w=v+u | d | {c,q23} | {x4,y1} |
+| u | R=e2 | S=u+R | c | {q12,q34} | {q13,q24} |
+| R | A12=e3 | B12=R+A12 | q12 | {x1,y2} | {y1,x2} |
+| R | A34=e4 | B34=R+A34 | q34 | {x3,y4} | {y3,x4} |
+| S | A13=e5 | B13=S+A13 | q13 | {x1,y3} | {y1,x3} |
+| S | A24=e6 | B24=S+A24 | q24 | {x2,y4} | {y2,x4} |
+| u | A23=e7 | B23=u+A23 | q23 | {x2,y3} | {y2,x3} |
+
+Start with C0={d,y4}@v. Add exactly the indicated observation sets at each step, retaining earlier observations. In particular z@f really is present before each split, regardless of errors in the base rank profile. Let C7 be the final union. The chain rule and (A) bound
+
+    I_p(E@v;C7|C0)
+      <= Delta(d;{c,q23},{x4,y1})
+       + Delta(c;{q12,q34},{q13,q24})
+       + sum_(ij in {12,34,13,24,23}) Delta(qij;{xi,yj},{yi,xj}).
+
+The remaining five listed columns are the following binary linear forms. Their equalities are checked by substitution from the seven split definitions; arithmetic is in GF(2).
+
+    Lx = A12+A13,
+    Ly = B12+B13+w,
+    T2 = B12+A24+A23 = B23+A12+B24,
+    T3 = B13+A34+B23 = A23+A13+B34,
+    T4 = B34+B24+w   = v+A34+A24.
+
+In particular T2+T3+T4=Ly and Lx+Ly=v. The factor matrix consists of exactly these twenty labeled columns, with rank computable by elimination. No unspecified representation or enumeration of all vectors is used. It is an auxiliary arrangement of lines over the SAME binary field as the original positive witness in the single-level language.
+
+All final dependencies now follow from the span rule, with no additional rank cost except explicit base conditional-rank errors. Observations in C7 determine x1@Lx (from A12,A13), and y1@Ly (from B12,B13,w). They also determine both x2,y2 at T2, both x3,y3 at T3, and both x4,y4 at T4: for each T use the two displayed expressions and the corresponding base labels on the split table; for the second T4 expression y4 is also present at the root. Thus
+
+    H_p(a23@Ti|C7) <= H_r(a23|xi,yi), i=2,3,4,
+
+where a23 is the BASE observation label. Since Ly is spanned by T2,T3,T4, conditional subadditivity gives
+
+    H_p(a23@Ly|C7) <= sum_(i=2..4) H_r(a23|xi,yi).
+
+Together with the known y1@Ly this bounds H_p(x1@Ly|C7) by that sum plus H_r(x1|y1,a23). Since x1@Lx is known and v=Lx+Ly, the same bound holds for H_p(x1@v|C7). Finally
+
+    H_r(x1|d,y4) = H_p(x1@v|C0)
+      <= I_p(E@v;C7|C0) + H_p(x1@v|C7).
+
+The sum of the i=2,3 conditional terms is at most Delta(a23;{x2,y2},{x3,y3}) by nonnegative conditional mutual rank. Combining establishes exactly the robust inequality (18) of Khazaei for every r with a REAL product with the specified factor. In fact one can retain the two conditional terms instead of that last Delta to get a stronger necessary inequality. This is not a new unconditional entropy inequality: the reported homomorphic example violates it. It is a tensor-feasibility implication proved solely with real polymatroid constraints.
+
+### 6.3 Original rational certificate compilation and exact scope
+
+The preceding derivation is constructive in the existing SINGLE-LEVEL verifier of the rank-obstruction note. Use the complete sixteen-label base rank table (or include every rank key appearing in the derivation, including conditioning/basis-rank keys). Specify the twenty columns explicitly as the common auxiliary arrangement and publish their rank function or compute its required entries by binary elimination. For an observed violating profile, expand every conditional rank and mutual rank as its defining linear combination. Every decreasing-condition, conditional-subadditivity, nonnegative-mutual-rank and span-substitution step above is a nonnegative combination of the allowed structural inequalities and rectangle equalities in both signs. The independence equalities follow by subadditivity and the full rectangle additivity equalities, as proved in 6.1. Cancel successive intermediate expressions, substitute the published rank equalities, and divide by the strictly positive final gap. The resulting coefficients are nonnegative rationals with zero left-hand side and right-hand side -1. This gives a finite explicit procedure producing a full ORIGINAL single-level Farkas witness; no entropy verification, lattice-identity oracle, or planted subgroup coordinates are needed. All sets are explicit subsets of the sixteen by twenty labels; the construction has a fixed finite proof-size bound (and polynomial bitlength in numerical observations). In a concrete source the original public cap must include the compiled proof. This derivation is a proof recipe, not a measured generated certificate or independent audit.
+
+Conditional on Khazaei's reported Theorem 8/Proposition 10 and zero-error profile, the full published base rank values have left-hand side one and all right-hand side errors zero. Thus their REAL extension with this rank-eight factor is infeasible, and the compiler yields the rational contradiction with unit gap. The whole base profile is homomorphic and therefore a real base polymatroid admitting every single graphic factor by the previous note. This proves a concrete non-graphic REAL obstruction, not only an exact entropic one. In particular the specified factor cannot be graphic (conditional on the reported counterexample). It does not show that the factor is regular, a minor of M*(K_(3,3)), or a minor of some higher U_(2,3) tensor power with the required rank-transfer proof. Its rank eight already exceeds the rank of the cographic square, so the factor itself cannot be its minor. DO NOT claim any original symmetric-square Farkas witness, minimum tower depth, or general real/entropic equivalence.
+
+The independent-split lemma also gives a reusable proof-synthesis mechanism beyond this fixed identity: a finite additive diagram with m fresh independent splits and a list of specified linear recombinations can be realized by listing its actual columns in a binary space of dimension m+1, rather than materializing all 2^(m+1) forms. Each split uses a base label already present and costs its explicit Delta; each subsequent span dependency and local conditioning error has a direct rank proof. For a polynomial-size supplied diagram and polynomial-size sets/columns, the resulting proof DAG can be expanded into nonnegative coefficient sums over its original constraints in polynomial arithmetic (accumulate coefficients backwards through the DAG; coefficient bitlength grows at most polynomially in its depth and local coefficient bitlength). This statement concerns the specified inference rules, not a compiler for arbitrary lattice identities or an algorithm for finding such a diagram from public data. It preserves any-witness semantics of the single-level verifier, which still accepts ALL bounded rational contradictions, not just this syntax. Fixed support/explicit LP sections remain valid; six-cross with sixteen fixed labels and this fixed factor is a reference obstruction, not a hard generator.
+
+**Revised next target:** genuine growing-support additive diagrams with overlapping local constraints and a naturally arising bounded source of strict rank violations, paired with a nontrivial positive arrangement law. The constructive split mechanism solves proof generation GIVEN a diagram and observations; the independent central-fibre group family, hidden variable diagram selection, complete matched source and positive average-case asymmetry remain unsolved. For the original tower, the real cographic question remains specifically open: seek a direct smaller-factor derivation or a rigorously justified minor/extension transfer, not more depth padding. The present result is mathematical progress toward certificate synthesis, not Field 15 evidence. No samples, experiment, code, canonical stage, expert review or nomination. GLOBAL NO NOMINATION.
