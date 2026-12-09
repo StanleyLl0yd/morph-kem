@@ -108,6 +108,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-08 native set-valued exclusion.** [Matched sources and aggregate certificates](foundation/F0-native-set-valued-exclusion.md) give exact matched marginal laws without a deterministic common tag, a weighted conditional rectangle distinguisher and a full negative-witness aggregation bound even when single-pair compatibility is exponentially rare. Native containment and public proof construction remain required; no independent source or Field-15 evidence.
 
+**2026-12-09 saturated diagonal-frame exclusion.** [Concrete native matched source](foundation/F0-saturated-diagonal-frame-exclusion.md) proves coordinate-partition rigidity at diagonal slice-rank equality, cyclic common-frame exclusion, exact opposite-certificate generation and identical local laws. On the specified negative source a single low-rank contraction vector yields the complete original certificate with explicit high-probability bounds; ordinary flattening ranks match. HOLD paper-only/mature MinRank comparator; Field 15 unmet.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.

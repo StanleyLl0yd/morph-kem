@@ -355,3 +355,7 @@ No security claim.
 ## 2026-12-08 - F0 native set-valued exclusion (non-A-ID)
 
 [Constructive source and attack criteria](foundation/F0-native-set-valued-exclusion.md): exact permutation-coupled marginal matching, connected positive support, weighted conditional rectangle consistency bound delta+L s/(t+1), and full original negative-witness recovery via aggregate certified exclusion with failure <=2^m exp(-eta t) when the original verifier supports native emptiness proof construction. Helly compression, strict single-pair/aggregate separation, and adaptive residual covering using legal residual proposals and local finite-list certificate fitting. No general succinct-emptiness solver, concrete independent candidate, experiments or Field-15 evidence.
+
+## 2026-12-09 - F0 saturated diagonal-frame exclusion (non-A-ID)
+
+[Concrete source and attack](foundation/F0-saturated-diagonal-frame-exclusion.md): exact diagonal saturation rigidity over every field and cyclic incompatibility certificate; bounded F2 source with matched marginals and equal local slice rank. Uniform contraction-rank gap and paired saturation give unique negative subspace certificate and deterministic polynomial lifting from ONE nonzero low-rank vector on the quantified good event. All nine flattening ranks n with high probability. Classical 2^min(r_i) and generic quantum square-root search upper bounds; structured MinRank comparator, not a polynomial generic attack or hardness proof. HOLD, no experiments or Field-15 evidence.

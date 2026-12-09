@@ -70,6 +70,8 @@ The distinct [paired tropical factorization screen](foundation/F0-paired-tropica
 
 [Native set-valued exclusion](foundation/F0-native-set-valued-exclusion.md): seek a natural local containment certificate for the entire latent fibre with positive lifts and compact negative joint exclusion under exact matched marginal laws. Require resistance to public conditional proposals with small local star capacity and to aggregate weak certified exclusions, including adaptive residual covering with local finite-list fitting; rare single-pair compatibility is not sufficient. No independent hard mechanism established; no Field-15 admission.
 
+[Saturated diagonal-frame exclusion](foundation/F0-saturated-diagonal-frame-exclusion.md): coordinate-partition equality rigidity gives a concrete matched native joint certificate relation, but negative recovery reduces to a structured homogeneous MinRank vector search on a high-probability source event. HOLD as paper-only comparator, not independent admission. Seek an independently motivated non-rank saturation/incompatibility mechanism rather than increasing dimensions or tuning this tensor source. No Field-15 evidence.
+
 ## Required procedure
 
 Publish all **15 fields** in [MORPH-R0](97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family) *before source samples*. Only a concrete relation that passes the novelty screen may justify a bounded attack-first experiment.
