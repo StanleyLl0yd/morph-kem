@@ -120,6 +120,8 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-09 monotone duality source boundary.** [Exact matched-source obstruction and threshold-tree sections](foundation/F0-monotone-duality-marginal-obstruction.md): Monotone duality: exact matched marginal laws contradict one-sided strict order against a sound no-gap branch; quantitative TV/reverse-gap bound and pointwise disagreement balance. Native read-once unweighted threshold equality certificate verified by exact min/max counts; established membership learner plus capped maxterm enumeration gives full negative section and both-branch section on cross-intersection with one tree-representable side. REJECT scoped mechanisms, not general duality; no Field-15 evidence.
 
+**2026-12-09 Kneser-core paired blowup.** [Concrete native source and full density dichotomy](foundation/F0-kneser-core-paired-blowup.md): Kneser-core paired blowup: exact bounded matched generator with triangle-free support, growing injective full negative witnesses by the core theorem; disjoint deleted matchings supply a common 3-coloring or forced H copy. For p^2 L<=32 intersection degrees and polynomial Johnson labeling recover full negative witness, otherwise union codegrees and quotient coloring recover full positive witness, uniformly with 1-o(1) conditional success. REJECT entire specified independent-overlay schedule; not arbitrary homomorphism hardness.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.
