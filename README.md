@@ -6,6 +6,8 @@
 
 > **GLOBAL NO NOMINATION. Research-only. Do not use for securing any data.** No accepted OWF or post-quantum security assumption; no approved trapdoor, PKE, KEM or production implementation.
 
+[Official project page](https://stanleyll0yd.github.io/en/research/morph-kem/)
+
 ## Research status (2026-12-04)
 
 - **Foundation-first research** is tracked in [#208](https://github.com/StanleyLl0yd/morph-kem/issues/208) and the [research pivot](docs/foundation/F0-independent-foundation-pivot-2026-10-21.md). [H-A/H-B/H-C](docs/foundation/F0-hypothesis-ledger.md) and D0 remain **HOLD**. Planted-TI is **FROZEN** as a comparator. Field 15 remains unmet.
