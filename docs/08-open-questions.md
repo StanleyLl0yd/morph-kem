@@ -105,3 +105,5 @@ The distinct [paired tropical factorization screen](foundation/F0-paired-tropica
 Publish all **15 fields** in [MORPH-R0](97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family) *before source samples*. Only a concrete relation that passes the novelty screen may justify a bounded attack-first experiment.
 
 Preserve N1-19 PARTIAL 19/30, N1-23 PARTIAL 9/12 and N1-26 HOLD/BENCHMARK as historical states, not unfinished parameter sweeps to repair. HEPMR #195 remains BENCHMARK ONLY through AP103. **N1-53..59 have analytically failed; N1-60 is the next independent positive Field-15 screen.**
+
+[Primitive cycle-weight quotient](foundation/F0-cycle-weight-quotient-and-certificate-margin.md) excludes hidden scale/gauge and one-sided or robust margin mechanisms for the exact positional mean-payoff verifier. Recent reported strongly polynomial deterministic-game algorithms further reduce this mature comparator's priority, conditionally on their correctness. Seek genuinely different non-additive source-native certificates rather than expanding the game family or repeating Haiman cycles. No Field-15 admission.
