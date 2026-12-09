@@ -584,3 +584,15 @@ No security claim.
 ## 2026-12-09 - Saturated diagonal-frame incompatibility
 
 [Concrete paper-only mechanism](../docs/foundation/F0-saturated-diagonal-frame-exclusion.md) classifies diagonal zero-product equality cases, giving exact cyclic joint exclusion with native common-subspace proofs and bounded binary matched-marginal source. Uniform source rank-gap and two-tensor saturation imply unique negative subspaces and full polynomial recovery from one MinRank vector, with explicit failure bounds; ordinary flattening ranks match. Generic classical/quantum upper bounds and current literature screened. HOLD rank-based comparator; no new experiments, implementation, independent review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-09 - Native saturated order covers and hidden-core recovery
+
+[Concrete non-rank paper-only mechanism](../docs/foundation/F0-saturated-order-cover-core.md) gives exact opposite-certificate generation on permutation space, weighted equality obstruction to nonuniform core-free single-event partitions, exact saturated core/matching equivalence and exact finite-tape matched marginals. Thinned 4-vertex genuine rows with a growing decoy ratio still expose the core by incidence concentration; polynomial full negative recovery 1-o(1). Exact bounded-overlap positive counting section retained. REJECT specified source, no new experiments, implementation, independent review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
+
+## 2026-12-09 - Hypergraphic order fans and exact factor recovery
+
+[Paper-only source and full verifier](../docs/foundation/F0-hypergraphic-order-fan-closure.md): Hypergraphic order fans: native single-neighbor cover-swap certificates, exact finite-tape matched two-factor source outside two-block saturation; complete public winner-count vectors give containment-count oracle, sparse factor recovery and deterministic full negative section on every negative tape. Scoped graphic thinning also has polynomial positive recovery. REJECT explicit source/complete-winner class; omitted cells or contributions not resolved, no Field-15 evidence. No experiments, implementation, independent review or canonical allocation. GLOBAL NO NOMINATION.
+
+## 2026-12-09 - Cup-product exclusion and commuting-torus compression
+
+[Paper-only topological mechanism screen](../docs/foundation/F0-cup-product-certificate-compression.md): Native common balanced partitions versus nonzero cup products; explicit support >=2^(d-r) times retained-product cycle minimum, commuting-permutation torus compression requires orbit >=2^rank(beta), public exact decision at fixed degree and quasipolynomial under stated polynomial-size syntax. Compact Salvetti coordinate certificates escape vertex bound but are matroid-constrained cliques. No independent matched source, no Field-15 evidence. Distinguish decision from bounded original-witness search, preserve established Avvakumov-Karasev and Salvetti prior-art boundaries. No new experiments, implementation, independent review or canonical allocation. GLOBAL NO NOMINATION.
