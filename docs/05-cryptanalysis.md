@@ -359,3 +359,15 @@ No security claim.
 ## 2026-12-09 - F0 saturated diagonal-frame exclusion (non-A-ID)
 
 [Concrete source and attack](foundation/F0-saturated-diagonal-frame-exclusion.md): exact diagonal saturation rigidity over every field and cyclic incompatibility certificate; bounded F2 source with matched marginals and equal local slice rank. Uniform contraction-rank gap and paired saturation give unique negative subspace certificate and deterministic polynomial lifting from ONE nonzero low-rank vector on the quantified good event. All nine flattening ranks n with high probability. Classical 2^min(r_i) and generic quantum square-root search upper bounds; structured MinRank comparator, not a polynomial generic attack or hardness proof. HOLD, no experiments or Field-15 evidence.
+
+## 2026-12-09 - F0 saturated order covers (non-A-ID)
+
+[Concrete non-rank source and attack](foundation/F0-saturated-order-cover-core.md): native permutation partition refinement, weighted equality obstruction to any core-free disjoint single-event partition, exact negative core/matching equivalence, matched finite-tape marginals with hidden genuine positions and Theta(k^4) decoys versus Theta(k^3) thinned genuine rows. Public incidence concentration and matching recover full negative certificate with probability 1-o(1) on the actual negative law. Bounded-overlap positive section via membership-type linear-extension counting and inclusion-exclusion. REJECT specified source; general core selection and growing overlap not resolved. No experiments or Field-15 evidence.
+
+## 2026-12-09 - F0 hypergraphic order fans (non-A-ID)
+
+[Proof and source](foundation/F0-hypergraphic-order-fan-closure.md): Hypergraphic order fans: native single-neighbor cover-swap certificates, exact finite-tape matched two-factor source outside two-block saturation; complete public winner-count vectors give containment-count oracle, sparse factor recovery and deterministic full negative section on every negative tape. Scoped graphic thinning also has polynomial positive recovery. REJECT explicit source/complete-winner class; omitted cells or contributions not resolved, no Field-15 evidence. No experiments.
+
+## 2026-12-09 - F0 cup-product certificate compression (non-A-ID)
+
+[Native verifier and exact structural bounds](foundation/F0-cup-product-certificate-compression.md): Native common balanced partitions versus nonzero cup products; explicit support >=2^(d-r) times retained-product cycle minimum, commuting-permutation torus compression requires orbit >=2^rank(beta), public exact decision at fixed degree and quasipolynomial under stated polynomial-size syntax. Compact Salvetti coordinate certificates escape vertex bound but are matroid-constrained cliques. No independent matched source, no Field-15 evidence. Decision is not full bounded witness recovery. No experiments.
