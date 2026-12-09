@@ -351,3 +351,7 @@ No security claim.
 ## 2026-12-08 - F0 certified nonimage feature spans (non-A-ID)
 
 [Native rank-saturating certificates](foundation/F0-certified-nonimage-feature-span.md) give exact sound nonimage verification; a public conditional sampler yields an exchangeability-based low-effective-rank kernel distinguisher and anti-concentration permits full negative-witness recovery for the rank verifier. VC dimension and entropy give a precise limitation of this screen. Distinguishing alone is not full amplified-witness inversion; high rank is not hardness. No experiments, code or Field-15 evidence.
+
+## 2026-12-08 - F0 native set-valued exclusion (non-A-ID)
+
+[Constructive source and attack criteria](foundation/F0-native-set-valued-exclusion.md): exact permutation-coupled marginal matching, connected positive support, weighted conditional rectangle consistency bound delta+L s/(t+1), and full original negative-witness recovery via aggregate certified exclusion with failure <=2^m exp(-eta t) when the original verifier supports native emptiness proof construction. Helly compression, strict single-pair/aggregate separation, and adaptive residual covering using legal residual proposals and local finite-list certificate fitting. No general succinct-emptiness solver, concrete independent candidate, experiments or Field-15 evidence.
