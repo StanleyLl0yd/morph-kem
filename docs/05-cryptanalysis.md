@@ -383,3 +383,7 @@ No security claim.
 ## 2026-12-09 - F0 Kneser-core paired blowup (non-A-ID)
 
 [Exact source, full verifier and complementary sections](foundation/F0-kneser-core-paired-blowup.md): Kneser-core paired blowup: exact bounded matched generator with triangle-free support, growing injective full negative witnesses by the core theorem; disjoint deleted matchings supply a common 3-coloring or forced H copy. For p^2 L<=32 intersection degrees and polynomial Johnson labeling recover full negative witness, otherwise union codegrees and quotient coloring recover full positive witness, uniformly with 1-o(1) conditional success. REJECT entire specified independent-overlay schedule; not arbitrary homomorphism hardness. No experiments or Field-15 evidence.
+
+## 2026-12-09 - F0 cross-bramble layer incidence (non-A-ID)
+
+[Native verifier and exact sections](foundation/cross-bramble-layer-incidence.md): Cross-bramble paired path layers: exact bounded matched generator with edge-disjoint layers, connected unions and growing actual width on both branches; native tree decomposition versus cross-bramble verifier. Public component incidence recovers the full negative certificate; row-orientation XOR and two-column block bags recover the full positive certificate on every tape. General connected-cover intersection/bramble transfer bounds expose a non-edge-overlap leakage route. REJECT this specified source, not general treewidth or hidden-cover inversion; no Field 15. No experiments.
