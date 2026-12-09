@@ -371,3 +371,11 @@ No security claim.
 ## 2026-12-09 - F0 cup-product certificate compression (non-A-ID)
 
 [Native verifier and exact structural bounds](foundation/F0-cup-product-certificate-compression.md): Native common balanced partitions versus nonzero cup products; explicit support >=2^(d-r) times retained-product cycle minimum, commuting-permutation torus compression requires orbit >=2^rank(beta), public exact decision at fixed degree and quasipolynomial under stated polynomial-size syntax. Compact Salvetti coordinate certificates escape vertex bound but are matroid-constrained cliques. No independent matched source, no Field-15 evidence. Decision is not full bounded witness recovery. No experiments.
+
+## 2026-12-09 - F0 Massey depth residual boundary (non-A-ID)
+
+[Exact filtration and expressivity](foundation/F0-massey-depth-residual-boundary.md): Higher-order degree-two Massey lifting: checked relator depth ell bounds residual unknown degree by d-ell and gap by d-ell+1. Depth d-1 has polynomial full positive and negative certificate sections; depth d-2 is exactly expressive for binary MQ, with uniform full witness-fibre counts and induced-law search reductions. No independent paired source, Field 15 unmet. REJECT deep-linear class, mature MQ comparator at first nonlinear layer. No experiments.
+
+## 2026-12-09 - F0 monotone duality source obstruction (non-A-ID)
+
+[Native verifier and exact sections](foundation/F0-monotone-duality-marginal-obstruction.md): Monotone duality: exact matched marginal laws contradict one-sided strict order against a sound no-gap branch; quantitative TV/reverse-gap bound and pointwise disagreement balance. Native read-once unweighted threshold equality certificate verified by exact min/max counts; established membership learner plus capped maxterm enumeration gives full negative section and both-branch section on cross-intersection with one tree-representable side. REJECT scoped mechanisms, not general duality; no Field-15 evidence. No experiments.

@@ -116,6 +116,10 @@ For every proposed public instance `P`, the attacker wins by producing **any** `
 
 **2026-12-09 cup-product certificate compression.** [Topological source screen](foundation/F0-cup-product-certificate-compression.md): Native common balanced partitions versus nonzero cup products; explicit support >=2^(d-r) times retained-product cycle minimum, commuting-permutation torus compression requires orbit >=2^rank(beta), public exact decision at fixed degree and quasipolynomial under stated polynomial-size syntax. Compact Salvetti coordinate certificates escape vertex bound but are matroid-constrained cliques. No independent matched source, no Field-15 evidence.
 
+**2026-12-09 Massey depth boundary.** [Higher-order lifting screen](foundation/F0-massey-depth-residual-boundary.md): Higher-order degree-two Massey lifting: checked relator depth ell bounds residual unknown degree by d-ell and gap by d-ell+1. Depth d-1 has polynomial full positive and negative certificate sections; depth d-2 is exactly expressive for binary MQ, with uniform full witness-fibre counts and induced-law search reductions. No independent paired source, Field 15 unmet.
+
+**2026-12-09 monotone duality source boundary.** [Exact matched-source obstruction and threshold-tree sections](foundation/F0-monotone-duality-marginal-obstruction.md): Monotone duality: exact matched marginal laws contradict one-sided strict order against a sound no-gap branch; quantitative TV/reverse-gap bound and pointwise disagreement balance. Native read-once unweighted threshold equality certificate verified by exact min/max counts; established membership learner plus capped maxterm enumeration gives full negative section and both-branch section on cross-intersection with one tree-representable side. REJECT scoped mechanisms, not general duality; no Field-15 evidence.
+
 ## Historical materials
 
 The older descriptions in `01` through `04`, `spec/morph-kem-v0.1.md`, and the M/H/K/G/HGA/NAT/TDC/BPT experiment files document **rejected research directions**. Preserve them for reproducibility; do not interpret historical `KeyGen`, `Decaps` or trapdoor sketches as a live roadmap.
