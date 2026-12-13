@@ -1,5 +1,7 @@
 # 08 - Current open research questions (after N1-59)
 
+**2026-12-13 BJ–BL:** [Optimal-face module compiler](foundation/F0-quiver-optimal-face-module-compiler.md) preserves exact witnesses, not amplified ones. Stable-factor multiset obstructions are public at fixed vertex count, yet insufficient on unchanged BD–BF; extension-dependent compatibility survives these invariants and is exposed by BF in that class. Prefer genuinely independent sources beyond mature matrix-module/poset/CSP reformulations. No Field 15.
+
 **2026-10-14 status: GLOBAL NO NOMINATION.** This is the live research gate, superseding the historical M5/K2 gates. No trapdoor, PKE, KEM or security claims. See [N1-59](107-morph-n1-59-hyperbolic-geodesic-no-go.md), [N1-58](106-morph-n1-58-principal-minors-no-go.md), [N1-57](105-morph-n1-57-radon-walsh-no-go.md), [N1-56](104-morph-n1-56-finite-bispectrum-no-go.md), [N1-55](103-morph-n1-55-adic-trie-no-go.md), [N1-54](102-morph-n1-54-hankel-realization-no-go.md), [N1-53](101-morph-n1-53-resistance-no-go.md), [N1-52](100-morph-n1-status-2026-10-14.md) and [#196](https://github.com/StanleyLl0yd/morph-kem/issues/196).
 
 ## Current constructive question (2026-12-04)
