@@ -1,5 +1,7 @@
 # 00 - Overview
 
+**2026-12-13 F0 BJ–BL optimal-face module compiler.** [Exact lattice and factor boundary](foundation/F0-quiver-optimal-face-module-compiler.md): finite-field optimal quotient and invertible blow-up give a polynomial-size public algebra whose invariant subspaces correspond bijectively to ALL exact optimal subrepresentations, including zero-weight vertices. Stable-factor subset-sum obstruction has a public section for fixed vertex count; existing BD–BF gives an absolute hole even with all factor isomorphism classes matched. No exact multi-rank solver or Field 15.
+
 ## Current objective (2026-10-21)
 
 MORPH-KEM is a **research-only, attack-first search for an independently motivated mathematical inversion relation** that is not just a renamed classical cryptographic assumption or a hard-looking encoding. Its original discrete Morse / topological KEM concepts are historical negative controls, **not an active candidate architecture**.
