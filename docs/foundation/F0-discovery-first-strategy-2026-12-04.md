@@ -1,5 +1,7 @@
 # MORPH-KEM — Discovery-first research strategy
 
+> **Historical policy:** superseded on 2026-12-14 by the owner-approved [Mechanism-First strategy](F0-mechanism-first-strategy-2026-12-14.md), allocation 30/45/10/15/0. The dated text below is preserved as the earlier decision; all admission, safety, verification and freeze/reopening rules remain unchanged.
+
 **2026-12-04; owner-directed research governance. GLOBAL NO NOMINATION.** This strategy replaces the historical 80/20 research allocation and activity-oriented workflow. It does not change the [MORPH-R0 admission gate](../97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family), [canonical stage registry](research-stage-registry.md), [independent-foundation pivot's freeze and reopening rules](F0-independent-foundation-pivot-2026-10-21.md), or [AGENTS.md](../../AGENTS.md) security and repository requirements.
 
 ## Objective and allocation
