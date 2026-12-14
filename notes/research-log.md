@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-13 - F0 BJ–BL exact optimal-face module compiler
+
+[Paper-only X-20261213-face-module-c84b3827](../docs/foundation/F0-quiver-optimal-face-module-compiler.md): self-contained finite-field weighted optimizer, extremal maximizer quotient, invertible IQS blow-up, two coordinate families plus tensor matrix units compile all weight-zero subrepresentations into an explicit matrix-module lattice, retaining exact dimensions and including zero weights. Ronyai expected polynomial factor extraction, deterministic commutant/squaring/dimension simplicity verification, fixed-v subset-sum DP for a sound native negative certificate class. On unchanged BD–BF law, auxiliary identity-arrow quiver exposes the same support triangle and full stable-factor isomorphism multiset yet absolute exact hole persists; prior BF recovery unaffected. Original HTML IQS Cor.1.7(2)/Sec.5.2, Iwamasa–Oki–Soma Lemma 3.1/Sec.3.3, Derksen–Makam Cor.4.2/Lemma 5.2 and Ronyai/Schofield abstracts inspected. #342 pending at preparation; independent nonoverlapping top-of-index/log additions to preserve its exact CI. No experiments, code, general exact solver, independent review, canonical allocation or Field 15. GLOBAL NO NOMINATION.
+
 ## 2026-12-08 - Primitive certificate gluing and exact public quotients
 
 [Paper-only constructive screen](../docs/foundation/F0-primitive-box-certificate-gluing.md) synchronizes local conformally primitive moves and derives exact two-point generation, rounded LP recovery, determinant-bounded sections, modular binary equality reduction and projective-column aggregation. The stronger unique-alternate source has full real coordinate ranges, high nullity and connected quotient column matroid; public nullity-one aggregate search nonetheless inverts every tape. REJECT controls; retain constructive tools. No cases, code, independent review, canonical allocation or Field-15 evidence. GLOBAL NO NOMINATION.
