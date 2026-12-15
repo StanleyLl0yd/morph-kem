@@ -220,3 +220,6 @@ Section R adds a constructive nontrivial positive control with exact f-vector ma
 
 
 **DU–DV:** [Fixed-block completion](foundation/F0-joint-commutant-replanting.md#dudv-spectrally-clipped-partial-sign-completion-and-a-constant-fraction-hybrid-upper-bound) bypasses the uniform sparse operator-norm bottleneck in DM by clipping the nonlinear correction. The actual finite full-input hybrid attack saves a fixed positive fraction of the exhaustive exponent. Open: a public initializer/partial assignment, materially larger tractable block without guessing, or distribution-preserving mature equivalence; no unadvised constant-fraction basin, QPT hardness or Field-15 clearance. Preserve GLOBAL NO NOMINATION.
+
+
+**DW–DZ:** [Full-input pair alignment and advised observation boundaries](foundation/F0-joint-commutant-replanting.md#dwdz-pinned-observations-and-full-input-pair-alignment) makes the constructive next proposition explicit: distinguish honest P_d from a nearby sign-misaligned R_d retaining the common plant with DM-compatible average error, or give a genuinely distribution-preserving mature equivalence or stronger native mechanism. Constant advantage, partial observation bounds and quartic norm scaling do not establish polynomial-time inversion or hardness. No Field 15 clearance.
