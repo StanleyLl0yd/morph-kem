@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-16 - CU–EC decisive reusable-frame interface boundary
+
+[Paper-only proof](../docs/foundation/F0-CU-EC-reusable-frame-boundary-2026-12-16.md), X-20261216-reusable-frame-65da4d83. Exact conditional GOE double-commutator moment identity, uniform finite-law moment comparison, original marginal inverse-polynomial spectral-gap bound, rational diagonal-algebra/frame estimation and DH full-verifier recovery under polynomially many same-key conditionally iid observations. Source-faithful public sampling under an exactly shared latent frame is incompatible with the intended recipient-specific asymmetry, even with all auxiliary labels hidden. No practical attack estimate, standalone inversion theorem, unrestricted hardness, external expert approval, new source, implementation or experiment. FREEZE this F3 pathway; preserve CU–EC analytical reserve and require a genuinely different interface or stronger independent source evidence. All gates unchanged. GLOBAL NO NOMINATION.
+
 ## 2026-12-16 - Goal-First joint public-key source consistency
 
 [Analytical note](../docs/foundation/F0-public-key-source-consistency-2026-12-16.md): exact Bayes error/branch-TV inequality over complete finite key law; conditional-iid joint-law comparison for m repeated observations bounded by m one-shot joint distance plus (m-1) key marginal distance. These are feasibility and source-transfer checks, not hardness or PKE theorems. Scoped primary literature intake distinguishes Hair–Sahai v3, Ghosal–Lou–Sahai, stabilizer decoding, non-commutation quantum-prover tests and metacomplexity coding results. No native mechanism, Field 15, source execution, implementation, experiment or external expert review. F1 OPEN, DEEPEN bounded discovery; CU–EC reserve, GLOBAL NO NOMINATION.
