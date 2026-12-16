@@ -258,3 +258,6 @@ Section R of the same [paper-only synthesis](foundation/F0-whitehead-finite-targ
 
 
 **2026-12-16 DU–DV:** [Spectrally clipped partial-sign completion](foundation/F0-joint-commutant-replanting.md#dudv-spectrally-clipped-partial-sign-completion-and-a-constant-fraction-hybrid-upper-bound) proves polynomial-bit completion of a fixed positive fraction of coordinates from correct outside signs on the actual finite CU source. A bounded nonlinear correction is globally contractive after a fixed-block Jacobian lower bound. Exhaustive partial guesses and quantum search give constant-fraction exponent savings, not polynomial recovery or hardness. Full original verifier unchanged. CU–DV primary analytical lead; Field 15 unmet; GLOBAL NO NOMINATION.
+
+
+**2026-12-16 DW–DZ:** [Pinned observations and full-input pair alignment](foundation/F0-joint-commutant-replanting.md#dwdz-pinned-observations-and-full-input-pair-alignment) consolidates actual-law quartic advised detection, an information-spectrum bound for partial second-family access, positive one-family least-squares completion and a full-input alignment decision-to-search reduction with explicit required classification error. Conditional algorithms and specified observation/degree bounds, not unrestricted hardness. CU–DZ primary analytical lead; Field 15 unmet; GLOBAL NO NOMINATION.
