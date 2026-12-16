@@ -261,3 +261,6 @@ Section R of the same [paper-only synthesis](foundation/F0-whitehead-finite-targ
 
 
 **2026-12-16 DW–DZ:** [Pinned observations and full-input pair alignment](foundation/F0-joint-commutant-replanting.md#dwdz-pinned-observations-and-full-input-pair-alignment) consolidates actual-law quartic advised detection, an information-spectrum bound for partial second-family access, positive one-family least-squares completion and a full-input alignment decision-to-search reduction with explicit required classification error. Conditional algorithms and specified observation/degree bounds, not unrestricted hardness. CU–DZ primary analytical lead; Field 15 unmet; GLOBAL NO NOMINATION.
+
+
+**2026-12-16 EA–EC:** [Uniform constant-fraction repair](foundation/F0-joint-commutant-replanting.md#eaec-nuclear-norm-linearization-and-a-uniform-constant-fraction-repair-basin) uses nuclear-norm sparse Jacobian conditioning and convex linearized correction over a public l1 ball, with exact finite-bit approximation and complete original verification. Simultaneously repairs every seed within alpha N errors for some fixed alpha>0 on the actual honest law w.h.p. DZ now needs only o(1) classifier error for high-probability inversion, sufficiently small constant error for nonnegligible inversion. No public seed or classifier yet. CU–EC primary lead; Field 15 unmet; GLOBAL NO NOMINATION.

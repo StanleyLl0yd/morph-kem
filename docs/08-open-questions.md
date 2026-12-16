@@ -223,3 +223,6 @@ Section R adds a constructive nontrivial positive control with exact f-vector ma
 
 
 **DW–DZ:** [Full-input pair alignment and advised observation boundaries](foundation/F0-joint-commutant-replanting.md#dwdz-pinned-observations-and-full-input-pair-alignment) makes the constructive next proposition explicit: distinguish honest P_d from a nearby sign-misaligned R_d retaining the common plant with DM-compatible average error, or give a genuinely distribution-preserving mature equivalence or stronger native mechanism. Constant advantage, partial observation bounds and quartic norm scaling do not establish polynomial-time inversion or hardness. No Field 15 clearance.
+
+
+**EA–EC:** [Constant-fraction uniform repair](foundation/F0-joint-commutant-replanting.md#eaec-nuclear-norm-linearization-and-a-uniform-constant-fraction-repair-basin) changes the principal constructive target: find a public seed within a sufficiently small constant error fraction or a DZ classifier of sufficiently small constant average error (o(1) for high-probability recovery). No need to reach DM's shrinking fraction. No practical alpha estimate, classifier, mature-equivalence clearance or Field 15.
