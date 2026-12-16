@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-16 - Goal-First joint public-key source consistency
+
+[Analytical note](../docs/foundation/F0-public-key-source-consistency-2026-12-16.md): exact Bayes error/branch-TV inequality over complete finite key law; conditional-iid joint-law comparison for m repeated observations bounded by m one-shot joint distance plus (m-1) key marginal distance. These are feasibility and source-transfer checks, not hardness or PKE theorems. Scoped primary literature intake distinguishes Hair–Sahai v3, Ghosal–Lou–Sahai, stabilizer decoding, non-commutation quantum-prover tests and metacomplexity coding results. No native mechanism, Field 15, source execution, implementation, experiment or external expert review. F1 OPEN, DEEPEN bounded discovery; CU–EC reserve, GLOBAL NO NOMINATION.
+
 ## 2026-12-16 - Owner-approved Goal-First strategy and bounded CU–EC assessment
 
 [Active policy](../docs/foundation/F0-goal-first-strategy-2026-12-16.md): adaptive 40/40/10/10/0, F1–F6, ADVANCE/DEEPEN/PIVOT/FREEZE, ultimate independent post-quantum KEM objective; all gates preserved. [Paper-only interface assessment](../docs/foundation/F0-goal-first-interface-assessment-2026-12-16.md) reuses DH actual finite-law recovery with private frame to obtain a conditional compact evaluator by averaging; it identifies missing public recipient-specific sampling and the joint-law security obligation. Elementary finite counting supplies a sufficient logarithmic computational-depth check for bounded-multiplicity pair encodings, not a PKE or hardness theorem. Primary literature distinguishes classical OWF, KA and white-box-learning PKE characterizations. CU–EC PIVOT to preserved analytical reserve; independent public-key-oriented discovery exploratory, F1 OPEN. No candidate, experiments, code, allocation, independent expert approval or security claim. Earlier strategy entries are historical. GLOBAL NO NOMINATION.
