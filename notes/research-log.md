@@ -1,5 +1,9 @@
 # MORPH-KEM research log
 
+## 2026-12-16 - Perfect-group local-output compression screen
+
+[Paper-only constructive comparator](../docs/foundation/F0-perfect-group-compression-screen-2026-12-16.md), X-20261216-perfect-group-compression-f81bf5db: explicit capped finite A5 ordered-six-tuple source and complete any-witness verifier; hidden logarithmic shrinking-set private image test, actual planted-key mixed-set expansion up to t=floor(v/200), exact conditional t-wise output uniformity, finite-alphabet quantum polynomial-method transfer and o(1) full original-witness success for Q<=floor(t/4) output queries even with full H supplied. Coordinatewise additive quotient ruled out by perfectness only. Established blockwise Goldreich/ABW architecture; no full-input computational hardness, independent foundation, practical parameter, PKE/KEM or external expert review. PIVOT, retain as comparator, no arity/group/constant tuning. F1 OPEN, Field 15 unmet, GLOBAL NO NOMINATION.
+
 ## 2026-12-16 - CU–EC decisive reusable-frame interface boundary
 
 [Paper-only proof](../docs/foundation/F0-CU-EC-reusable-frame-boundary-2026-12-16.md), X-20261216-reusable-frame-65da4d83. Exact conditional GOE double-commutator moment identity, uniform finite-law moment comparison, original marginal inverse-polynomial spectral-gap bound, rational diagonal-algebra/frame estimation and DH full-verifier recovery under polynomially many same-key conditionally iid observations. Source-faithful public sampling under an exactly shared latent frame is incompatible with the intended recipient-specific asymmetry, even with all auxiliary labels hidden. No practical attack estimate, standalone inversion theorem, unrestricted hardness, external expert approval, new source, implementation or experiment. FREEZE this F3 pathway; preserve CU–EC analytical reserve and require a genuinely different interface or stronger independent source evidence. All gates unchanged. GLOBAL NO NOMINATION.
