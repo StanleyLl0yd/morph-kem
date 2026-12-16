@@ -1,5 +1,7 @@
 # MORPH-KEM — Mechanism-first research strategy
 
+> **Historical policy:** superseded on 2026-12-16 by the owner-approved [Goal-First strategy](F0-goal-first-strategy-2026-12-16.md). Its results, mandatory gates and historical allocation remain preserved.
+
 **2026-12-14; owner-approved research policy. GLOBAL NO NOMINATION.** The owner explicitly approved the strategy name, allocation and mechanism-first search method proposed in the project conversation on this date. This supersedes the [2026-12-04 Discovery-First strategy](F0-discovery-first-strategy-2026-12-04.md) as the active research investment and lead-selection policy. Preserve its reusable research process, historical decisions and all [AGENTS.md](../../AGENTS.md), [MORPH-R0](../97-morph-r0-cross-line-postmortem.md#11-re-entry-gate-for-any-new-morph-family), [stage registry](research-stage-registry.md), freeze/reopening, review, safety and integration requirements. This is not a new candidate, experiment authorization, stage allocation or assertion of hardness.
 
 ## Objective and allocation
